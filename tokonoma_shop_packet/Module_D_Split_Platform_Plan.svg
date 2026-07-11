@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+  <defs>
+    <style>
+      .title{font:700 24px Arial,sans-serif;fill:#2d2926}.h{font:700 16px Arial,sans-serif;fill:#2d2926}.t{font:14px Arial,sans-serif;fill:#2d2926}.s{font:12px Arial,sans-serif;fill:#514b46}.main{fill:#7a5640;stroke:#2d2926;stroke-width:2}.wing{fill:#a68164;stroke:#2d2926;stroke-width:2}.post{fill:#c7aa78;stroke:#2d2926;stroke-width:2}.wall{fill:#e8e3d8;stroke:#2d2926;stroke-width:2}.dash{fill:none;stroke:#f6eee6;stroke-width:2;stroke-dasharray:8 6}.dim{fill:none;stroke:#625b54;stroke-width:1.2}</style>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#625b54"/></marker>
+  </defs>
+  <rect width="1000" height="720" fill="#fff"/>
+  <text x="45" y="42" class="title">Module D split platform — governing plan</text>
+  <text x="45" y="68" class="s">Front is at bottom. Nominal only; field template both pieces and perform insertion/removal test.</text>
+
+  <rect x="90" y="110" width="650" height="470" class="wall"/>
+  <rect x="135" y="145" width="170" height="390" class="wing"/>
+  <path d="M305 145 H630 V475 H590 V535 H305 Z" class="main"/>
+  <rect x="590" y="475" width="60" height="60" class="post"/>
+  <rect x="630" y="145" width="16" height="330" fill="#6c6a55" stroke="#2d2926" stroke-width="2"/>
+  <line x1="305" y1="145" x2="305" y2="535" class="dash"/>
+  <line x1="382" y1="170" x2="382" y2="510" class="dash"/>
+  <line x1="520" y1="170" x2="520" y2="510" class="dash"/>
+
+  <text x="220" y="330" text-anchor="middle" class="h" fill="#fff">Concealed south wing</text>
+  <text x="220" y="354" text-anchor="middle" class="s" fill="#fff">walnut-veneer plywood</text>
+  <text x="460" y="310" text-anchor="middle" class="h" fill="#fff">Main solid-walnut top</text>
+  <text x="460" y="334" text-anchor="middle" class="s" fill="#fff">24 in front · ≈26 3/4 in max.</text>
+  <text x="460" y="358" text-anchor="middle" class="s" fill="#fff">grain front-to-back</text>
+  <text x="615" y="505" text-anchor="middle" class="s">POST</text>
+  <text x="675" y="310" class="s" transform="rotate(-90 675 310)">3/4 in divider</text>
+  <text x="315" y="128" class="s">Hidden seam in existing return shadow</text>
+  <text x="395" y="194" class="s" fill="#fff">sliding battens run S–N</text>
+
+  <line x1="305" y1="620" x2="590" y2="620" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="447" y="642" text-anchor="middle" class="t">24 in visible front</text>
+  <line x1="135" y1="590" x2="305" y2="590" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="220" y="612" text-anchor="middle" class="t">≈13 in wing FV</text>
+  <line x1="770" y1="145" x2="770" y2="535" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="790" y="345" class="t">≈25 in depth FV</text>
+
+  <text x="810" y="130" class="h">Rules</text>
+  <text x="810" y="165" class="t">1. No rigid cross-grain</text>
+  <text x="827" y="187" class="t">connection at seam.</text>
+  <text x="810" y="225" class="t">2. Main top movement</text>
+  <text x="827" y="247" class="t">based on ≈26 3/4 in.</text>
+  <text x="810" y="285" class="t">3. Battens ≈25 1/2 in</text>
+  <text x="827" y="307" class="t">FV, not 23 1/2 in.</text>
+  <text x="810" y="345" class="t">4. Wing has independent</text>
+  <text x="827" y="367" class="t">base and no battens.</text>
+  <text x="810" y="405" class="t">5. Keep post footprint</text>
+  <text x="827" y="427" class="t">clear of platform base.</text>
+  <text x="810" y="465" class="t">6. Test insertion with</text>
+  <text x="827" y="487" class="t">full-size templates.</text>
+
+  <text x="45" y="690" class="s">The south wing/base may be installed before the main top. Registration cleats are accessible from below and do not trap the solid top.</text>
+</svg>

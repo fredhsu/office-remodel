@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}
+      .wall{fill:#6f7467}
+      .walnut{fill:#6a432c}
+      .walnut2{fill:#8a5b39}
+      .oak{fill:#c6a572}
+      .hidden{fill:#d8d0c3;stroke:#6f665c;stroke-dasharray:8 6}
+      .line{stroke:#2f2a25;stroke-width:3;fill:none}
+      .thin{stroke:#2f2a25;stroke-width:1.5;fill:none}
+      .dim{stroke:#31414a;stroke-width:1.5;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}
+      .txt{font-family:Arial,Helvetica,sans-serif;font-size:22px;fill:#2f2a25}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#2f2a25}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#2f2a25}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#31414a"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="900" height="900"/>
+  <text class="txt" x="48" y="48">Module D Tokonoma - Overall Front Elevation</text>
+  <text class="small" x="48" y="76">Nominal clear alcove: 24 in W x 80 in H. Platform: 4 in AFF. Tokobashira shown at north/front boundary.</text>
+
+  <!-- scale: 8 px per inch; 24 in = 192 px, 80 in = 640 px -->
+  <g transform="translate(245 150)">
+    <rect class="wall" x="0" y="0" width="192" height="640"/>
+    <rect class="walnut" x="0" y="608" width="192" height="32"/>
+    <rect class="walnut2" x="-2" y="608" width="196" height="32" opacity="0.88"/>
+    <rect class="hidden" x="8" y="615" width="176" height="18"/>
+    <rect class="oak" x="192" y="0" width="28" height="640"/>
+    <rect class="wall" x="-18" y="0" width="18" height="640" opacity="0.95"/>
+    <rect class="wall" x="0" y="0" width="192" height="24" opacity="0.9"/>
+    <rect class="hidden" x="0" y="0" width="192" height="20"/>
+    <line class="line" x1="0" y1="0" x2="220" y2="0"/>
+    <line class="line" x1="0" y1="640" x2="220" y2="640"/>
+    <line class="line" x1="0" y1="0" x2="0" y2="640"/>
+    <line class="line" x1="192" y1="0" x2="192" y2="640"/>
+    <line class="line" x1="220" y1="0" x2="220" y2="640"/>
+    <text class="label" x="32" y="310">Antique Pewter back wall</text>
+    <text class="label" x="25" y="628">4 in walnut platform</text>
+    <text class="label" x="198" y="318" transform="rotate(90 198 318)">3 1/2 in rift-oak tokobashira</text>
+    <text class="label" x="22" y="17">removable valance + LED</text>
+  </g>
+
+  <!-- dimensions -->
+  <g transform="translate(245 150)">
+    <line class="dim" x1="0" y1="-35" x2="192" y2="-35"/>
+    <line class="thin" x1="0" y1="-45" x2="0" y2="0"/>
+    <line class="thin" x1="192" y1="-45" x2="192" y2="0"/>
+    <text class="small" x="72" y="-45">24 in FV</text>
+    <line class="dim" x1="-55" y1="0" x2="-55" y2="640"/>
+    <line class="thin" x1="-65" y1="0" x2="0" y2="0"/>
+    <line class="thin" x1="-65" y1="640" x2="0" y2="640"/>
+    <text class="small" x="-105" y="330" transform="rotate(-90 -105 330)">80 in FV</text>
+    <line class="dim" x1="260" y1="608" x2="260" y2="640"/>
+    <line class="thin" x1="192" y1="608" x2="270" y2="608"/>
+    <line class="thin" x1="192" y1="640" x2="270" y2="640"/>
+    <text class="small" x="275" y="628">4 in</text>
+  </g>
+
+  <g transform="translate(520 230)">
+    <rect x="0" y="0" width="300" height="170" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.5"/>
+    <text class="small" x="16" y="30">Elevation notes</text>
+    <text class="label" x="16" y="60">1. Front reads 24 in; platform extends south.</text>
+    <text class="label" x="16" y="84">2. Tokobashira is separate Module E.</text>
+    <text class="label" x="16" y="108">3. Back and south side are AP matte.</text>
+    <text class="label" x="16" y="132">4. LED is hidden behind top-front fascia.</text>
+  </g>
+</svg>

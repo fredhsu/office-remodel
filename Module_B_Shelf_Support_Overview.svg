@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+  <defs>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#2c2926}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4d5c65}.wall{fill:#ece7dc;stroke:#302c28;stroke-width:2}.oak{fill:#c8a56f;stroke:#302c28;stroke-width:2}.oakdark{fill:#a9824d;stroke:#302c28;stroke-width:2}.cleat{fill:#d8d2c4;stroke:#302c28;stroke-width:2}.walnut{fill:#76503a;stroke:#302c28;stroke-width:2}.return{fill:#d5d0c5;stroke:#302c28;stroke-width:2}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.5;stroke-dasharray:7 5;fill:none}.air{stroke:#4b8aa6;stroke-width:2;stroke-dasharray:5 4;fill:none}.load{stroke:#9a3b2f;stroke-width:2.5;fill:none}.dim{stroke:#4d5c65;stroke-width:1.2;fill:none}</style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#625b55"/></marker>
+    <marker id="airArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#4b8aa6"/></marker>
+    <marker id="loadArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#9a3b2f"/></marker>
+    <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4d5c65"/></marker>
+  </defs>
+  <rect width="1200" height="860" fill="#fff"/>
+  <text x="45" y="42" class="title">Module B shelf supports — overview</text>
+  <text x="45" y="68" class="s">Revision B.2 · diagrammatic, not to scale · all wall anchors must land in verified framing</text>
+
+  <text x="55" y="112" class="h">A. Front elevation — support points and load path</text>
+  <rect x="75" y="135" width="720" height="390" class="wall"/>
+  <rect x="75" y="135" width="20" height="390" fill="#6c6a55" stroke="#302c28" stroke-width="2"/>
+  <rect x="775" y="135" width="20" height="390" class="return"/>
+  <rect x="75" y="455" width="720" height="70" class="walnut"/>
+
+  <!-- Lower shelf -->
+  <rect x="95" y="340" width="360" height="16" class="oak"/>
+  <rect x="95" y="356" width="24" height="30" class="oakdark"/>
+  <rect x="115" y="362" width="295" height="16" class="cleat"/>
+
+  <!-- Upper shelf -->
+  <rect x="365" y="235" width="410" height="16" class="oak"/>
+  <rect x="751" y="251" width="24" height="35" class="oakdark"/>
+  <rect x="410" y="257" width="330" height="16" class="cleat"/>
+
+  <!-- Ebizuka -->
+  <rect x="365" y="251" width="18" height="89" class="oakdark"/>
+  <path d="M360 337 l14 16 l14 -16" fill="#a9824d" stroke="#302c28" stroke-width="2"/>
+  <circle cx="374" cy="263" r="4" fill="#4f3424"/>
+
+  <text x="108" y="326" class="s">south oak landing strip</text>
+  <line x1="178" y1="329" x2="112" y2="360" class="thin" marker-end="url(#arrow)"/>
+  <text x="183" y="400" class="s">lower rear shadow cleat</text>
+  <line x1="280" y1="390" x2="280" y2="375" class="thin" marker-end="url(#arrow)"/>
+  <text x="386" y="218" class="s">upper shelf begins at ebizuka</text>
+  <text x="535" y="294" class="s">upper rear shadow cleat</text>
+  <line x1="620" y1="284" x2="620" y2="270" class="thin" marker-end="url(#arrow)"/>
+  <text x="665" y="314" class="s">north wall ledger</text>
+  <line x1="715" y1="304" x2="760" y2="276" class="thin" marker-end="url(#arrow)"/>
+  <text x="329" y="298" class="s">ebizuka</text>
+  <line x1="354" y1="303" x2="372" y2="294" class="thin" marker-end="url(#arrow)"/>
+
+  <!-- Load arrows -->
+  <path d="M230 305 V337" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M320 305 V337" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M500 198 V232" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M650 198 V232" class="load" marker-end="url(#loadArrow)"/>
+  <text x="120" y="170" class="t">Load path</text>
+  <text x="120" y="192" class="s">Lower → south landing + rear cleat → divider/back framing</text>
+  <text x="120" y="212" class="s">Upper → ebizuka + rear cleat + north ledger → lower shelf/back/corner framing</text>
+
+  <!-- Dimension heights -->
+  <line x1="825" y1="340" x2="825" y2="525" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="842" y="438" class="dimtxt">42 in top FV</text>
+  <line x1="875" y1="235" x2="875" y2="525" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="892" y="389" class="dimtxt">59 in top FV</text>
+
+  <text x="55" y="575" class="h">B. Plan view — 14–16 in shelf depth and rear ventilation</text>
+  <rect x="75" y="600" width="720" height="205" class="wall"/>
+  <rect x="75" y="600" width="20" height="205" fill="#6c6a55" stroke="#302c28" stroke-width="2"/>
+  <rect x="775" y="600" width="20" height="205" class="return"/>
+  <line x1="95" y1="620" x2="775" y2="620" class="line"/>
+
+  <!-- shelf planes in plan -->
+  <rect x="95" y="632" width="360" height="112" class="oak" opacity=".88"/>
+  <rect x="365" y="632" width="410" height="112" class="oak" opacity=".48"/>
+  <rect x="120" y="620" width="290" height="14" class="cleat"/>
+  <rect x="410" y="620" width="330" height="14" class="cleat"/>
+  <rect x="755" y="632" width="20" height="112" class="oakdark"/>
+  <rect x="365" y="632" width="18" height="112" class="oakdark"/>
+
+  <!-- air arrows -->
+  <path d="M160 770 V645" class="air" marker-end="url(#airArrow)"/>
+  <path d="M280 770 V645" class="air" marker-end="url(#airArrow)"/>
+  <path d="M520 770 V645" class="air" marker-end="url(#airArrow)"/>
+  <text x="100" y="790" class="s" fill="#4b8aa6">warm air rises through the continuous/repeated 1/2 in rear gap</text>
+
+  <line x1="825" y1="632" x2="825" y2="744" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="843" y="693" class="dimtxt">14–16 in FV</text>
+  <text x="875" y="622" class="t">Key</text>
+  <rect x="875" y="638" width="24" height="14" class="oak"/><text x="910" y="650" class="s">oak shelf</text>
+  <rect x="875" y="665" width="24" height="14" class="cleat"/><text x="910" y="677" class="s">concealed rear support</text>
+  <rect x="875" y="692" width="24" height="14" class="oakdark"/><text x="910" y="704" class="s">landing/ledger/ebizuka</text>
+  <line x1="875" y1="731" x2="899" y2="731" class="air"/><text x="910" y="736" class="s">ventilation path</text>
+  <text x="875" y="773" class="s">Upper and lower are overlaid</text>
+  <text x="875" y="791" class="s">to show their stagger.</text>
+
+  <text x="55" y="837" class="s">Use for display loads only. If use changes to dense books or paper storage, redesign as conventional fully supported cabinetry.</text>
+</svg>
+

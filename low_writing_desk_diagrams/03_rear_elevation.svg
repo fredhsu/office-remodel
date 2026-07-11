@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Rear elevation and stretcher layout</title>
+  <desc id="desc">Rear elevation showing top, rear posts, rear nuki stretcher, wedges, and vertical relationship to the upper side nuki mortise.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/>
+    </marker>
+    <style>
+      .wood{fill:#f3ead7;stroke:#1f1f1f;stroke-width:3}
+      .rail{fill:#ead8b8;stroke:#1f1f1f;stroke-width:3}
+      .mortise{fill:#f7f7f7;stroke:#444;stroke-width:2;stroke-dasharray:6 5}
+      .wedge{fill:#222;stroke:#222;stroke-width:2}
+      .dim{stroke:#222;stroke-width:2;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}
+      .tick{stroke:#222;stroke-width:2}
+      .label{font-family:Arial, Helvetica, sans-serif;font-size:24px;fill:#111}
+      .small{font-family:Arial, Helvetica, sans-serif;font-size:18px;fill:#111}
+      .note{font-family:Arial, Helvetica, sans-serif;font-size:16px;fill:#333}
+      .blue{stroke:#2d6cdf;stroke-width:3;fill:none}
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="#fff"/>
+  <text x="60" y="54" class="label">Rear elevation - rear nuki / stretcher</text>
+  <text x="60" y="82" class="note">Rear nuki runs left-right through rear posts. Side nuki mortises run front-back and must sit higher.</text>
+
+  <rect x="120" y="145" width="960" height="24" class="wood"/>
+  <text x="505" y="134" class="small">48 in desktop</text>
+
+  <rect x="214" y="186" width="52" height="292" class="wood"/>
+  <rect x="934" y="186" width="52" height="292" class="wood"/>
+  <rect x="252" y="315" width="696" height="52" class="rail"/>
+  <rect x="216" y="315" width="42" height="52" class="rail"/>
+  <rect x="942" y="315" width="42" height="52" class="rail"/>
+
+  <polygon class="wedge" points="216,308 256,308 236,286"/>
+  <polygon class="wedge" points="944,308 984,308 964,286"/>
+  <text x="199" y="278" class="note">visible wedges</text>
+  <text x="874" y="278" class="note">visible wedges</text>
+  <text x="459" y="349" class="small">D-08 rear nuki, 3/4 in T x 2 in H</text>
+
+  <rect x="218" y="235" width="44" height="40" class="mortise"/>
+  <rect x="938" y="235" width="44" height="40" class="mortise"/>
+  <path d="M 242 255 C 365 225, 495 225, 600 255 C 705 285, 835 285, 958 255" class="blue"/>
+  <text x="405" y="222" class="small">upper side nuki mortise zone, front-back, above rear nuki</text>
+
+  <line x1="120" y1="108" x2="1080" y2="108" class="dim"/>
+  <text x="557" y="99" class="small">48 in overall width</text>
+  <line x1="120" y1="108" x2="120" y2="138" class="tick"/>
+  <line x1="1080" y1="108" x2="1080" y2="138" class="tick"/>
+
+  <line x1="120" y1="535" x2="240" y2="535" class="dim"/>
+  <text x="153" y="563" class="small">6 in</text>
+  <line x1="960" y1="535" x2="1080" y2="535" class="dim"/>
+  <text x="993" y="563" class="small">6 in</text>
+
+  <line x1="260" y1="410" x2="940" y2="410" class="dim"/>
+  <text x="502" y="440" class="small">approx. 38 in cut length, trim to fit</text>
+  <line x1="260" y1="385" x2="260" y2="425" class="tick"/>
+  <line x1="940" y1="385" x2="940" y2="425" class="tick"/>
+
+  <line x1="1040" y1="315" x2="1040" y2="367" class="dim"/>
+  <text x="1058" y="349" class="note">2 in high</text>
+  <line x1="1004" y1="367" x2="1068" y2="367" class="tick"/>
+  <line x1="1004" y1="315" x2="1068" y2="315" class="tick"/>
+
+  <line x1="1094" y1="478" x2="1094" y2="367" class="dim"/>
+  <text x="1112" y="430" class="note" transform="rotate(90 1112 430)">top at approx. 10 1/4-10 3/4 in</text>
+
+  <text x="60" y="656" class="note">Shop note: mark rear posts as a matched pair. Cut rear nuki mortises after the upper side nuki height is fixed so the mortise zones do not overlap.</text>
+</svg>

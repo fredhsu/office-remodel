@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">J1 post to sled foot hozo and komisen detail</title>
+  <desc id="desc">Joint detail for the post-to-sled-foot hozo tenon locked by a komisen drawbore peg.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/>
+    </marker>
+    <style>
+      .wood{fill:#f3ead7;stroke:#1f1f1f;stroke-width:3}
+      .cut{fill:#fff7e7;stroke:#1f1f1f;stroke-width:3}
+      .dark{fill:#222;stroke:#222;stroke-width:2}
+      .dim{stroke:#222;stroke-width:2;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}
+      .tick{stroke:#222;stroke-width:2}
+      .ghost{fill:none;stroke:#555;stroke-width:2;stroke-dasharray:7 7}
+      .label{font-family:Arial, Helvetica, sans-serif;font-size:24px;fill:#111}
+      .small{font-family:Arial, Helvetica, sans-serif;font-size:18px;fill:#111}
+      .note{font-family:Arial, Helvetica, sans-serif;font-size:16px;fill:#333}
+    </style>
+  </defs>
+
+  <rect width="1200" height="760" fill="#fff"/>
+  <text x="60" y="54" class="label">J1 - Posts to sled feet: hozo + komisen</text>
+  <text x="60" y="82" class="note">Peg from the inside face of each trestle. Offset the peg hole by about 1/32 in for drawbore.</text>
+
+  <!-- assembled section -->
+  <text x="96" y="130" class="small">Assembled section</text>
+  <rect x="210" y="140" width="150" height="260" class="wood"/>
+  <rect x="60" y="400" width="450" height="78" rx="4" class="wood"/>
+  <rect x="250" y="400" width="70" height="72" class="cut"/>
+  <line x1="210" y1="400" x2="250" y2="400" class="tick"/>
+  <line x1="320" y1="400" x2="360" y2="400" class="tick"/>
+  <circle cx="285" cy="438" r="18" class="dark"/>
+  <line x1="60" y1="438" x2="510" y2="438" class="ghost"/>
+  <text x="390" y="368" class="small">post shoulders bear on foot</text>
+  <line x1="356" y1="380" x2="328" y2="401" class="ghost"/>
+  <text x="96" y="374" class="small">1/4 in komisen peg</text>
+  <line x1="258" y1="382" x2="278" y2="430" class="ghost"/>
+
+  <line x1="540" y1="400" x2="540" y2="478" class="dim"/>
+  <text x="558" y="446" class="small">7/8 in foot H</text>
+  <line x1="250" y1="508" x2="320" y2="508" class="dim"/>
+  <text x="230" y="538" class="small">3/4-7/8 in tenon width</text>
+  <line x1="320" y1="400" x2="320" y2="472" class="dim"/>
+  <text x="362" y="488" class="small">3/4 in tenon length</text>
+
+  <!-- exploded post end -->
+  <text x="696" y="130" class="small">Post end layout before assembly</text>
+  <rect x="760" y="150" width="160" height="210" class="wood"/>
+  <rect x="802" y="360" width="76" height="92" class="cut"/>
+  <line x1="760" y1="360" x2="802" y2="360" class="tick"/>
+  <line x1="878" y1="360" x2="920" y2="360" class="tick"/>
+  <circle cx="840" cy="405" r="14" class="dark"/>
+  <circle cx="842" cy="405" r="14" fill="none" stroke="#2d6cdf" stroke-width="3"/>
+  <text x="944" y="202" class="small">post blank</text>
+  <text x="944" y="228" class="note">1 1/4 in x 1 1/4 in</text>
+  <text x="944" y="392" class="small">lower tenon</text>
+  <text x="944" y="418" class="note">3/8 in thick, centered</text>
+  <text x="944" y="444" class="note">3/4 in long</text>
+
+  <line x1="760" y1="112" x2="920" y2="112" class="dim"/>
+  <text x="797" y="103" class="small">1 1/4 in</text>
+  <line x1="802" y1="486" x2="878" y2="486" class="dim"/>
+  <text x="798" y="516" class="small">3/4-7/8 in</text>
+
+  <rect x="660" y="564" width="480" height="150" fill="#f7f7f7" stroke="#ccc"/>
+  <text x="714" y="594" class="small">Drawbore sequence</text>
+  <text x="714" y="622" class="note">1. Drill foot mortise peg hole first.</text>
+  <text x="714" y="648" class="note">2. Transfer to tenon, then offset tenon hole</text>
+  <text x="735" y="672" class="note">about 1/32 in toward the shoulder.</text>
+  <text x="714" y="696" class="note">3. Taper peg tip, test dry, glue only if desired.</text>
+</svg>

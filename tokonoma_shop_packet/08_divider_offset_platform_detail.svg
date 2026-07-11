@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="700" viewBox="0 0 940 700">
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}
+      .ap{fill:#6f7467}
+      .bw{fill:#eee8dc}
+      .walnut{fill:#7a4f33}
+      .oak{fill:#c6a572}
+      .module{fill:#d7c5a9}
+      .shadow{fill:#2f2a25;opacity:.20}
+      .line{stroke:#2f2a25;stroke-width:2.5;fill:none}
+      .thin{stroke:#2f2a25;stroke-width:1.2;fill:none}
+      .dash{stroke:#2f2a25;stroke-width:1.4;fill:none;stroke-dasharray:7 5}
+      .txt{font-family:Arial,Helvetica,sans-serif;font-size:22px;fill:#2f2a25}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#2f2a25}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#2f2a25}
+      .lead{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#b23a2e;font-weight:bold}
+      .dim{stroke:#31414a;stroke-width:1.4;fill:none;marker-start:url(#a);marker-end:url(#a)}
+      .red{stroke:#b23a2e;stroke-width:1.6;fill:none;marker-start:url(#ar);marker-end:url(#ar)}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#31414a"/></marker>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b23a2e"/></marker>
+  </defs>
+  <rect class="bg" width="940" height="700"/>
+  <text class="txt" x="40" y="44">Divider offset within the post zone, and what it does to the platform</text>
+  <text class="small" x="40" y="72">Plan detail at the north/front corner. Scale 20 px per inch. Back wall at top, room at bottom.</text>
+
+  <!-- main plan, X0 (post tokonoma face) at svg x=300, depth group translated down -->
+  <g transform="translate(0 110)">
+    <!-- modules bay strip -->
+    <rect class="module" x="370" y="0" width="140" height="500"/>
+    <!-- 3/4 plywood divider, flush to toko-waki (north) face of post, runs back wall to rear face of post -->
+    <rect class="bw" x="355" y="0" width="15" height="430"/>
+    <!-- walnut platform: stepped north edge (wider behind the post) -->
+    <path class="walnut" d="M180,0 L355,0 L355,430 L300,430 L300,500 L180,500 Z"/>
+    <!-- tokobashira post at front corner -->
+    <rect class="oak" x="300" y="430" width="70" height="70"/>
+    <!-- shadow reveal where platform dies into post -->
+    <rect class="shadow" x="293" y="430" width="7" height="70"/>
+
+    <!-- back wall -->
+    <rect class="ap" x="180" y="-16" width="175" height="16"/>
+    <rect class="bw" x="370" y="-16" width="140" height="16"/>
+
+    <!-- boundary + guide lines -->
+    <line class="line" x1="180" y1="0" x2="180" y2="500"/>
+    <line class="line" x1="180" y1="500" x2="510" y2="500"/>
+    <line class="thin" x1="180" y1="0" x2="510" y2="0"/>
+    <line class="line" x1="300" y1="430" x2="370" y2="430"/>
+    <line class="line" x1="370" y1="0" x2="370" y2="500"/>
+    <line class="dash" x1="300" y1="0" x2="300" y2="430"/>
+    <line class="thin" x1="355" y1="0" x2="355" y2="430"/>
+
+    <!-- labels -->
+    <text class="label" x="196" y="250">walnut platform</text>
+    <text class="label" x="196" y="270">(tokonoma floor)</text>
+    <text class="label" x="312" y="472" transform="rotate(-90 312 472)">tokobashira</text>
+    <text class="label" x="420" y="250">Modules A&#8211;C</text>
+    <text class="label" x="420" y="270">toko-waki bay</text>
+    <text class="label" x="150" y="-24">AP back wall</text>
+    <text class="label" x="392" y="-24">BW back / modules</text>
+    <text class="label" x="330" y="16" transform="rotate(-90 330 16)" fill="#5a5f52">3/4 ply</text>
+
+    <!-- face callouts -->
+    <text class="lead" x="150" y="360">post face</text>
+    <text class="lead" x="150" y="378">line (front)</text>
+    <text class="label" x="212" y="120">ply AP face</text>
+    <text class="label" x="212" y="138">(behind post)</text>
+  </g>
+
+  <!-- dimensions -->
+  <g transform="translate(0 110)">
+    <!-- 3 1/2 post zone -->
+    <line class="dim" x1="300" y1="-46" x2="370" y2="-46"/>
+    <text class="small" x="304" y="-54">3 1/2 in post zone</text>
+    <!-- 3/4 ply within -->
+    <line class="dim" x1="355" y1="540" x2="370" y2="540"/>
+    <text class="small" x="330" y="566">3/4 in ply</text>
+    <!-- 2 3/4 offset (the key one) -->
+    <line class="red" x1="300" y1="215" x2="355" y2="215"/>
+    <text class="lead" x="286" y="205">2 3/4 in step</text>
+  </g>
+
+  <!-- key note box -->
+  <g transform="translate(560 470)">
+    <rect x="0" y="0" width="360" height="200" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.4"/>
+    <text class="small" x="16" y="30">Effect on the platform</text>
+    <text class="label" x="16" y="58">&#8226; Front opening reads 24 in, measured to</text>
+    <text class="label" x="30" y="76">the oak post face.</text>
+    <text class="label" x="16" y="100">&#8226; Behind the post the north wall is the ply,</text>
+    <text class="label" x="30" y="118">set 2 3/4 in further north, so the floor</text>
+    <text class="label" x="30" y="136">widens there. Walnut top is scribed to</text>
+    <text class="label" x="30" y="154">that stepped edge.</text>
+    <text class="label" x="16" y="178">&#8226; 1/16 in reveal at the post absorbs movement.</text>
+  </g>
+</svg>

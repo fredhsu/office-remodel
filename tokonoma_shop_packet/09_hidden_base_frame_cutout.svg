@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="760" viewBox="0 0 1040 760">
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}
+      .ap{fill:#6f7467}
+      .bw{fill:#eee8dc}
+      .return{fill:#cfc7bb}
+      .walnut{fill:#7a4f33}
+      .oak{fill:#c6a572}
+      .rail{fill:#d8d0c3;stroke:#2f2a25;stroke-width:2}
+      .shim{fill:#9a6842;stroke:#2f2a25;stroke-width:1.5}
+      .void{fill:#fbfaf7;stroke:#b23a2e;stroke-width:2;stroke-dasharray:7 5}
+      .line{stroke:#2f2a25;stroke-width:2.5;fill:none}
+      .thin{stroke:#2f2a25;stroke-width:1.2;fill:none}
+      .dash{stroke:#2f2a25;stroke-width:1.4;fill:none;stroke-dasharray:7 5}
+      .dim{stroke:#31414a;stroke-width:1.4;fill:none;marker-start:url(#a);marker-end:url(#a)}
+      .red{stroke:#b23a2e;stroke-width:2;fill:none;marker-start:url(#ar);marker-end:url(#ar)}
+      .txt{font-family:Arial,Helvetica,sans-serif;font-size:22px;fill:#2f2a25}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#2f2a25}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#2f2a25}
+      .lead{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#b23a2e;font-weight:bold}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#31414a"/></marker>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b23a2e"/></marker>
+  </defs>
+  <rect class="bg" width="1040" height="760"/>
+  <text class="txt" x="42" y="46">Hidden Level Base Frame - South Recess + Tokobashira Steps (D.2)</text>
+  <text class="small" x="42" y="74">Plan of the subframe under the floating walnut top. Room/front at bottom, back wall at top. Frame mirrors the stepped top footprint.</text>
+  <text class="small" x="42" y="98">Scale 9 px/in (matches diagram 10). Rails drawn slightly thick for clarity; build to the field-templated footprint.</text>
+
+  <!-- plan geometry, 9 px/in: south recess 13=117, visible toko 24=216 (x=117..333), post 3.5=31.5 (x=333..364.5), divider ply face x=357.75, depth 25=225 -->
+  <g transform="translate(70 165)">
+    <!-- stepped platform-top footprint ghost -->
+    <path d="M0,0 L357.75,0 L357.75,193.5 L333,193.5 L333,225 L117,225 L117,193.5 L0,193.5 Z" fill="#7a4f33" opacity=".14"/>
+
+    <!-- back wall and existing verticals -->
+    <rect class="ap" x="0" y="-16" width="357.75" height="16"/>
+    <rect class="bw" x="357.75" y="0" width="6.75" height="193.5"/>
+    <rect class="return" x="0" y="193.5" width="117" height="31.5"/>
+    <rect class="oak" x="333" y="193.5" width="31.5" height="31.5"/>
+    <rect class="void" x="333" y="193.5" width="31.5" height="31.5"/>
+
+    <!-- hidden ladder-frame rails -->
+    <rect class="rail" x="9" y="9" width="339.75" height="9"/>            <!-- D-B02 rear rail -->
+    <rect class="rail" x="9" y="9" width="9" height="168"/>               <!-- D-B03 south recess side rail -->
+    <rect class="rail" x="340" y="9" width="9" height="177"/>             <!-- D-B04 north side rail -->
+    <rect class="rail" x="126" y="204" width="198" height="9"/>          <!-- D-B01 front rail -->
+    <rect class="rail" x="180" y="18" width="9" height="186" opacity=".9"/>  <!-- D-B05 cross rail -->
+    <rect class="rail" x="270" y="18" width="9" height="186" opacity=".9"/>  <!-- D-B05 cross rail -->
+    <rect class="rail" x="330" y="177" width="27" height="9"/>           <!-- D-B07 step return rail (post) -->
+    <rect class="rail" x="18" y="177" width="112" height="9"/>           <!-- D-B09 south return step rail -->
+
+    <!-- walnut tokogamachi ghost across the visible front opening -->
+    <rect class="walnut" x="117" y="214" width="216" height="11" opacity=".7"/>
+
+    <!-- shim + angle-bracket anchor points (brown squares) -->
+    <rect class="shim" x="10" y="10" width="16" height="16"/>
+    <rect class="shim" x="333" y="10" width="16" height="16"/>
+    <rect class="shim" x="10" y="161" width="16" height="16"/>
+    <rect class="shim" x="306" y="200" width="16" height="16"/>
+    <rect class="shim" x="176" y="104" width="16" height="16"/>
+    <rect class="shim" x="266" y="104" width="16" height="16"/>
+    <rect class="shim" x="334" y="171" width="16" height="16"/>
+    <rect class="shim" x="94" y="171" width="16" height="16"/>
+
+    <!-- footprint outline + guide lines -->
+    <path class="line" d="M0,0 L357.75,0 L357.75,193.5 L333,193.5 L333,225 L117,225 L117,193.5 L0,193.5 Z"/>
+    <line class="dash" x1="117" y1="0" x2="117" y2="225"/>
+    <line class="dash" x1="333" y1="0" x2="333" y2="225"/>
+    <line class="dash" x1="357.75" y1="0" x2="357.75" y2="225"/>
+
+    <!-- labels -->
+    <text class="label" x="66" y="40">D-B02 rear rail (full stepped rear width)</text>
+    <text class="label" x="30" y="120" transform="rotate(-90 30 120)">D-B03 south recess side rail</text>
+    <text class="label" x="360" y="110" transform="rotate(-90 360 110)">D-B04 north rail along divider</text>
+    <text class="label" x="196" y="132">D-B05 cross rails (anti-drumming)</text>
+    <text class="label" x="150" y="246">D-B01 front rail (behind tokogamachi)</text>
+    <text class="label" x="497" y="120">3/4 divider ply</text>
+
+    <!-- leadered callouts -->
+    <line class="thin" x1="298" y1="255" x2="343" y2="185"/>
+    <text class="label" x="238" y="268">D-B07 step return rail</text>
+    <line class="thin" x1="74" y1="270" x2="74" y2="186"/>
+    <text class="label" x="6" y="284">D-B09 south return step rail</text>
+    <line class="thin" x1="58" y1="248" x2="58" y2="210"/>
+    <text class="label" x="4" y="262">existing south return (platform passes behind)</text>
+    <line class="red" x1="300" y1="300" x2="348" y2="216"/>
+    <text class="lead" x="230" y="314">post void: no rail/shim/screw under post</text>
+
+    <!-- shim legend -->
+    <rect class="shim" x="120" y="332" width="16" height="16"/>
+    <line class="thin" x1="136" y1="340" x2="176" y2="112"/>
+    <text class="label" x="142" y="345">= shim + angle bracket to subfloor (typ.)</text>
+
+    <!-- dimensions -->
+    <line class="dim" x1="0" y1="-56" x2="117" y2="-56"/>
+    <text class="small" x="38" y="-62">13 in FV</text>
+    <line class="dim" x1="117" y1="-56" x2="333" y2="-56"/>
+    <text class="small" x="205" y="-62">24 in</text>
+    <line class="dim" x1="333" y1="-56" x2="364.5" y2="-56"/>
+    <text class="small" x="330" y="-84">3 1/2 in</text>
+    <line class="thin" x1="333" y1="-84" x2="345" y2="-60"/>
+    <line class="dim" x1="0" y1="-32" x2="357.75" y2="-32"/>
+    <text class="small" x="118" y="-38">= 39 3/4 in stepped rear width</text>
+    <line class="red" x1="333" y1="92" x2="357.75" y2="92"/>
+    <text class="lead" x="318" y="86">2 3/4 in</text>
+    <line class="dim" x1="-42" y1="0" x2="-42" y2="225"/>
+    <text class="small" x="-86" y="118" transform="rotate(-90 -86 118)">25 in FV</text>
+  </g>
+
+  <g transform="translate(655 170)">
+    <rect x="0" y="0" width="330" height="290" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.4"/>
+    <text class="small" x="16" y="30">Construction rules</text>
+    <text class="label" x="16" y="60">1. Rip rails to H_FRAME height.</text>
+    <text class="label" x="16" y="84">2. Build as an open ladder frame.</text>
+    <text class="label" x="16" y="108">3. Mirror the stepped top footprint (both front notches).</text>
+    <text class="label" x="16" y="132">4. Return rails at the post step and the south step.</text>
+    <text class="label" x="16" y="156">5. Keep the post footprint completely clear.</text>
+    <text class="label" x="16" y="180">6. Shim to level, then anchor with an angle bracket.</text>
+    <text class="label" x="16" y="204">7. Anchor to subfloor, not floating floor.</text>
+    <text class="label" x="16" y="228">8. Top floats above; no glue to frame.</text>
+    <text class="label" x="16" y="252">9. Leave access gaps for wiring if needed.</text>
+  </g>
+
+  <g transform="translate(655 500)">
+    <rect x="0" y="0" width="330" height="125" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.4"/>
+    <text class="small" x="16" y="30">Vertical stack</text>
+    <text class="label" x="16" y="58">Platform top: actual top thickness, nominal 7/8 in.</text>
+    <text class="label" x="16" y="82">Hidden frame height: 4 in minus actual top thickness.</text>
+    <text class="label" x="16" y="106">Frame top must be flat and level before top is fitted.</text>
+  </g>
+
+  <g transform="translate(655 645)">
+    <rect x="0" y="0" width="330" height="108" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.4"/>
+    <text class="small" x="14" y="24">Anchor detail (at each brown square)</text>
+    <!-- schematic side view: rail on shim, angle bracket to subfloor -->
+    <line class="line" x1="20" y1="88" x2="150" y2="88"/>
+    <rect class="shim" x="50" y="80" width="46" height="8"/>
+    <rect class="rail" x="58" y="46" width="28" height="34"/>
+    <path d="M90,54 L90,80 L118,80" fill="none" stroke="#2f2a25" stroke-width="3"/>
+    <line class="thin" x1="90" y1="62" x2="80" y2="62" stroke-width="2"/>
+    <line class="thin" x1="110" y1="80" x2="110" y2="92" stroke-width="2"/>
+    <text class="label" x="60" y="42">rail</text>
+    <text class="label" x="14" y="74">shim</text>
+    <line class="thin" x1="38" y1="72" x2="50" y2="83"/>
+    <text class="label" x="120" y="66">bracket</text>
+    <text class="label" x="166" y="46">Angle bracket: short leg</text>
+    <text class="label" x="166" y="66">screws down to subfloor,</text>
+    <text class="label" x="166" y="86">tall leg into the rail -</text>
+    <text class="label" x="166" y="104">no long vertical screws.</text>
+  </g>
+</svg>

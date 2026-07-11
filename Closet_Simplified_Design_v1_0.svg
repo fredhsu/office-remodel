@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <style>
+      .title{font:700 24px Arial,sans-serif;fill:#2d2926}.h{font:700 16px Arial,sans-serif;fill:#2d2926}.t{font:14px Arial,sans-serif;fill:#2d2926}.s{font:12px Arial,sans-serif;fill:#514b46}.dim{font:12px Arial,sans-serif;fill:#625b54}.line{stroke:#302b27;stroke-width:2;fill:none}.thin{stroke:#6a625b;stroke-width:1.2;fill:none}.dash{stroke:#80766e;stroke-width:1.2;stroke-dasharray:7 5;fill:none}.walnut{fill:#72503c;stroke:#302b27;stroke-width:2}.oak{fill:#c7aa78;stroke:#302b27;stroke-width:2}.bw{fill:#ede8dc;stroke:#302b27;stroke-width:2}.ap{fill:#6c6a55;stroke:#302b27;stroke-width:2}.void{fill:#faf9f6;stroke:#302b27;stroke-width:2}.retired{fill:#e7e2dc;stroke:#8d857d;stroke-width:1.5;stroke-dasharray:6 5}</style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#625b54"/></marker>
+  </defs>
+  <rect width="1200" height="760" fill="#fff"/>
+  <text x="50" y="42" class="title">Closet simplified design v1.0 — governing schematic</text>
+  <text x="50" y="70" class="s">Nominal geometry only. Field-verify all dimensions and framing before cutting.</text>
+
+  <text x="50" y="112" class="h">Front elevation</text>
+  <rect x="80" y="135" width="720" height="480" class="void"/>
+  <rect x="80" y="135" width="720" height="96" class="retired"/>
+  <text x="440" y="176" text-anchor="middle" class="h">Upper recess — no Module C</text>
+  <text x="440" y="198" text-anchor="middle" class="s">patch + Ballet White</text>
+
+  <rect x="80" y="231" width="240" height="384" class="ap"/>
+  <rect x="320" y="231" width="35" height="384" class="oak"/>
+  <rect x="355" y="231" width="445" height="384" class="bw"/>
+  <rect x="80" y="591" width="240" height="24" class="walnut"/>
+  <rect x="355" y="481" width="445" height="134" class="walnut"/>
+  <line x1="577" y1="481" x2="577" y2="615" class="thin"/>
+  <path d="M380 397 H610" class="oak" stroke-width="12"/>
+  <path d="M585 315 H780" class="oak" stroke-width="12"/>
+  <rect x="574" y="315" width="14" height="82" class="oak"/>
+  <path d="M585 315 v-24 h34" class="oak" stroke-width="8" fill="none"/>
+
+  <text x="200" y="410" text-anchor="middle" class="h" fill="#fff">TOKONOMA</text>
+  <text x="200" y="434" text-anchor="middle" class="s" fill="#fff">24 in clear</text>
+  <text x="337" y="430" text-anchor="middle" class="s" transform="rotate(-90 337 430)">3 1/2 in rift-oak post</text>
+  <text x="577" y="265" text-anchor="middle" class="h">Decorative chigaidana</text>
+  <text x="577" y="286" text-anchor="middle" class="s">14–16 in deep · display loads</text>
+  <text x="577" y="548" text-anchor="middle" class="h" fill="#fff">Module A jibukuro</text>
+  <text x="577" y="570" text-anchor="middle" class="s" fill="#fff">vented plywood shear back · service pocket</text>
+
+  <line x1="80" y1="645" x2="320" y2="645" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="200" y="665" text-anchor="middle" class="dim">24 in</text>
+  <line x1="320" y1="645" x2="355" y2="645" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="337" y="684" text-anchor="middle" class="dim">3 1/2</text>
+  <line x1="355" y1="645" x2="800" y2="645" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="577" y="665" text-anchor="middle" class="dim">44 1/2 in</text>
+  <line x1="835" y1="231" x2="835" y2="615" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="855" y="430" class="dim">80 in</text>
+  <line x1="875" y1="481" x2="875" y2="615" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="895" y="553" class="dim">28 in</text>
+
+  <text x="900" y="112" class="h">Locked simplifications</text>
+  <circle cx="915" cy="145" r="4" fill="#72503c"/><text x="930" y="150" class="t">Module C omitted</text>
+  <circle cx="915" cy="177" r="4" fill="#72503c"/><text x="930" y="182" class="t">Vented shear back replaces ladder frame</text>
+  <circle cx="915" cy="209" r="4" fill="#72503c"/><text x="930" y="214" class="t">North pocket = vent/service chase</text>
+  <circle cx="915" cy="241" r="4" fill="#72503c"/><text x="930" y="246" class="t">Shallow positively supported shelves</text>
+  <circle cx="915" cy="273" r="4" fill="#72503c"/><text x="930" y="278" class="t">Split tokonoma platform</text>
+  <circle cx="915" cy="305" r="4" fill="#72503c"/><text x="930" y="310" class="t">Mounted, serviceable electrical</text>
+  <circle cx="915" cy="337" r="4" fill="#72503c"/><text x="930" y="342" class="t">Head framing gates post + divider</text>
+
+  <text x="900" y="395" class="h">Japanese joinery retained</text>
+  <text x="900" y="425" class="t">• Draw-pinned door/portal frames</text>
+  <text x="900" y="453" class="t">• Walnut kamoi and shikii</text>
+  <text x="900" y="481" class="t">• Wedged/draw-pinned ebizuka</text>
+  <text x="900" y="509" class="t">• Pinned fude-gaeshi</text>
+  <text x="900" y="537" class="t">• Tokogamachi corner option</text>
+  <text x="900" y="565" class="t">• Post tenons where framing permits</text>
+
+  <text x="50" y="720" class="s">Colors are diagrammatic: walnut brown · rift oak tan · Ballet White · Antique Pewter. This schematic does not replace field templates.</text>
+</svg>
+

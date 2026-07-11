@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="720" viewBox="0 0 980 720">
+  <defs>
+    <style>
+      .bg{fill:#fbfaf7}
+      .ap{fill:#6f7467}
+      .bw{fill:#eee8dc}
+      .walnut{fill:#7a4f33}
+      .oak{fill:#c6a572}
+      .floor{fill:#efe9dd}
+      .shadow{fill:#29231e;opacity:.18}
+      .line{stroke:#2f2a25;stroke-width:3;fill:none}
+      .thin{stroke:#2f2a25;stroke-width:1.5;fill:none}
+      .dash{stroke:#2f2a25;stroke-width:1.5;fill:none;stroke-dasharray:8 6}
+      .dim{stroke:#31414a;stroke-width:1.5;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}
+      .txt{font-family:Arial,Helvetica,sans-serif;font-size:22px;fill:#2f2a25}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#2f2a25}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#2f2a25}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#31414a"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="980" height="720"/>
+  <text class="txt" x="48" y="48">Module D Tokonoma - Plan View</text>
+  <text class="small" x="48" y="76">Room/front at bottom. Back wall at top. North cutout shown here; south recess extension shown in Diagram 10.</text>
+
+  <!-- scale 12 px per inch: 24=288, 25=300, post 3.5=42 -->
+  <g transform="translate(245 150)">
+    <rect class="floor" x="0" y="0" width="330" height="300"/>
+    <path class="walnut" d="M0,0 L321,0 L321,258 L288,258 L288,300 L0,300 Z" opacity=".88"/>
+    <rect class="ap" x="-40" y="0" width="40" height="300"/>
+    <rect class="ap" x="0" y="-26" width="321" height="26"/>
+    <rect class="bw" x="321" y="0" width="9" height="258"/>
+    <rect class="oak" x="288" y="258" width="42" height="42"/>
+    <rect class="shadow" x="280" y="258" width="8" height="42"/>
+    <rect class="shadow" x="0" y="292" width="288" height="8"/>
+    <rect class="walnut" x="0" y="278" width="288" height="22"/>
+    <line class="line" x1="0" y1="0" x2="321" y2="0"/>
+    <line class="line" x1="0" y1="300" x2="288" y2="300"/>
+    <line class="line" x1="0" y1="0" x2="0" y2="300"/>
+    <line class="line" x1="321" y1="0" x2="321" y2="258"/>
+    <line class="line" x1="321" y1="258" x2="288" y2="258"/>
+    <line class="line" x1="288" y1="258" x2="288" y2="300"/>
+    <line class="line" x1="288" y1="258" x2="330" y2="258"/>
+    <line class="line" x1="330" y1="258" x2="330" y2="300"/>
+    <line class="line" x1="330" y1="300" x2="288" y2="300"/>
+    <text class="label" x="96" y="150">floating walnut platform top</text>
+    <text class="label" x="93" y="292">tokogamachi front beam</text>
+    <text class="label" x="-35" y="142" transform="rotate(-90 -35 142)">south recess beyond</text>
+    <text class="label" x="34" y="-9">AP back wall</text>
+    <text class="label" x="294" y="282">post</text>
+    <text class="label" x="256" y="245">stepped cutout</text>
+    <line class="dash" x1="24" y1="216" x2="264" y2="216"/>
+    <line class="dash" x1="24" y1="96" x2="264" y2="96"/>
+    <text class="label" x="110" y="208">batten 1</text>
+    <text class="label" x="110" y="88">batten 2</text>
+  </g>
+
+  <g transform="translate(245 150)">
+    <line class="dim" x1="0" y1="-52" x2="288" y2="-52"/>
+    <line class="thin" x1="0" y1="-62" x2="0" y2="0"/>
+    <line class="thin" x1="288" y1="-62" x2="288" y2="0"/>
+    <text class="small" x="112" y="-63">24 in clear to post face</text>
+    <line class="dim" x1="-70" y1="0" x2="-70" y2="300"/>
+    <line class="thin" x1="-80" y1="0" x2="0" y2="0"/>
+    <line class="thin" x1="-80" y1="300" x2="0" y2="300"/>
+    <text class="small" x="-125" y="165" transform="rotate(-90 -125 165)">25 in FV</text>
+    <line class="dim" x1="288" y1="-30" x2="330" y2="-30"/>
+    <text class="small" x="293" y="-41">3.5 in</text>
+  </g>
+
+  <g transform="translate(640 150)">
+    <rect x="0" y="0" width="285" height="195" fill="#fffdf8" stroke="#2f2a25" stroke-width="1.5"/>
+    <text class="small" x="16" y="30">Plan notes</text>
+    <text class="label" x="16" y="60">Top grain runs front-to-back.</text>
+    <text class="label" x="16" y="84">Movement is south-to-north.</text>
+    <text class="label" x="16" y="108">Side scribes hide movement gaps.</text>
+    <text class="label" x="16" y="132">Do not glue top to walls or base.</text>
+    <text class="label" x="16" y="156">For full south extension, see 10.</text>
+  </g>
+</svg>
