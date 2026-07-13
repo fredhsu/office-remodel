@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">Module E E.1.3 framed divider construction and Module A interface</title>
+  <desc id="desc">Divider elevation and plan showing tokobashira, rear stile, top rail, bottom shoe, plywood capture, shelf landing load path, future-floor height rule, and independent Module A clearance.</desc>
+  <defs>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#2c2926}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4d5c65}.oak{fill:#c8a56f;stroke:#302c28;stroke-width:2}.frame{fill:#b08d61;stroke:#302c28;stroke-width:2}.panel{fill:#d9d3c7;stroke:#302c28;stroke-width:2}.ap{fill:#6c6a55;stroke:#302c28;stroke-width:1}.bw{fill:#eee8dc;stroke:#302c28;stroke-width:1}.steel{fill:#71818b;stroke:#302c28;stroke-width:2}.wall{fill:#ece7dc;stroke:#302c28;stroke-width:2}.floor{fill:#d5cec1;stroke:#302c28;stroke-width:2}.landing{fill:#c8a56f;stroke:#6f5737;stroke-width:2;stroke-dasharray:7 5;opacity:.65}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.5;stroke-dasharray:7 5;fill:none}.hidden{stroke:#6f5737;stroke-width:1.6;stroke-dasharray:7 5;fill:none}.load{stroke:#9a3b2f;stroke-width:2.5;fill:none}.dim{stroke:#4d5c65;stroke-width:1.2;fill:none}</style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#625b55"/></marker>
+    <marker id="loadArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#9a3b2f"/></marker>
+    <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4d5c65"/></marker>
+  </defs>
+  <rect width="1200" height="920" fill="#fff"/>
+  <text x="45" y="42" class="title">Module E E.1.3 — complete framed-divider construction</text>
+  <text x="45" y="68" class="s">Corrected overview · AP/tokonoma face shown · hidden landing dashed · bottom shoe bears directly on subfloor</text>
+
+  <!-- Side elevation -->
+  <text x="55" y="108" class="h">A. Side elevation — looking squarely at the Antique Pewter face</text>
+  <rect x="70" y="125" width="720" height="470" class="wall"/>
+
+  <!-- panel is drawn first so frame overlaps show groove engagement -->
+  <rect x="142" y="152" width="556" height="386" class="panel"/>
+  <rect x="142" y="152" width="7" height="386" class="ap"/>
+  <rect x="691" y="152" width="7" height="386" class="bw"/>
+
+  <!-- perimeter frame -->
+  <rect x="100" y="130" width="58" height="430" class="oak"/>
+  <rect x="690" y="130" width="38" height="430" class="frame"/>
+  <rect x="150" y="130" width="540" height="34" class="frame"/>
+  <rect x="150" y="526" width="540" height="34" class="frame"/>
+
+  <!-- groove engagement indicators -->
+  <path d="M142 164 H160 M680 164 H698 M142 526 H160 M680 526 H698" class="hidden"/>
+  <path d="M150 152 V172 M690 152 V172 M150 518 V538 M690 518 V538" class="hidden"/>
+
+  <!-- hidden upper landing on BW face -->
+  <rect x="410" y="252" width="280" height="22" class="landing"/>
+  <path d="M400 245 H420 V281 H400" class="landing"/>
+  <circle cx="438" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
+  <circle cx="505" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
+  <circle cx="572" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
+  <circle cx="639" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
+
+  <!-- floor and bottom anchors: no gap -->
+  <rect x="70" y="560" width="720" height="35" class="floor"/>
+  <path d="M215 520 H240 V548 H265 V560 H228 V542 H215 Z" class="steel"/>
+  <path d="M390 520 H415 V548 H440 V560 H403 V542 H390 Z" class="steel"/>
+  <path d="M565 520 H590 V548 H615 V560 H578 V542 H565 Z" class="steel"/>
+  <path d="M240 538 V570 M415 538 V570 M590 538 V570" class="thin"/>
+
+  <!-- load path -->
+  <path d="M520 212 V247" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M548 286 V510" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M355 345 H170" class="load" marker-end="url(#loadArrow)"/>
+  <path d="M565 345 H680" class="load" marker-end="url(#loadArrow)"/>
+
+  <!-- labels -->
+  <text x="102" y="118" class="s">front / room</text>
+  <text x="665" y="118" class="s">back wall</text>
+  <text x="96" y="350" class="s" transform="rotate(-90 96 350)">3 1/2 in rift-oak tokobashira</text>
+  <text x="716" y="360" class="s" transform="rotate(-90 716 360)">1 1/2 × 2 in solid rear stile</text>
+  <text x="390" y="151" class="s">1 1/2 in-square top rail</text>
+  <text x="375" y="551" class="s">1 1/2 in-square bottom shoe</text>
+  <text x="375" y="370" class="h">3/4 in plywood shear panel</text>
+  <text x="388" y="393" class="s">captured about 1/4 in on all four edges</text>
+  <text x="418" y="241" class="s">hidden upper-shelf landing on BW face</text>
+  <text x="430" y="291" class="s">four AP-side fastener heads; rear end housed/pinned into stile</text>
+  <text x="150" y="620" class="s">Shoe bears on subfloor; future floating floor stops clear. Record shoe/post anchors before templating Module A.</text>
+
+  <!-- dimensions -->
+  <line x1="820" y1="130" x2="820" y2="560" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="865" y="585" class="dimtxt">top datum = 80 in AFF</text>
+  <text x="865" y="605" class="dimtxt">physical Hp = 80 in + F</text>
+  <line x1="150" y1="645" x2="690" y2="645" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="420" y="665" text-anchor="middle" class="dimtxt">about 21 1/2 in from post rear to back wall FV</text>
+
+  <!-- load-path notes -->
+  <text x="865" y="135" class="h">Structural load path</text>
+  <text x="865" y="170" class="t">Shelf → landing</text>
+  <text x="865" y="197" class="t">→ shear panel + rear stile</text>
+  <text x="865" y="224" class="t">→ top/bottom frame</text>
+  <text x="865" y="251" class="t">→ post + shoe/subfloor</text>
+  <text x="865" y="295" class="t">Out-of-plane racking</text>
+  <text x="865" y="322" class="t">→ four-edge-captured panel</text>
+  <text x="865" y="349" class="t">→ rectangular perimeter frame</text>
+  <text x="865" y="393" class="t">Rear wall fasteners:</text>
+  <text x="865" y="420" class="t">framing anchors if available;</text>
+  <text x="865" y="447" class="t">toggles are anti-bow only.</text>
+  <text x="865" y="491" class="t">Platform and Module A</text>
+  <text x="865" y="518" class="t">do not touch/carry the divider.</text>
+  <text x="865" y="545" class="t">A plinth clears shoe/anchors.</text>
+
+  <!-- Plan -->
+  <text x="55" y="710" class="h">B. Plan at mid-height — frame offset and fixed finish datum</text>
+  <rect x="70" y="730" width="720" height="130" fill="#faf9f6" stroke="#b5afa8"/>
+  <text x="85" y="748" class="s">Module A / Ballet White side · maintain J ≈1/8 in shadow gap</text>
+  <text x="85" y="848" class="s">Tokonoma / Antique Pewter side — fixed datum</text>
+
+  <rect x="105" y="750" width="70" height="90" class="oak"/>
+  <rect x="160" y="790" width="535" height="24" class="panel"/>
+  <rect x="160" y="808" width="535" height="6" class="ap"/>
+  <rect x="160" y="790" width="535" height="6" class="bw"/>
+  <rect x="690" y="760" width="40" height="54" class="frame"/>
+  <line x1="730" y1="730" x2="730" y2="860" class="line"/>
+
+  <path d="M150 790 H175 V814 H150" class="hidden"/>
+  <path d="M680 790 H705 V814 H680" class="hidden"/>
+  <line x1="160" y1="814" x2="730" y2="814" class="dash"/>
+
+  <text x="110" y="880" class="s">post groove</text>
+  <text x="280" y="780" class="s">offset AP rabbet; rear screws/extra stile project toward Module A</text>
+  <text x="503" y="838" class="s">AP panel/frame face remains coplanar for the platform datum</text>
+  <text x="680" y="880" class="s">rear stile at back wall</text>
+
+  <text x="835" y="725" class="h">Material options</text>
+  <text x="835" y="758" class="t">Rear stile: solid KD DF/poplar</text>
+  <text x="835" y="785" class="t">or selected/milled KD framing stock.</text>
+  <text x="835" y="825" class="t">Top rail/bottom shoe:</text>
+  <text x="835" y="852" class="t">same solid options or laminated</text>
+  <text x="835" y="879" class="t">void-free cabinet-plywood strips.</text>
+
+  <text x="45" y="908" class="s">Diagrammatic only. Hp, panel size, grooves, anchors, post joints, Module A shadow/rear gaps, and platform/plinth clearances derive from field verification.</text>
+</svg>

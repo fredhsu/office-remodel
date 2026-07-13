@@ -20,10 +20,10 @@
   <rect x="80" y="591" width="240" height="24" class="walnut"/>
   <rect x="355" y="481" width="445" height="134" class="walnut"/>
   <line x1="577" y1="481" x2="577" y2="615" class="thin"/>
-  <path d="M380 397 H610" class="oak" stroke-width="12"/>
-  <path d="M585 315 H780" class="oak" stroke-width="12"/>
+  <path d="M380 315 H610" class="oak" stroke-width="12"/>
+  <path d="M585 397 H780" class="oak" stroke-width="12"/>
   <rect x="574" y="315" width="14" height="82" class="oak"/>
-  <path d="M585 315 v-24 h34" class="oak" stroke-width="8" fill="none"/>
+  <path d="M600 315 v-24 h34" class="oak" stroke-width="8" fill="none"/>
 
   <text x="200" y="410" text-anchor="middle" class="h" fill="#fff">TOKONOMA</text>
   <text x="200" y="434" text-anchor="middle" class="s" fill="#fff">24 in clear</text>
@@ -31,7 +31,7 @@
   <text x="577" y="265" text-anchor="middle" class="h">Decorative chigaidana</text>
   <text x="577" y="286" text-anchor="middle" class="s">14–16 in deep · display loads</text>
   <text x="577" y="548" text-anchor="middle" class="h" fill="#fff">Module A jibukuro</text>
-  <text x="577" y="570" text-anchor="middle" class="s" fill="#fff">vented plywood shear back · service pocket</text>
+  <text x="577" y="570" text-anchor="middle" class="s" fill="#fff">full-width cabinet · north storage open to printer bay</text>
 
   <line x1="80" y1="645" x2="320" y2="645" class="thin" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
   <text x="200" y="665" text-anchor="middle" class="dim">24 in</text>
@@ -47,7 +47,7 @@
   <text x="900" y="112" class="h">Locked simplifications</text>
   <circle cx="915" cy="145" r="4" fill="#72503c"/><text x="930" y="150" class="t">Module C omitted</text>
   <circle cx="915" cy="177" r="4" fill="#72503c"/><text x="930" y="182" class="t">Vented shear back replaces ladder frame</text>
-  <circle cx="915" cy="209" r="4" fill="#72503c"/><text x="930" y="214" class="t">North pocket = vent/service chase</text>
+  <circle cx="915" cy="209" r="4" fill="#72503c"/><text x="930" y="214" class="t">Open north pocket = low-load storage only</text>
   <circle cx="915" cy="241" r="4" fill="#72503c"/><text x="930" y="246" class="t">Shallow positively supported shelves</text>
   <circle cx="915" cy="273" r="4" fill="#72503c"/><text x="930" y="278" class="t">Split tokonoma platform</text>
   <circle cx="915" cy="305" r="4" fill="#72503c"/><text x="930" y="310" class="t">Mounted, serviceable electrical</text>
@@ -63,4 +63,3 @@
 
   <text x="50" y="720" class="s">Colors are diagrammatic: walnut brown · rift oak tan · Ballet White · Antique Pewter. This schematic does not replace field templates.</text>
 </svg>
-

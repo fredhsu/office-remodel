@@ -3,7 +3,7 @@
 ## Revision D.2 · split platform
 
 **Status:** Shop-ready except dimensions marked **FV**  
-**Governing documents:** `../Closet_Build_Spec_v1_22.md` v1.23 and `../Closet_Cut_List_v1_26.md` v1.27
+**Governing documents:** `../Closet_Build_Spec_v1_22.md` v1.28, `../Closet_Cut_List_v1_26.md` v1.32, and `../Module_E_Divider_Tokobashira_Shop_Spec_E1.md`
 
 ## 1. Design intent
 
@@ -37,13 +37,14 @@ The former `13 + 24 + 2 3/4 = 39 3/4 in` solid top is deleted.
 
 ## 3. Partition, post, and framing gate
 
-- One 3/4 in paint-grade plywood divider runs behind the tokobashira.
+- Module E E.1 governs the divider/post construction. It is an independent framed shear panel: tokobashira front post, concealed rear stile, top rail, subfloor-anchored bottom shoe, and 3/4 in plywood housed on all four edges.
 - Divider face toward tokonoma: Antique Pewter.
 - Divider face toward Module A/B: Ballet White.
-- Divider bears on its own subfloor-fixed base cleat; the platform does not carry it.
-- Divider front is captured by the post or concealed hardware.
-- Divider rear and head attachments must land in verified framing where they carry structural restraint.
-- The tokobashira and divider head cleat may be installed only after the 80 in head framing and concealed utilities are verified.
+- Divider bears on its own grooved bottom shoe anchored to the subfloor; the platform does not carry it.
+- Divider front is housed in the post groove or captured by the E.1 concealed-cleat fallback.
+- Divider rear is captured by the independent rear stile; no exact back-wall stud alignment is assumed.
+- Structural top rail connects post to rear stile and anchors to verified head framing where available.
+- The tokobashira, bottom shoe, and top-rail head anchors may be installed only after framing and concealed utilities are verified.
 
 Japanese post joints remain preferred where the existing structure can accept them:
 
@@ -142,7 +143,7 @@ Use the blind dovetail only after a successful full-size scrap mockup. The house
 
 Before cutting walnut:
 
-1. Install or accurately mock the divider and post.
+1. Install or accurately mock the complete E.1 framed divider and post.
 2. Make a rigid full-size template of the main top, including the north offset and reveals.
 3. Make a separate template for the south wing.
 4. Carry the main template through the opening and place/remove it using the proposed sequence.
@@ -156,7 +157,7 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 
 1. Verify WD, DD, F, post/divider position, south recess, front datum, framing, and utilities.
 2. Patch/paint the back and south recess AP.
-3. Install or accurately mock the divider/post after the framing gate passes.
+3. Install or accurately mock the complete E.1 framed divider/post after the framing gate passes.
 4. Complete the two-piece template and insertion test.
 5. Mill/glue/flatten the main walnut top oversize.
 6. Cut and fit the batten dovetails from the approved template.
@@ -182,6 +183,7 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 - Platform top is 4 in above future finished floor.
 - Tokogamachi is straight, level, and 24 in FV.
 - Divider and post do not bear on the platform.
+- Platform framing remains clear of the divider bottom shoe, bottom anchors, rear stile, and tokobashira base.
 - Head/post attachments were selected only after framing/utility verification.
 - LED source is concealed and serviceable.
 - Future floating floor is not pinned by the platform.
@@ -192,4 +194,4 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 
 ---
 
-*D.2 — separates the concealed south wing from the solid main top; corrects movement basis and batten length; requires full-size insertion testing; preserves the visible tokogamachi, battens, post relationship, and Japanese joinery options while allowing practical hidden connections.*
+*D.2 — separates the concealed south wing from the solid main top; corrects movement basis and batten length; requires full-size insertion testing; preserves the visible tokogamachi, battens, post relationship, and Japanese joinery options while allowing practical hidden connections. Divider/post construction is superseded and governed by Module E E.1’s independent framed shear panel.*

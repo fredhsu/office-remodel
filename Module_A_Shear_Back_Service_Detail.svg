@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1250" viewBox="0 0 1600 1250" role="img" aria-labelledby="title desc">
+  <title id="title">Module A A.6 shear back, ventilation, anchor, and service detail</title>
+  <desc id="desc">Full-width rear elevation and sections showing the open north storage pocket, low curb and rear boundary stile, intact-preferred shear back, conditional vent opening within the printer bay, anchor rails, equipment board, and thermal tests.</desc>
+  <defs>
+    <style>
+      .page{fill:#f7f4ee}.panel{fill:#fffdf8;stroke:#302b26;stroke-width:2}.ply{fill:#d9b875;stroke:#302b26;stroke-width:2}.rail{fill:#a96f3d;stroke:#302b26;stroke-width:2}.closed{fill:#dedbd4;stroke:#5f5a54;stroke-width:2;stroke-dasharray:8 6}.cut{fill:#f7f4ee;stroke:#302b26;stroke-width:2}.service{fill:#d7e3e8;stroke:#2e5d71;stroke-width:2}.hot{fill:#f2c4aa;stroke:#9b3e21;stroke-width:2}.wall{fill:#d6d6d6;stroke:#302b26;stroke-width:2}.stud{fill:#bf8a55;stroke:#302b26;stroke-width:2}.shim{fill:#f0cf79;stroke:#302b26;stroke-width:2}.title{font:700 42px Arial,sans-serif;fill:#302b26}.section{font:700 28px Arial,sans-serif;fill:#302b26}.label{font:22px Arial,sans-serif;fill:#302b26}.small{font:18px Arial,sans-serif;fill:#514a42}.tiny{font:16px Arial,sans-serif;fill:#514a42}.dash{stroke:#302b26;stroke-width:2;fill:none;stroke-dasharray:8 6}.flow{stroke:#b44727;stroke-width:4;fill:none;marker-end:url(#red)}.leader{stroke:#302b26;stroke-width:2;fill:none;marker-end:url(#a)}.dim{stroke:#302b26;stroke-width:2;fill:none;marker-start:url(#a);marker-end:url(#a)}.warning{fill:#fff0e6;stroke:#b44727;stroke-width:2}
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#302b26"/></marker>
+    <marker id="red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b44727"/></marker>
+  </defs>
+  <rect class="page" width="1600" height="1250"/>
+  <text class="title" x="60" y="65">Module A — Shear Back, Service, and Ventilation Detail</text>
+  <text class="small" x="60" y="98">A.6 · diagram locates protected zones; final opening sizes follow the printer/slide mockup and manufacturer clearances</text>
+
+  <rect class="panel" x="45" y="125" width="970" height="760" rx="8"/>
+  <text class="section" x="70" y="170">1. Rear elevation — plywood must remain one connected shear sheet</text>
+  <g transform="translate(120 225)">
+    <rect class="ply" x="0" y="0" width="820" height="555"/>
+    <rect class="closed" x="680" y="0" width="140" height="555"/>
+    <rect class="rail" x="0" y="0" width="820" height="42" opacity=".78"/>
+    <rect class="rail" x="0" y="513" width="820" height="42" opacity=".78"/>
+    <rect class="rail" x="0" y="235" width="820" height="50" opacity=".78"/>
+    <rect class="cut" x="75" y="86" width="405" height="270" rx="40"/>
+    <text class="label" x="140" y="205">conditional rear ventilation opening</text>
+    <text class="small" x="175" y="235">verified open rear air path only</text>
+    <rect class="service" x="520" y="105" width="125" height="210" rx="8"/>
+    <circle cx="540" cy="125" r="5" fill="#2e5d71"/><circle cx="625" cy="125" r="5" fill="#2e5d71"/><circle cx="540" cy="295" r="5" fill="#2e5d71"/><circle cx="625" cy="295" r="5" fill="#2e5d71"/>
+    <text class="small" x="530" y="190">removable</text><text class="small" x="526" y="215">equipment</text><text class="small" x="545" y="240">board</text>
+    <line x1="680" y1="0" x2="680" y2="555" stroke="#9b2c2c" stroke-width="3" stroke-dasharray="10 7"/>
+    <text class="tiny" x="700" y="145" transform="rotate(90 700 145)">open boundary · curb + rear stile only</text>
+    <text class="tiny" x="735" y="190" transform="rotate(90 735 190)">open storage pocket</text>
+    <g fill="#302b26">
+      <circle cx="20" cy="20" r="5"/><circle cx="90" cy="20" r="5"/><circle cx="160" cy="20" r="5"/><circle cx="230" cy="20" r="5"/><circle cx="300" cy="20" r="5"/><circle cx="370" cy="20" r="5"/><circle cx="440" cy="20" r="5"/><circle cx="510" cy="20" r="5"/><circle cx="580" cy="20" r="5"/><circle cx="650" cy="20" r="5"/><circle cx="720" cy="20" r="5"/><circle cx="800" cy="20" r="5"/>
+      <circle cx="20" cy="535" r="5"/><circle cx="90" cy="535" r="5"/><circle cx="160" cy="535" r="5"/><circle cx="230" cy="535" r="5"/><circle cx="300" cy="535" r="5"/><circle cx="370" cy="535" r="5"/><circle cx="440" cy="535" r="5"/><circle cx="510" cy="535" r="5"/><circle cx="580" cy="535" r="5"/><circle cx="650" cy="535" r="5"/><circle cx="720" cy="535" r="5"/><circle cx="800" cy="535" r="5"/>
+      <circle cx="20" cy="90" r="5"/><circle cx="20" cy="160" r="5"/><circle cx="20" cy="230" r="5"/><circle cx="20" cy="300" r="5"/><circle cx="20" cy="370" r="5"/><circle cx="20" cy="440" r="5"/>
+      <circle cx="800" cy="90" r="5"/><circle cx="800" cy="160" r="5"/><circle cx="800" cy="230" r="5"/><circle cx="800" cy="300" r="5"/><circle cx="800" cy="370" r="5"/><circle cx="800" cy="440" r="5"/>
+    </g>
+    <line class="dim" x1="0" y1="-15" x2="75" y2="-15"/><text class="tiny" x="0" y="-22">≥3&quot; perimeter</text>
+    <line class="leader" x1="250" y1="390" x2="117" y2="340"/><text class="small" x="258" y="395">inside radius ≥2&quot;</text>
+    <line class="leader" x1="520" y1="450" x2="520" y2="285"/><text class="small" x="370" y="475">2-1/2&quot; reinforced rail; do not cut</text>
+    <text class="small" x="95" y="510">≥3&quot; connected ligament between every opening and edge</text>
+    <text class="tiny" x="70" y="590">Back screws: approximately 4&quot; o.c. perimeter; 6&quot; o.c. intermediate rails. Predrill and keep ≥3/4&quot; from plywood edges.</text>
+  </g>
+
+  <rect class="panel" x="1045" y="125" width="510" height="380" rx="8"/>
+  <text class="section" x="1070" y="170">2. Anchor section</text>
+  <g transform="translate(1100 220)">
+    <rect class="ply" x="0" y="35" width="35" height="180"/>
+    <rect class="rail" x="35" y="65" width="170" height="120"/>
+    <rect class="shim" x="205" y="85" width="45" height="80"/>
+    <rect class="wall" x="250" y="30" width="55" height="190"/>
+    <rect class="stud" x="305" y="30" width="85" height="190"/>
+    <line class="leader" x1="12" y1="125" x2="350" y2="125"/>
+    <text class="tiny" x="0" y="225">1/2&quot; back</text><text class="tiny" x="70" y="95">anchor rail</text><text class="tiny" x="172" y="225">solid RA spacer</text>
+    <text class="tiny" x="0" y="250">Listed cabinet screw sized for wall build-up</text>
+    <text class="tiny" x="0" y="272">and ≥1-1/2&quot; embedment in verified framing; no stacked shims</text>
+  </g>
+
+  <rect class="panel" x="1045" y="535" width="510" height="350" rx="8"/>
+  <text class="section" x="1070" y="580">3. Accessible-bay rules</text>
+  <rect class="service" x="1080" y="615" width="185" height="105" rx="8"/>
+  <text class="small" x="1105" y="655">driver / listed</text><text class="small" x="1105" y="683">power strip tray</text>
+  <path class="dash" d="M1265 665H1360V625H1480"/><text class="tiny" x="1310" y="615">mains path</text>
+  <path d="M1265 700H1395V760H1480" stroke="#2e5d71" stroke-width="3" fill="none"/><text class="tiny" x="1320" y="790">low-voltage path</text>
+  <path class="flow" d="M1100 815C1190 770 1300 805 1390 735S1490 640 1490 600"/>
+  <text class="tiny" x="1090" y="845">hot air rises to unobstructed top-deck outlet</text>
+  <text class="tiny" x="1085" y="735">Keep cords, cable loop, and service parts outside slide travel.</text>
+
+  <rect class="panel" x="45" y="915" width="1510" height="270" rx="8"/>
+  <text class="section" x="70" y="960">4. Required tests before acceptance</text>
+  <text class="small" x="85" y="1005">□ Racking: back installed, wall anchors loose; diagonals stable and joints remain seated under firm hand load.</text>
+  <text class="small" x="85" y="1040">□ Fasteners: no split cleats, stripped plywood, face breakthrough, or opening-edge cracking.</text>
+  <text class="small" x="85" y="1075">□ Anchors: verified framing only; toggles anti-bow; locate utilities first.</text>
+  <text class="small" x="85" y="1110">□ Thermal: log intake, side/rear clearance, equipment board, and top outlet.</text>
+  <text class="small" x="85" y="1145">□ Access: bins withdraw freely; curb, driver, strip, stops, and cables remain secure.</text>
+  <rect class="warning" x="970" y="985" width="530" height="135" rx="8"/>
+  <text class="small" x="995" y="1020">Do not guess vent area or allow closed-door printing.</text>
+  <text class="small" x="995" y="1055">Follow printer and electrical equipment instructions.</text>
+  <text class="small" x="995" y="1090">Enlarge vents or add a serviceable fan if the test fails.</text>
+  <text class="small" x="60" y="1225">NOT TO SCALE · Diagram does not substitute for framing/utility verification or local electrical requirements · coordinated 2026-07-12</text>
+</svg>

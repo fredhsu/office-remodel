@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+  <defs>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#2c2926}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4d5c65}.ply{fill:#ded5c7;stroke:#302c28;stroke-width:2}.oak{fill:#c8a56f;stroke:#302c28;stroke-width:2}.oakdark{fill:#a9824d;stroke:#302c28;stroke-width:2}.shelf{fill:#d4b784;stroke:#302c28;stroke-width:2}.paintap{fill:#6c6a55;stroke:#302c28;stroke-width:1}.paintbw{fill:#eee8dc;stroke:#302c28;stroke-width:1}.metal{fill:#71818b;stroke:#302c28;stroke-width:1.5}.plug{fill:#6c6a55;stroke:#302c28;stroke-width:1}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.4;stroke-dasharray:6 5;fill:none}.dim{stroke:#4d5c65;stroke-width:1.2;fill:none}.load{stroke:#9a3b2f;stroke-width:2.5;fill:none}</style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#625b55"/></marker>
+    <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4d5c65"/></marker>
+    <marker id="loadArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#9a3b2f"/></marker>
+  </defs>
+  <rect width="1200" height="860" fill="#fff"/>
+  <text x="45" y="42" class="title">Module B — south oak landing-strip attachment</text>
+  <text x="45" y="68" class="s">Revision B.3 · attachment to the 3/4 in plywood tokonoma/toko-waki divider · upper south shelf shown</text>
+
+  <!-- Section -->
+  <rect x="45" y="100" width="530" height="450" fill="#faf9f6" stroke="#b5afa8"/>
+  <text x="65" y="132" class="h">A. Horizontal section through landing strip</text>
+  <text x="90" y="165" class="s">Tokonoma / Antique Pewter</text>
+  <text x="370" y="165" class="s">Toko-waki / Ballet White</text>
+
+  <!-- divider and paint layers -->
+  <rect x="240" y="195" width="90" height="280" class="ply"/>
+  <rect x="232" y="195" width="8" height="280" class="paintap"/>
+  <rect x="330" y="195" width="8" height="280" class="paintbw"/>
+
+  <!-- dado and landing -->
+  <rect x="315" y="255" width="23" height="160" fill="#fff" stroke="none"/>
+  <rect x="315" y="255" width="120" height="160" class="oak"/>
+  <path d="M435 290 H530 V380 H435 V352 H405 V318 H435 Z" class="shelf"/>
+  <circle cx="420" cy="335" r="7" fill="#4f3424" stroke="#302c28"/>
+
+  <!-- screws -->
+  <path d="M246 300 H405" class="metal" stroke-width="9"/>
+  <path d="M246 370 H405" class="metal" stroke-width="9"/>
+  <path d="M246 292 l-12 8 l12 8" class="metal"/>
+  <path d="M246 362 l-12 8 l12 8" class="metal"/>
+  <circle cx="238" cy="300" r="12" class="plug"/>
+  <circle cx="238" cy="370" r="12" class="plug"/>
+
+  <!-- labels -->
+  <text x="70" y="250" class="s">countersunk fastener heads</text>
+  <text x="70" y="268" class="s">filled/plugged + repainted AP</text>
+  <line x1="188" y1="275" x2="235" y2="300" class="thin" marker-end="url(#arrow)"/>
+  <text x="344" y="232" class="s">1/8 in-deep dado</text>
+  <line x1="395" y1="238" x2="325" y2="265" class="thin" marker-end="url(#arrow)"/>
+  <text x="355" y="446" class="s">1 in-thick × 2 in-high oak landing strip</text>
+  <line x1="460" y1="434" x2="420" y2="402" class="thin" marker-end="url(#arrow)"/>
+  <text x="440" y="278" class="s">upper south shelf</text>
+  <text x="442" y="405" class="s">front draw-pin</text>
+  <line x1="475" y1="393" x2="426" y2="342" class="thin" marker-end="url(#arrow)"/>
+
+  <!-- dimensions -->
+  <line x1="240" y1="495" x2="330" y2="495" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="285" y="516" text-anchor="middle" class="dimtxt">3/4 in divider</text>
+  <line x1="315" y1="535" x2="435" y2="535" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="375" y="547" text-anchor="middle" class="dimtxt">1 in strip before 1/8 in housing</text>
+
+  <!-- Plan -->
+  <rect x="605" y="100" width="550" height="450" fill="#faf9f6" stroke="#b5afa8"/>
+  <text x="625" y="132" class="h">B. Elevation along the 14–16 in shelf depth</text>
+  <rect x="660" y="180" width="420" height="90" class="ply"/>
+  <rect x="660" y="270" width="420" height="80" class="oak"/>
+  <line x1="660" y1="270" x2="1080" y2="270" class="line"/>
+  <rect x="1055" y="155" width="35" height="215" class="oakdark"/>
+  <path d="M1045 310 H1082" class="metal" stroke-width="7"/>
+  <text x="945" y="162" class="s">E-F01 concealed rear stile</text>
+  <line x1="1035" y1="168" x2="1065" y2="188" class="thin" marker-end="url(#arrow)"/>
+
+  <!-- four fasteners -->
+  <g>
+    <circle cx="710" cy="225" r="13" class="metal"/><path d="M701 216 L719 234 M719 216 L701 234" class="thin"/>
+    <circle cx="820" cy="225" r="13" class="metal"/><path d="M811 216 L829 234 M829 216 L811 234" class="thin"/>
+    <circle cx="930" cy="225" r="13" class="metal"/><path d="M921 216 L939 234 M939 216 L921 234" class="thin"/>
+    <circle cx="1040" cy="225" r="13" class="metal"/><path d="M1031 216 L1049 234 M1049 216 L1031 234" class="thin"/>
+  </g>
+  <text x="675" y="375" class="s">four #10 or #12 × 1 1/2 in flat-head screws, approximately 4–5 in apart</text>
+  <text x="675" y="397" class="s">predrill oak; do not let screw tips exit the visible strip face</text>
+  <line x1="710" y1="420" x2="1040" y2="420" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="875" y="442" text-anchor="middle" class="dimtxt">14–16 in shelf depth FV</text>
+  <text x="675" y="470" class="s">The shallow dado carries vertical shear and alignment.</text>
+  <text x="675" y="490" class="s">Fasteners clamp the strip to the plywood shear panel.</text>
+  <text x="675" y="510" class="s">Rear end is housed about 1/4 in or pinned/screwed into E-F01.</text>
+  <text x="675" y="530" class="s">The ebizuka supports the shelf’s north end; no rear cleat is used behind it.</text>
+
+  <!-- Alternate -->
+  <rect x="45" y="585" width="720" height="220" fill="#faf9f6" stroke="#b5afa8"/>
+  <text x="65" y="617" class="h">C. Demountable alternate — machine screws and threaded inserts</text>
+  <rect x="105" y="655" width="80" height="105" class="ply"/>
+  <rect x="185" y="675" width="190" height="65" class="oak"/>
+  <path d="M115 705 H285" class="metal" stroke-width="10"/>
+  <circle cx="115" cy="705" r="12" class="metal"/>
+  <rect x="270" y="690" width="35" height="30" class="metal"/>
+  <text x="405" y="680" class="s">Use 1/4-20 flat-head machine screws from the AP side</text>
+  <text x="405" y="703" class="s">into steel/brass threaded inserts centered in the oak strip.</text>
+  <text x="405" y="726" class="s">Use three or four fasteners; confirm insert depth in the 1 in stock.</text>
+  <text x="405" y="749" class="s">Leave heads accessible under removable painted plugs if future removal matters.</text>
+
+  <!-- sequence and warning -->
+  <rect x="795" y="585" width="360" height="220" fill="#f7f1e8" stroke="#b5afa8"/>
+  <text x="815" y="617" class="h">Installation sequence</text>
+  <text x="815" y="650" class="t">1. Route dado before painting.</text>
+  <text x="815" y="677" class="t">2. Dry-fit strip and shelf joint.</text>
+  <text x="815" y="704" class="t">3. Drill/countersink from AP side.</text>
+  <text x="815" y="731" class="t">4. Fasten strip; plug and paint.</text>
+  <text x="815" y="758" class="t">5. Install rear cleat, then shelf.</text>
+  <text x="815" y="788" class="s">Do not rely on screws threaded only into 3/4 in plywood.</text>
+
+  <path d="M460 195 V250" class="load" marker-end="url(#loadArrow)"/>
+  <text x="475" y="215" class="s" fill="#9a3b2f">display load</text>
+  <text x="45" y="840" class="s">Final fastener count and length must be confirmed from actual plywood caliper, dado depth, oak thickness, and the selected rear support. Display loads only.</text>
+</svg>
