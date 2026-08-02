@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
   <title id="title">Module E E.1.3 framed divider construction and Module A interface</title>
-  <desc id="desc">Divider elevation and plan showing tokobashira, rear stile, top rail, bottom shoe, plywood capture, shelf landing load path, future-floor height rule, and independent Module A clearance.</desc>
+  <desc id="desc">Superseded E.1.3 divider and former shelf-landing concepts; use E.1.5 and B.4 current documents.</desc>
   <defs>
     <style>
       .title{font:700 25px Arial,sans-serif;fill:#2c2926}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4d5c65}.oak{fill:#c8a56f;stroke:#302c28;stroke-width:2}.frame{fill:#b08d61;stroke:#302c28;stroke-width:2}.panel{fill:#d9d3c7;stroke:#302c28;stroke-width:2}.ap{fill:#6c6a55;stroke:#302c28;stroke-width:1}.bw{fill:#eee8dc;stroke:#302c28;stroke-width:1}.steel{fill:#71818b;stroke:#302c28;stroke-width:2}.wall{fill:#ece7dc;stroke:#302c28;stroke-width:2}.floor{fill:#d5cec1;stroke:#302c28;stroke-width:2}.landing{fill:#c8a56f;stroke:#6f5737;stroke-width:2;stroke-dasharray:7 5;opacity:.65}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.5;stroke-dasharray:7 5;fill:none}.hidden{stroke:#6f5737;stroke-width:1.6;stroke-dasharray:7 5;fill:none}.load{stroke:#9a3b2f;stroke-width:2.5;fill:none}.dim{stroke:#4d5c65;stroke-width:1.2;fill:none}</style>
@@ -9,7 +9,7 @@
     <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4d5c65"/></marker>
   </defs>
   <rect width="1200" height="920" fill="#fff"/>
-  <text x="45" y="42" class="title">Module E E.1.3 — complete framed-divider construction</text>
+  <text x="45" y="42" class="title">SUPERSEDED Module E E.1.3 — historical divider concept</text>
   <text x="45" y="68" class="s" fill="#9a3b2f">SUPERSEDED E.1.3 — NON-GOVERNING. Use E.1.5 non-load-bearing spec and Rev C drawings.</text>
 
   <!-- Side elevation -->
@@ -31,13 +31,7 @@
   <path d="M142 164 H160 M680 164 H698 M142 526 H160 M680 526 H698" class="hidden"/>
   <path d="M150 152 V172 M690 152 V172 M150 518 V538 M690 518 V538" class="hidden"/>
 
-  <!-- hidden upper landing on BW face -->
-  <rect x="410" y="252" width="280" height="22" class="landing"/>
-  <path d="M400 245 H420 V281 H400" class="landing"/>
-  <circle cx="438" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
-  <circle cx="505" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
-  <circle cx="572" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
-  <circle cx="639" cy="263" r="5" fill="#6c6a55" stroke="#302c28"/>
+  <!-- former upper shelf landing and fastener symbols removed; current B.4 support bypasses E -->
 
   <!-- floor and bottom anchors: no gap -->
   <rect x="70" y="560" width="720" height="35" class="floor"/>
@@ -46,11 +40,7 @@
   <path d="M565 520 H590 V548 H615 V560 H578 V542 H565 Z" class="steel"/>
   <path d="M240 538 V570 M415 538 V570 M590 538 V570" class="thin"/>
 
-  <!-- load path -->
-  <path d="M520 212 V247" class="load" marker-end="url(#loadArrow)"/>
-  <path d="M548 286 V510" class="load" marker-end="url(#loadArrow)"/>
-  <path d="M355 345 H170" class="load" marker-end="url(#loadArrow)"/>
-  <path d="M565 345 H680" class="load" marker-end="url(#loadArrow)"/>
+  <!-- former E.1.3 shelf/load arrows removed -->
 
   <!-- labels -->
   <text x="102" y="118" class="s">front / room</text>
@@ -59,10 +49,10 @@
   <text x="716" y="360" class="s" transform="rotate(-90 716 360)">1 1/2 × 2 in solid rear stile</text>
   <text x="390" y="151" class="s">1 1/2 in-square top rail</text>
   <text x="375" y="551" class="s">1 1/2 in-square bottom shoe</text>
-  <text x="375" y="370" class="h">3/4 in plywood shear panel</text>
-  <text x="388" y="393" class="s">captured about 1/4 in on all four edges</text>
-  <text x="418" y="241" class="s">hidden upper-shelf landing on BW face</text>
-  <text x="430" y="291" class="s">four AP-side fastener heads; rear end housed/pinned into stile</text>
+  <text x="375" y="370" class="h">Former E.1.3 panel concept — superseded</text>
+  <text x="388" y="393" class="s">historical concept only — do not fabricate</text>
+  <text x="418" y="241" class="s">No shelf landing; use B.4 independent support</text>
+  <text x="430" y="291" class="s">former landing fastener instruction removed</text>
   <text x="150" y="620" class="s">Shoe bears on subfloor; future floating floor stops clear. Record shoe/post anchors before templating Module A.</text>
 
   <!-- dimensions -->
@@ -73,14 +63,14 @@
   <text x="420" y="665" text-anchor="middle" class="dimtxt">about 21 1/2 in from post rear to back wall FV</text>
 
   <!-- load-path notes -->
-  <text x="865" y="135" class="h">Structural load path</text>
-  <text x="865" y="170" class="t">Shelf → landing</text>
-  <text x="865" y="197" class="t">→ shear panel + rear stile</text>
-  <text x="865" y="224" class="t">→ top/bottom frame</text>
-  <text x="865" y="251" class="t">→ post + shoe/subfloor</text>
-  <text x="865" y="295" class="t">Out-of-plane racking</text>
-  <text x="865" y="322" class="t">→ four-edge-captured panel</text>
-  <text x="865" y="349" class="t">→ rectangular perimeter frame</text>
+  <text x="865" y="135" class="h">OBSOLETE E.1.3 — DO NOT USE</text>
+  <text x="865" y="170" class="t">Former shelf-landing reaction is prohibited.</text>
+  <text x="865" y="197" class="t">Use B.4 independent shelf supports.</text>
+  <text x="865" y="224" class="t">Use E.1.5 positional connections only.</text>
+  <text x="865" y="251" class="t">Module E is non-load-bearing.</text>
+  <text x="865" y="295" class="t">Current authority:</text>
+  <text x="865" y="322" class="t">E.1.5 spec + field record</text>
+  <text x="865" y="349" class="t">and Rev C drawings</text>
   <text x="865" y="393" class="t">Rear wall fasteners:</text>
   <text x="865" y="420" class="t">framing anchors if available;</text>
   <text x="865" y="447" class="t">toggles are anti-bow only.</text>
@@ -117,5 +107,5 @@
   <text x="835" y="852" class="t">same solid options or laminated</text>
   <text x="835" y="879" class="t">void-free cabinet-plywood strips.</text>
 
-  <text x="45" y="908" class="s">Diagrammatic only. Hp, panel size, grooves, anchors, post joints, Module A shadow/rear gaps, and platform/plinth clearances derive from field verification.</text>
+  <text x="45" y="908" class="s">HISTORICAL SHEET — DO NOT CUT OR FABRICATE. Use E.1.5 specification, field record, and Rev C drawings.</text>
 </svg>

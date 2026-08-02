@@ -10,7 +10,7 @@
 
 | Item | Recorded value / result | Initials/date |
 |---|---|---|
-| Future floor assembly `F` |  |  |
+| Future floor assembly `F` | Owner design range `0–3/4 in`; record eventual actual product/gap before flooring installation | Owner decision |
 | Cabinet south outside datum after Module E installation |  |  |
 | Clear portal width `B` |  |  |
 | Total cabinet span `W` to north wall |  |  |
@@ -26,10 +26,11 @@
 | Planning rear clearance `RA = D - C` |  |  |
 | Front plinth setback `PF` |  |  |
 | Plinth crossmember blank `LPC = C - PF - 1 1/2 in` |  |  |
-| Physical plinth height `Z = 1 1/2 in + F` |  |  |
+| Physical plinth height `Z = 1 1/2 in` above current subfloor |  |  |
 | Wall plane, north-wall scribe, and floor level |  |  |
 
-- [ ] Full-size cabinet-envelope insertion/removal test passes without binding at Module E or the north wall.
+- [ ] Full-size cabinet-envelope insertion/removal test passes through the dry-fit Module E/F geometry without binding at E, the future north liner/nosing, or the north wall.
+- [ ] Installation sequence records A before final Module F closure/liner work.
 - [ ] Removable/scribed north closure strategy is recorded and remains installable after the body is positioned.
 
 ## 2. Module E interface and floor
@@ -71,8 +72,8 @@
 
 | Item | Recorded value / result | Initials/date |
 |---|---|---|
-| Printer manufacturer/model/mass |  |  |
-| Printer overall and moving service envelope |  |  |
+| Printer manufacturer/model/mass | Brother HL-L3280CDW; official listed weight 33.9 lb with supplies; verify actual loaded mass | Owner selected; Brother official product/specification pages |
+| Printer overall and moving service envelope | Body only: 15.7 W × 15.7 D × 10.8 H in per Brother; open tray/door, rear-jam, cord-bend, cooling, consumable-replacement, and removal envelopes remain FV with actual unit | HOLD pending actual-unit mockup |
 | Intake/exhaust and required clearances |  |  |
 | Slide manufacturer/model/rating/orientation |  |  |
 | Required side clearance and disconnect method |  |  |
@@ -125,7 +126,7 @@
 
 ### Cabinet/plinth/back
 
-- [ ] Full-size datum stick proves subfloor, `Z`, deck faces, shikii, kamoi, and 28 in AFF top.
+- [ ] Full-size datum stick proves current subfloor, `Z`, deck faces, shikii, kamoi, and the 28 in subfloor-to-top datum; record future visible top as `28 in - F`.
 - [ ] Deck housing and concealed screw test passes without face breakthrough or splitting.
 - [ ] Full-size L-shaped deck template removes the front `B × TD` track zone and retains the intended north closure.
 - [ ] Racking-back sample proves opening radii, connected perimeter, north screw land, screw head condition, and rail attachment; any vent stays wholly between rails.

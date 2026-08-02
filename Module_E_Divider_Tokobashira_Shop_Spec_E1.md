@@ -3,7 +3,7 @@
 ## Revision E.1.5 · nonstructural correction
 
 **Status:** Architectural divider; shop-ready after ordinary field verification of dimensions, framing locations, utilities, and fastener access.
-**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.34 and `Closet_Cut_List_v1_26.md` v1.38.
 **Governing orientation drawing:** `Module_E_General_Arrangement_E1_RevC.svg`.
 **Assembly aid:** `Module_E_Isometric_Assembly_E1_RevC.svg` — nondimensional.
 **Field record:** `Module_E_Field_Verification_and_Installation_Record_E1_5.md`.
@@ -34,12 +34,12 @@ Module B’s upper south shelf uses its own concealed, manufacturer-rated suppor
 
 | Symbol | Meaning | Nominal |
 |---|---|---:|
-| Hf | Divider/post top above future finished floor | 80 in FV |
-| Hp | Physical post/frame height above current subfloor | `Hf + F`; about 80.70 in planning value, FV |
+| Hf | Divider/post future finished-floor clear height | `Hp - F`; 79 1/4–80 in |
+| Hp | Physical post/frame height above current subfloor | 80 in fixed-subfloor datum, FV |
 | DE | Back wall to post rear/groove datum | about 21 1/2 in FV; site datum only |
 | LTR | Top-rail finished shoulder span / blank length | Derived from dry-positioned frame and selected joints, FV |
 | LBS | Bottom-shoe finished shoulder span / blank length | Derived from dry-positioned frame and selected joints, FV |
-| F | Future floor assembly above subfloor | about 0.70 in FV |
+| F | Future floor assembly above subfloor | owner-accepted `0–3/4 in`; exact product deferred |
 | TP | Fully finished plywood caliper | about 3/4 in; measure coupon |
 | FP | Finished tokobashira section | about 3 1/2 × 3 1/2 in FV |
 | RS | Rear-stile section | 1 1/2 × 2 in planning minimum |
@@ -50,7 +50,7 @@ Module B’s upper south shelf uses its own concealed, manufacturer-rated suppor
 
 `DE` is not a rail or shoe cut length. Determine `LTR` and `LBS` from the squared, dry-positioned post and rear stile after the wall fit and selected joints are fixed.
 
-Height rule: post and bottom shoe bear on current subfloor while the architectural top is 80 in above future finished floor. Physical height is therefore `Hp = Hf + F`.
+Height rule: post and bottom shoe bear on current subfloor and the physical architectural top is `Hp = 80 in` above that fixed datum. Future finished-floor clear height is `Hf = Hp - F`, 79 1/4–80 in for the accepted floor range.
 
 Finish datum: the AP/tokonoma panel face and concealed frame are flush. The top retainer and additional frame thickness project toward BW/Module A.
 
@@ -58,7 +58,7 @@ Finish datum: the AP/tokonoma panel face and concealed frame are flush. The top 
 
 Before final cutting:
 
-1. Confirm `F`, `Hf`, `Hp`, `DE`, wall condition, opening/head condition, and future floor boundaries.
+1. Confirm fixed `Hp = 80 in`, accepted `0 ≤ F ≤ 3/4 in`, resulting `Hf = Hp - F`, `DE`, wall condition, opening/head condition, and future floor boundaries.
 2. Locate ordinary wood framing/blocking where convenient for anti-tip/post/head fasteners.
 3. Locate wiring, plumbing, HVAC, and no-drill zones.
 4. Confirm driver access before Module A, D, or final Module F trim restricts it.
@@ -120,7 +120,7 @@ The previous structural landing-through-divider detail is deleted.
 - Upper shelf south support: concealed manufacturer-rated steel knife/floating-shelf bracket anchored to verified back-wall stud/blocking near the divider, sized and installed for the intended light display load under the bracket manufacturer’s instructions.
 - North/free-end support: ebizuka and the remaining B.3 support system.
 - No visible upper rear cleat is required.
-- Optional decorative reveal piece on E-D01: finish-matched oak, attached lightly for alignment/appearance only. Maintain **1/8 in minimum finished clearance FV** to the shelf across its full relationship; no caulk, shim, or finish buildup may bridge the gap or create shelf bearing.
+- Baseline omits B-DR01. If selected after the whole-build aesthetic mockup, use a finish-matched oak reveal on E-D01 attached lightly for alignment/appearance only. Maintain **1/8 in minimum finished clearance FV** to the shelf across its full relationship; no caulk, shim, or finish buildup may bridge the gap or create shelf bearing.
 - No through-panel structural screws, structural dado, draw-pin, rear-stile shelf housing, or shelf reaction into Module E.
 
 ## 5. Finish and movement
@@ -178,7 +178,7 @@ The previous structural landing-through-divider detail is deleted.
 - Module E carries no Module B, A, D, F, header, or building load.
 - Module B upper south support is visibly/photographically tied to verified back-wall framing/blocking, not E-D01 or E-F01.
 - `DE`, `LTR`, `LBS`, `Hf`, `F`, `Hp`, `TP`, `G`, and `J` are recorded.
-- Top is 80 in above future finished floor; physical height is `Hp = Hf + F`.
+- Physical top is `Hp = 80 in` above current subfloor; resulting future clear height is `Hf = Hp - F`, not less than 79 1/4 in at the accepted maximum floor build-up.
 - Panel fit is based on a finished coupon and does not bind or bow.
 - AP face is flush; BW projections preserve Module A clearance.
 - No continuous rear panel retainer and no upper shelf rear cleat are present.

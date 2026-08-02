@@ -14,7 +14,7 @@ The architectural arrangement is retained. The earlier E.1.4 review over-classif
 | Structural-engineering requirement | Deleted for ordinary installation. Professional review applies only if work alters a load-bearing member or reveals damaged/atypical substrate. |
 | Module B shelf reaction formerly entering divider | Deleted. Upper-shelf south reaction moves to a manufacturer-rated concealed bracket anchored to verified back-wall framing/blocking. |
 | No-visible-rear-cleat preference | Preserved. Use a concealed localized bracket; no upper rear cleat. |
-| Landing strip visual intent | May remain only as a decorative reveal/alignment element with shelf clearance; it carries no vertical reaction. |
+| Landing strip visual intent | Omitted from the whole-build baseline; may be added only after an approved full-size mockup as a decorative reveal with finished shelf clearance and no vertical reaction. |
 | Generic frame/building hardware | Reclassified as ordinary positional, anti-tip, and anti-rattle fastening selected by a competent carpenter for verified substrate and manufacturer instructions. |
 | `DE` used as cut length | Corrected. `DE` remains a site datum; `LTR` and `LBS` come from dry-positioned frame shoulder spans. |
 | Trapped top-rail sequence | Corrected: shoe/post → panel → top rail → rear stile closes last. |
@@ -23,9 +23,9 @@ The architectural arrangement is retained. The earlier E.1.4 review over-classif
 
 ## Governing hierarchy
 
-1. `Closet_Build_Spec_v1_22.md` v1.32.
+1. `Closet_Build_Spec_v1_22.md` v1.34.
 2. `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5.
-3. `Closet_Cut_List_v1_26.md` v1.36.
+3. `Closet_Cut_List_v1_26.md` v1.38.
 4. `Module_E_Field_Verification_and_Installation_Record_E1_5.md`.
 5. `Module_E_General_Arrangement_E1_RevC.svg` — orientation and datums; do not scale.
 6. `Module_E_Isometric_Assembly_E1_RevC.svg` — nondimensional assembly aid.

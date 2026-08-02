@@ -1,51 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
   <title id="title">Module F portal edge and extension details</title>
-  <desc id="desc">Four shop details for the plywood and poplar outer edge, supported head liner, hollow oak post extension, and baseboard termination at the painted closet portal.</desc>
+  <desc id="desc">Four diagrammatic details for the plywood and poplar outer edge, supported head liner, optional hollow oak post extension, and fixed-subfloor/floating-floor/baseboard termination at the painted closet portal.</desc>
   <defs>
     <style>
-      .title{font:700 25px Arial,sans-serif;fill:#2e2a27}.h{font:700 17px Arial,sans-serif;fill:#2e2a27}.t{font:14px Arial,sans-serif;fill:#2e2a27}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4f5e67}
-      .wall{fill:#eee9de;stroke:#302c28;stroke-width:2}.portal{fill:#f5f1e8;stroke:#302c28;stroke-width:2}.wood{fill:#d6bd91;stroke:#302c28;stroke-width:2}.oak{fill:#c8a66e;stroke:#302c28;stroke-width:2}.frame{fill:#cbbda9;stroke:#302c28;stroke-width:2}.floor{fill:#d9cdbb;stroke:#302c28;stroke-width:2}.sub{fill:#aaa197;stroke:#302c28;stroke-width:2}.void{fill:#fff;stroke:#302c28;stroke-width:2}.reveal{fill:#3a342f}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.4;stroke-dasharray:7 5;fill:none}.screw{stroke:#687985;stroke-width:3;fill:none}.dim{stroke:#4f5e67;stroke-width:1.2;fill:none}
+      .title{font:700 25px Arial,sans-serif;fill:#2e2a27}.h{font:700 17px Arial,sans-serif;fill:#2e2a27}.t{font:14px Arial,sans-serif;fill:#2e2a27}.s{font:12px Arial,sans-serif;fill:#554f49}.dimtxt{font:12px Arial,sans-serif;fill:#4f5e67}.light{fill:#fff}.hold{font:700 13px Arial,sans-serif;fill:#8f2f20}
+      .wall{fill:#eee9de;stroke:#302c28;stroke-width:2}.portal{fill:#f5f1e8;stroke:#302c28;stroke-width:2}.wood{fill:#d6bd91;stroke:#302c28;stroke-width:2}.oak{fill:#c8a66e;stroke:#302c28;stroke-width:2}.oakopt{fill:#c8a66e;stroke:#302c28;stroke-width:2;stroke-dasharray:6 4}.frame{fill:#cbbda9;stroke:#302c28;stroke-width:2}.floor{fill:#d9cdbb;stroke:#302c28;stroke-width:2}.sub{fill:#aaa197;stroke:#302c28;stroke-width:2}.void{fill:#fff;stroke:#302c28;stroke-width:2}.reveal{fill:#3a342f}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.4;stroke-dasharray:7 5;fill:none}.screw{stroke:#687985;stroke-width:3;fill:none}.dim{stroke:#4f5e67;stroke-width:1.2;fill:none}
     </style>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4f5e67"/></marker>
   </defs>
   <rect width="1200" height="900" fill="#fff"/>
-  <text x="45" y="42" class="title">Module F - portal edge details</text>
-  <text x="45" y="68" class="s">Diagrammatic sections. Field verify thicknesses, framing, fasteners, floor build-up, and ceiling slope.</text>
+  <text x="45" y="42" class="title">Module F F.1.1 - portal edge details</text>
+  <text x="45" y="68" class="s">Diagrammatic sections. Final geometry and fasteners require the F.1.1 field record; screw symbols are representative only.</text>
 
   <text x="45" y="112" class="h">1. Outer vertical edge - plywood liner with poplar nosing</text>
   <rect x="55" y="145" width="250" height="25" class="wall"/>
-  <rect x="295" y="125" width="18" height="125" class="wood"/>
-  <rect x="313" y="125" width="72" height="125" class="frame"/>
-  <rect x="367" y="125" width="18" height="275" class="portal"/>
+  <rect x="295" y="125" width="54" height="18" class="wood"/>
+  <rect x="313" y="143" width="18" height="257" class="portal"/>
+  <rect x="331" y="143" width="54" height="257" class="frame"/>
   <text x="68" y="162" class="s">existing room drywall</text>
-  <text x="72" y="222" class="s">narrow flexible paint joint</text><line x1="228" y1="218" x2="294" y2="170" class="thin"/>
+  <text x="72" y="222" class="s">narrow flexible paint joint</text><line x1="228" y1="218" x2="307" y2="145" class="thin"/>
   <text x="70" y="278" class="t">Poplar nosing:</text>
   <text x="70" y="300" class="s">3/4 x 1-1/2 in nominal</text><text x="70" y="322" class="s">about 1/8 in proud of wall</text><text x="70" y="344" class="s">1/32-1/16 in eased edges</text>
-  <text x="405" y="214" class="s">1/2 or 3/4 in</text><text x="405" y="232" class="s">paint-grade plywood</text><text x="405" y="250" class="s">return liner</text><line x1="396" y1="226" x2="376" y2="226" class="thin"/>
+  <text x="405" y="214" class="s">1/2 or 3/4 in</text><text x="405" y="232" class="s">paint-grade plywood</text><text x="405" y="250" class="s">return liner</text><line x1="396" y1="226" x2="322" y2="226" class="thin"/>
   <text x="405" y="290" class="s">continuous packer</text><text x="405" y="308" class="s">or straightened framing</text><line x1="396" y1="294" x2="350" y2="245" class="thin"/>
-  <line x1="282" y1="375" x2="297" y2="375" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="168" y="380" class="dimtxt">P about 1/8 in</text>
+  <line x1="270" y1="125" x2="270" y2="145" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="165" y="139" class="dimtxt">P about 1/8 in</text>
 
-  <text x="625" y="112" class="h">2. Opening head - continuously supported liner</text>
+  <text x="625" y="112" class="h">2. One split head segment - continuously supported</text>
   <rect x="650" y="140" width="470" height="85" class="frame"/>
   <rect x="650" y="225" width="470" height="18" class="portal"/>
-  <rect x="650" y="243" width="470" height="18" class="wood"/>
-  <rect x="650" y="261" width="470" height="170" class="void"/>
+  <rect x="650" y="243" width="470" height="188" class="void"/>
   <line x1="710" y1="140" x2="710" y2="225" class="dash"/><line x1="830" y1="140" x2="830" y2="225" class="dash"/><line x1="950" y1="140" x2="950" y2="225" class="dash"/><line x1="1070" y1="140" x2="1070" y2="225" class="dash"/>
-  <line x1="710" y1="175" x2="710" y2="243" class="screw"/><line x1="830" y1="175" x2="830" y2="243" class="screw"/><line x1="950" y1="175" x2="950" y2="243" class="screw"/><line x1="1070" y1="175" x2="1070" y2="243" class="screw"/>
+  <line x1="830" y1="175" x2="830" y2="243" class="screw"/>
   <text x="680" y="165" class="s">verified head framing / continuous blocking</text>
-  <text x="680" y="292" class="s">finished opening below</text><text x="680" y="322" class="t">Fasten head liner about 12-16 in OC</text><text x="680" y="344" class="s">Countersink, fill, prime, and enamel.</text><text x="680" y="366" class="s">Structural anchors bypass the liner.</text>
-  <line x1="1145" y1="243" x2="1145" y2="431" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1160" y="342" class="dimtxt" transform="rotate(90 1160 342)">80 in above future floor, FV</text>
+  <text x="680" y="292" class="s">finished opening below · HO to liner underside</text><text x="680" y="322" class="t">Front poplar caps liner edge; it is not below it.</text><text x="680" y="344" class="s">South/north segments stop clear of E; no crossing band.</text><text x="680" y="366" class="s">Representative fastener only; adjacent reactions bypass F.</text>
+  <line x1="1145" y1="243" x2="1145" y2="431" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1160" y="342" class="dimtxt" transform="rotate(90 1160 342)">H0 = 80 in above current subfloor, FV</text>
 
-  <text x="45" y="485" class="h">3. Decorative hollow oak extension above solid post</text>
+  <text x="45" y="485" class="h">3. Optional hollow oak extension above solid post</text>
   <rect x="55" y="515" width="240" height="290" class="wall"/>
   <rect x="278" y="515" width="17" height="290" class="frame"/>
-  <rect x="295" y="520" width="70" height="160" class="oak"/>
+  <rect x="295" y="520" width="70" height="160" class="oakopt"/>
   <rect x="295" y="680" width="70" height="6" class="reveal"/>
   <rect x="295" y="686" width="70" height="119" class="oak"/>
   <rect x="312" y="535" width="36" height="145" class="void"/>
   <rect x="316" y="540" width="28" height="135" class="frame"/>
-  <text x="388" y="548" class="t">1/4 or 3/8 in oak-veneer plywood U shell</text><line x1="380" y1="552" x2="350" y2="552" class="thin"/>
-  <text x="388" y="590" class="s">miter visible front corners</text><text x="388" y="612" class="s">attach to concealed cleat and backing</text><text x="388" y="634" class="s">no ceiling-drywall anchor required</text>
+  <text x="388" y="548" class="t">Optional EX = hollow</text><text x="388" y="570" class="s">1/4 or 3/8 in oak-veneer U shell</text><line x1="380" y1="552" x2="350" y2="552" class="thin"/>
+  <text x="388" y="596" class="s">miter visible front corners</text><text x="388" y="618" class="s">attach to concealed cleat and backing</text><text x="388" y="640" class="s">no ceiling-drywall anchor required</text>
   <text x="388" y="688" class="s">1/16-1/8 in transition reveal</text><line x1="380" y1="684" x2="367" y2="683" class="thin"/>
   <text x="388" y="730" class="s">solid Module E post below 80 in</text><text x="388" y="752" class="s">post remains independently anchored</text>
   <text x="80" y="538" class="s">required flush upper closure</text><text x="80" y="558" class="s">1/2 in paint-grade face · BW</text><text x="80" y="578" class="s">1x3 blocking + 3/4 backing</text><text x="80" y="598" class="s">no storage / no dust panel</text>
@@ -53,13 +52,14 @@
 
   <text x="625" y="485" class="h">4. Baseboard and floating-floor termination</text>
   <rect x="650" y="515" width="300" height="160" class="wall"/>
-  <rect x="650" y="620" width="190" height="55" class="wood"/><polygon points="840,620 895,647 840,675" class="wood"/>
-  <rect x="650" y="675" width="470" height="28" class="floor"/><rect x="650" y="703" width="470" height="60" class="sub"/>
-  <rect x="950" y="515" width="18" height="160" class="portal"/><rect x="968" y="515" width="70" height="160" class="frame"/><rect x="1038" y="650" width="82" height="25" class="void"/>
-  <text x="675" y="603" class="s">room baseboard</text><text x="805" y="595" class="s">mitered end return</text><line x1="855" y1="599" x2="860" y2="635" class="thin"/>
-  <text x="995" y="585" class="s">portal stops at subfloor</text><text x="995" y="607" class="s">or verified fixed support</text>
-  <text x="1000" y="642" class="s">required flooring gap</text><line x1="1034" y1="646" x2="1044" y2="674" class="thin"/>
+  <rect x="650" y="620" width="255" height="55" class="wood"/><polygon points="905,620 930,634 905,648" class="wood"/>
+  <rect x="650" y="675" width="280" height="28" class="floor"/><rect x="1058" y="675" width="62" height="28" class="floor"/><rect x="650" y="703" width="470" height="60" class="sub"/>
+  <rect x="950" y="515" width="18" height="188" class="portal"/><rect x="968" y="515" width="70" height="188" class="frame"/><rect x="930" y="675" width="20" height="28" class="void"/><rect x="1038" y="675" width="20" height="28" class="void"/>
+  <text x="675" y="603" class="s">room baseboard</text><text x="805" y="595" class="s">compact closed return</text><line x1="855" y1="599" x2="914" y2="627" class="thin"/>
+  <text x="995" y="570" class="s">side liner + fixed packer</text><text x="995" y="592" class="s">bear to current subfloor</text>
+  <text x="1000" y="650" class="s">floor gaps both sides</text><line x1="1034" y1="654" x2="1048" y2="684" class="thin"/>
   <text x="675" y="695" class="s">future floating floor</text><text x="675" y="740" class="s">subfloor</text>
   <text x="675" y="800" class="t">Do not wrap baseboard into the closet.</text><text x="675" y="824" class="t">Do not pinch the floating floor with fixed work.</text>
-  <text x="45" y="870" class="s">Do not scale. Mock up one nosing corner and the post-transition reveal before milling field-fit parts.</text>
+  <text x="45" y="866" class="s">Do not scale. Mock up the nosing corner, head-edge datum, baseboard/floor termination, and selected EX transition before milling.</text>
+  <text x="45" y="888" class="hold">HOLD FINAL CUTS — complete Module_F_Field_Verification_and_Installation_Record_F1_1.md through pre-cut release.</text>
 </svg>

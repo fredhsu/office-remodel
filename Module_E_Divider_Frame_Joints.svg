@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180" role="img" aria-labelledby="title desc">
   <title id="title">Module E E.1.3 divider frame joint details</title>
-  <desc id="desc">Six joint details for bottom shoe, top rail, tokobashira groove, rear stile and shelf landing, and frame-end joints, including Module A keep-out and finish orientation.</desc>
+  <desc id="desc">Superseded E.1.3 historical joint sheet. Do not fabricate; use E.1.5 simple non-load-bearing positional connections and Rev C drawings.</desc>
   <defs>
     <style>
       .title{font:700 25px Arial,sans-serif;fill:#2c2926}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.oak{fill:#c8a56f;stroke:#302c28;stroke-width:2}.frame{fill:#b08d61;stroke:#302c28;stroke-width:2}.panel{fill:#d9d3c7;stroke:#302c28;stroke-width:2}.ap{fill:#6c6a55;stroke:#302c28;stroke-width:1}.bw{fill:#eee8dc;stroke:#302c28;stroke-width:1}.steel{fill:#71818b;stroke:#302c28;stroke-width:2}.wall{fill:#ece7dc;stroke:#302c28;stroke-width:2}.floor{fill:#d5cec1;stroke:#302c28;stroke-width:2}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.4;stroke-dasharray:6 5;fill:none}.screw{stroke:#59646b;stroke-width:5;fill:none}.pin{fill:#4f3424;stroke:#302c28;stroke-width:1}</style>
     <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#625b55"/></marker>
   </defs>
   <rect width="1200" height="1180" fill="#fff"/>
-  <text x="45" y="42" class="title">Module E E.1.3 — corrected divider-frame joint details</text>
+  <text x="45" y="42" class="title">SUPERSEDED Module E E.1.3 — historical joint concepts</text>
   <text x="45" y="68" class="s" fill="#9a3b2f">SUPERSEDED E.1.3 STRUCTURAL CONCEPTS — use E.1.5 simple non-load-bearing positional connections and Rev C drawings.</text>
 
   <!-- 1 bottom shoe -->
@@ -62,24 +62,14 @@
   <text x="345" y="652" class="s">AP / tokonoma — long face, not panel end</text>
   <text x="110" y="690" class="s">Stopped groove 1/4–3/8 in deep; fallback BW-side screwed cleat.</text>
 
-  <!-- 4 rear stile landing -->
+  <!-- 4 former rear-stile shelf landing removed -->
   <rect x="615" y="420" width="540" height="300" fill="#faf9f6" stroke="#b5afa8"/>
-  <text x="635" y="450" class="h">4. Rear stile + upper landing — plan with separate fasteners</text>
-  <text x="650" y="482" class="s">BW / Module A</text>
-  <rect x="1020" y="495" width="85" height="190" class="wall"/>
-  <rect x="910" y="520" width="110" height="145" class="frame"/>
-  <rect x="700" y="605" width="230" height="45" class="panel"/>
-  <rect x="700" y="605" width="230" height="6" class="bw"/>
-  <rect x="700" y="644" width="230" height="6" class="ap"/>
-  <rect x="735" y="555" width="190" height="50" class="oak"/>
-  <path d="M895 580 H955" class="screw"/>
-  <path d="M970 535 H1065" class="screw"/>
-  <path d="M890 625 H955" class="screw"/>
-  <path d="M980 655 H1060" class="dash"/>
-  <text x="720" y="540" class="s">landing lies on BW face</text>
-  <text x="650" y="670" class="s">AP / tokonoma — flush datum</text>
-  <text x="650" y="690" class="s">Solid lines: landing-to-stile, panel-to-stile, and stile-to-framing screws.</text>
-  <text x="650" y="710" class="s">Dashed: anti-bow toggle only. No continuous rear retaining strip.</text>
+  <text x="635" y="450" class="h">4. OBSOLETE shelf-landing detail — removed</text>
+  <text x="650" y="505" class="t">Module E is a non-load-bearing positional divider.</text>
+  <text x="650" y="545" class="t">No Module B shelf, bracket, cleat, or fastener bears on E.</text>
+  <text x="650" y="585" class="t">Use the B.4 independently supported shelf system and</text>
+  <text x="650" y="612" class="t">`Module_B_Support_Release_and_Mockup_Record_B4.md`.</text>
+  <text x="650" y="670" class="s">Current E authority: E.1.5 specification, field record, and Rev C drawings.</text>
 
   <!-- 5 top rail end joints -->
   <rect x="45" y="745" width="540" height="300" fill="#faf9f6" stroke="#b5afa8"/>
@@ -94,7 +84,7 @@
   <path d="M205 882 H145 M450 882 H510" class="screw"/>
   <text x="105" y="1020" class="s">Tokobashira</text><text x="447" y="1020" class="s">rear stile</text>
   <text x="205" y="935" class="s">housed shoulders + stub tenon/dowels</text>
-  <text x="205" y="957" class="s">+ concealed structural screw</text>
+  <text x="205" y="957" class="s">former E.1.3 concealed-screw concept — superseded</text>
   <text x="205" y="979" class="s">draw-pin is an optional mockup-proven alternate</text>
 
   <!-- 6 bottom shoe end joints -->
@@ -115,6 +105,6 @@
 
   <text x="45" y="1080" class="h">Drawing rules</text>
   <text x="45" y="1110" class="t">• AP face is fixed; BW projections face Module A, which maintains J ≈1/8 in and does not cross-fasten.</text>
-  <text x="45" y="1137" class="t">• Landing-to-stile, panel-to-stile, stile-to-wall, and anti-bow fasteners are separate connections.</text>
-  <text x="45" y="1164" class="t">• Dry-assemble, verify diagonals, and apply a representative landing load before finish.</text>
+  <text x="45" y="1137" class="t">• Former landing-to-stile instruction removed; current Module B supports do not touch E.</text>
+  <text x="45" y="1164" class="t">• Do not apply shelf landing load; use E.1.5 ordinary positional-divider checks.</text>
 </svg>

@@ -2,8 +2,9 @@
 
 ## Revision B.4 · independent upper-shelf support
 
-**Status:** **HOLD — do not fabricate or install B-SB01, B-KB01, their shelf mortises, or final shelf supports** until the support-release record and the full-size movement/joint mockup are approved. The shelf layout is coordinated for sparse display use; dimensions and hardware remain **FV**.
-**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36
+**Status:** **HOLD — do not fabricate or install B-SB01, B-KB01, their shelf mortises, or final shelf supports** until `Module_B_Support_Release_and_Mockup_Record_B4.md` passes its pre-fabrication release. The shelf layout is coordinated for sparse display use; dimensions and hardware remain **FV**.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.34 and `Closet_Cut_List_v1_26.md` v1.38
+**Controlled support record:** `Module_B_Support_Release_and_Mockup_Record_B4.md`.
 **Divider frame:** `Module_E_Divider_Tokobashira_Shop_Spec_E1.md`.
 **Governing upper-support diagram:** `Module_B_South_Landing_Attachment.svg`. `Module_B_Shelf_Support_Overview.svg` and `Module_B_Shelf_Support_Joints.svg` are B.3 layout/concept references only; neither releases a lower-support connection.
 
@@ -16,7 +17,7 @@ Module B is a quiet display composition rather than a bookcase. Revision B.4 kee
 - The upper shelf is supported by an independent concealed south bracket at verified back-wall framing/blocking and by the ebizuka.
 - The lower shelf is supported by the ebizuka, a concealed knife bracket at the north return, a rear cleat only inside the north recess, and the north-wall ledger.
 - No continuous cleat appears on the visible back wall.
-- Shelves remain shallow and limited to display loads.
+- Shelves remain shallow and limited to a few light photograph frames, with one frame or coherent group per shelf plane; actual frame masses and positions are recorded in B.4 before support release.
 
 ## 2. Field dimensions and elevation
 
@@ -26,9 +27,9 @@ Module B is a quiet display composition rather than a bookcase. Revision B.4 kee
 | E | Ebizuka/step datum | about 22 in north of S, FV |
 | R | North return line | FV |
 | N | North wall | FV |
-| SD | Shelf depth | 15 in default; 14–16 in FV |
-| HL | Lower north shelf top | 42 in recommended FV |
-| HU | Upper south shelf top | 59 in recommended FV |
+| SD | Shelf depth | 14 in aesthetic default; 14–16 in FV |
+| HL | Lower north shelf top above current subfloor | 42 in recommended FV; future AFF = `HL - F` |
+| HU | Upper south shelf top above current subfloor | 59 in recommended FV; future AFF = `HU - F` |
 
 Nominal shelf geometry:
 
@@ -82,7 +83,7 @@ No rear cleat is installed behind the visible upper shelf.
 
 ### 4.2 Optional decorative landing/reveal
 
-An oak strip may remain on the BW face to preserve the visual transition, but it is not a shelf support:
+B-DR01 is omitted from the baseline composition. It may be added on the BW face only if a full-size aesthetic/clearance mockup demonstrates a cleaner termination without implying shelf support:
 
 - Use a shallow decorative piece approximately 3/4 × 2 in × SD FV.
 - Attach lightly to E-D01 only for alignment/anti-rattle.
@@ -108,7 +109,7 @@ The approximately 21–23 in visible portion from R toward E is a display-load c
 Select a manufacturer-rated lower shelf bracket or issue a project-specific released fabrication/attachment schedule before fabrication. Until that release, the following is only a dimensional envelope for B-KB01—not authorization to field-fabricate a load support:
 
 - Horizontal blade/seat: 1/8–3/16 in thick × about 2 in wide × 10–12 in deep FV.
-- Vertical mounting leg: final height, steel grade, bend/weld arrangement, screw product/diameter/length, edge/end distances, verified return blocking, driver side, and stated permitted shelf/ebizuka load are required in the support-release record.
+- Vertical mounting leg: final height, steel grade, bend/weld arrangement, screw product/diameter/length, edge/end distances, verified return blocking, driver side, and stated permitted shelf/ebizuka load are required in `Module_B_Support_Release_and_Mockup_Record_B4.md`.
 - Mortise the blade flush into the lower shelf underside at R so no metal is visible from normal room viewpoints.
 - Use one front/reference fastener and a slotted rear hole, or an equivalent movement-tolerant capture. The shelf must move front-to-back.
 - Round internal bracket corners and shelf-mortise ends to reduce stress concentration.
@@ -120,7 +121,7 @@ Select a manufacturer-rated lower shelf bracket or issue a project-specific rele
 ### 5.2 Recess cleat and north ledger
 
 - Rear cleat length: approximately 13 in FV, only from R to N.
-- Before final cutting, record a full-size back-wall section showing shelf rear setback, cleat bearing width, cleat interruptions/standoffs, the continuous/repeated 1/2 in rear air gap, rear fastener-slot direction, and free airflow. Do not release B-RC01 as a generic continuous cleat until this section and the B-KB01 support-release record are approved.
+- Before final cutting, record a full-size back-wall section showing shelf rear setback, cleat bearing width, cleat interruptions/standoffs, the continuous/repeated 1/2 in rear air gap, rear fastener-slot direction, and free airflow. Do not release B-RC01 as a generic continuous cleat until this section and the B-KB01 portion of the controlled support record are approved.
 - Rear shelf fasteners use slotted/oversized holes.
 - North ledger runs the full 14–16 in shelf depth and anchors to verified north corner/return framing.
 - House the shelf over the north ledger and use one front/reference pin only.
@@ -139,8 +140,8 @@ Select a manufacturer-rated lower shelf bracket or issue a project-specific rele
 |---|---|---|---:|---:|---|
 | B-SH01 | Upper south shelf | Rift/quarter white oak | 1 T × SD × about 26–28 L FV | 1 | S past E by 4–6 in |
 | B-SH02 | Lower north shelf | Rift/quarter white oak | 1 T × SD × about 34–37 L FV | 1 | E to N; display load |
-| B-DR01 | Optional south decorative reveal | White oak | about 3/4 T × 2 H × SD FV | 0–1 | Non-load-bearing; 1/8 in minimum finished shelf clearance; no shelf-support fasteners |
-| B-SB01 | Independent upper-shelf south bracket | Manufacturer-rated concealed steel bracket | FV | as rated | **HOLD** pending support-release record: manufacturer/model, service load/placement, rod/blade configuration, backing, and fasteners; verified back-wall stud/blocking only; no Module E attachment |
+| B-DR01 | Optional south decorative reveal | White oak | about 3/4 T × 2 H × SD FV | 0 baseline; 0–1 after mockup | Non-load-bearing; 1/8 in minimum finished shelf clearance; no shelf-support fasteners |
+| B-SB01 | Independent upper-shelf south bracket | Manufacturer-rated concealed steel bracket | FV | as rated | **HOLD** pending named B.4 support record: manufacturer/model, service load/placement, rod/blade configuration, backing, and fasteners; verified back-wall stud/blocking only; no Module E attachment |
 | B-KB01 | North-return knife bracket | Steel | 1/8–3/16 blade × about 2 W × 10–12 D FV | 1 | **HOLD** pending manufacturer selection or released fabrication/attachment schedule; dimensional envelope only, not field-fabrication authorization |
 | B-RC01 | Lower recess rear cleat | Hardwood/oak | 3/4 × 1 1/2 × about 13 L FV | 1 | R–N only; slotted fasteners/vent gaps |
 | B-LN01 | Lower north ledger | Hardwood/oak | 1 × 2 × SD | 1 | Full depth; verified framing |
@@ -165,8 +166,8 @@ Use the upper shelf only within the selected bracket manufacturer’s rating and
 2. Approve the cardboard shelf-depth/elevation mockup and a full-size back-wall section for B-RC01 ventilation/bearing.
 3. Make a full-size knife-bracket template and confirm it is hidden by the return.
 4. Mill/rest shelf stock and glue/flatten blanks to 1 in.
-5. Complete the B-SB01/B-KB01 support-release record; then select/mock up the upper bracket, lower bracket, and both movement-tolerant ebizuka joints together. Record the common front/reference line, one non-slotted reference point, every relieved rear capture, tenon/mortise dimensions, minimum remaining shelf section, wedge, and peg/slot geometry.
-6. Cut the upper bracket mortise/bores, ebizuka joint, and fude-gaeshi mortise; fit the optional decorative reveal separately.
+5. Complete `Module_B_Support_Release_and_Mockup_Record_B4.md`; select/mock up the upper bracket, lower bracket, and both movement-tolerant ebizuka joints together. Record the common front/reference line, one non-slotted reference point, every relieved rear capture, tenon/mortise dimensions, minimum remaining shelf section, wedge, and peg/slot geometry.
+6. Cut the upper bracket mortise/bores, ebizuka joint, and fude-gaeshi mortise; if B-DR01 was selected after mockup, fit it separately without changing shelf support.
 7. Cut lower bracket mortise, ledger saddle, and ebizuka mortise.
 8. Fabricate/finish the steel bracket and drill movement-safe holes.
 9. Mill the recess cleat/ledger and drill movement slots.
@@ -174,7 +175,7 @@ Use the upper shelf only within the selected bracket manufacturer’s rating and
 
 ## 10. Installation sequence
 
-1. Pre-install gate: Module E is installed/accepted; B-SB01/B-KB01 framing or blocking and utilities are recorded; driver access is physically proven; B-DR01’s 1/8 in minimum finished clearance is mocked up; and Module F closure is held until the concealed bracket/return connections are photographed.
+1. Pre-install gate: Module E is installed/accepted; B-SB01/B-KB01 framing or blocking and utilities are recorded; driver access is physically proven; if B-DR01 is selected, its 1/8 in minimum finished clearance is mocked up; and Module F closure is held until the concealed bracket/return connections are photographed.
 2. Confirm Module A is level/fixed at the 28 in datum.
 3. Mark upper/lower shelf lines plus S, E, R, and N.
 4. Verify south-bracket, return, and north framing; install blocking in hidden zones if required.
@@ -191,7 +192,7 @@ Use the upper shelf only within the selected bracket manufacturer’s rating and
 - Upper shelf is south/high; lower shelf is north/low.
 - No rear cleat appears behind either shelf in the visible bay.
 - Upper shelf bears on its rated concealed south bracket and the ebizuka; no reaction enters Module E.
-- Optional divider reveal is visibly clear by at least 1/8 in finished FV, remains decorative only, and has no caulk, shim, or finish bridge. No upper rear cleat is present.
+- If installed, the optional divider reveal is visibly clear by at least 1/8 in finished FV, remains decorative only, and has no caulk, shim, or finish bridge. No upper rear cleat is present.
 - Lower shelf bears on the knife bracket at R, recess cleat, and north ledger.
 - Knife bracket anchors to verified framing and is invisible from normal viewpoints.
 - Lower shelf can move front-to-back at bracket/cleat/ledger connections.

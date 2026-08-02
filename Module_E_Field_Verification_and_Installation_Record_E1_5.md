@@ -8,9 +8,9 @@
 
 | Item | Field value / note | Checked |
 |---|---|---|
-| Future floor thickness `F` | | ☐ |
-| Top datum `Hf` = 80 in above future floor | | ☐ |
-| Physical height `Hp = Hf + F` | | ☐ |
+| Future floor thickness `F` | Owner design range `0–3/4 in`; record eventual actual value | ☐ |
+| Physical top datum `Hp` above current subfloor | 80 in FV | ☐ |
+| Future finished-floor clear height `Hf = Hp - F` | 79 1/4–80 in | ☐ |
 | Back wall to post rear/groove datum `DE` | | ☐ |
 | Dry-positioned top-rail span/blank `LTR` | | ☐ |
 | Dry-positioned bottom-shoe span/blank `LBS` | | ☐ |
@@ -79,7 +79,7 @@ Practical starting point: groove/throat = finished `TP` + about 1/32 in; about 1
 - ☐ Module A, B, D, and F neither brace nor trap Module E.
 - ☐ Panel and field-cut edges are sealed.
 - ☐ AP face is flush; BW projections match recorded keep-outs.
-- ☐ Top datum is 80 in above future finished floor.
+- ☐ Physical top datum is 80 in above current subfloor; future clear height `Hf = 80 in - F` is recorded.
 - ☐ Concealed conditions photographed before closure.
 
 | Role | Name | Date / approval reference |

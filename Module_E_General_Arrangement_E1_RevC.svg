@@ -14,7 +14,7 @@
 <text x="60" y="88" class="sub">Revision E.1.5 / drawing Rev C · NON-LOAD-BEARING DIVIDER · ordinary field verification required · NOT TO SCALE</text>
 <rect x="60" y="108" width="2280" height="55" class="note"/>
 <text x="82" y="133" class="t">READ FIRST: Broad-face elevation and plan share the same front-post and back-wall datums. The narrow room-end view is intentionally mostly post;</text>
-<text x="82" y="153" class="t">use Detail 4 for top capture; use the dedicated E.1.5 bottom-shoe detail for the base. Physical height is Hp = 80 in + F from current subfloor.</text>
+<text x="82" y="153" class="t">use Detail 4 for top capture; use the dedicated E.1.5 bottom-shoe detail for the base. Physical Hp = 80 in from current subfloor; future Hf = Hp − F.</text>
 
 <!-- LEFT MAIN ORTHOGRAPHICS -->
 <rect x="60" y="190" width="1535" height="1340" class="panelbox"/>
@@ -47,7 +47,7 @@
 <text x="650" y="947" class="tag">E-F03 · 1 1/2 in SQ BOTTOM SHOE</text>
 <text x="665" y="705" class="h">E-D01 · 3/4 in PAINT-GRADE DIVIDER PANEL</text>
 <text x="720" y="735" class="t">AP face shown · non-load-bearing; no Module B shelf reaction</text>
-<text x="650" y="500" class="s">MODULE B: upper shelf ≈59 in AFF FV; independent concealed back-wall bracket</text>
+<text x="650" y="500" class="s">MODULE B: upper shelf ≈59 in above current subfloor FV; independent concealed back-wall bracket</text>
 <text x="650" y="566" class="s">No shelf fasteners, load, or rear-stile connection into Module E</text>
 <!-- view labels -->
 <text x="205" y="1070" class="viewtxt">ROOM / FRONT</text><text x="1250" y="1070" class="viewtxt">BACK WALL</text>
@@ -60,9 +60,9 @@
 <text x="886" y="1111" text-anchor="middle" class="dimtxt">DE ≈ 21 1/2 in FV — SITE DATUM ONLY, NOT E-F02/E-F03 CUT LENGTH</text>
 <line x1="1490" y1="350" x2="1490" y2="990" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
 <line x1="1322" y1="350" x2="1510" y2="350" class="thin"/><line x1="1322" y1="990" x2="1510" y2="990" class="thin"/>
-<text x="1520" y="670" text-anchor="middle" class="dimtxt" transform="rotate(-90 1520 670)">Hp = 80 in + F — physical height FV</text>
+<text x="1520" y="670" text-anchor="middle" class="dimtxt" transform="rotate(-90 1520 670)">Hp = 80 in from current subfloor — physical FV</text>
 <line x1="1450" y1="350" x2="1450" y2="960" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
-<text x="1370" y="650" class="dimtxt" transform="rotate(-90 1370 650)">80 in AFF architectural datum</text>
+<text x="1370" y="650" class="dimtxt" transform="rotate(-90 1370 650)">future Hf = Hp − F = 79 1/4–80 in</text>
 </g>
 
 <!-- plan aligned beneath elevation -->

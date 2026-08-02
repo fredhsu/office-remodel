@@ -1,10 +1,38 @@
-# Closet drawing status — v1.0
+# Closet drawing status — v1.1
 
-This index prevents superseded diagrams from being used as shop drawings.
+This is the master document, release, and supersession index. It prevents superseded artifacts from being used and separates coordinated design from fabrication release.
+
+**Owner datum decision:** fixed closet elevations and bearing use the current exposed subfloor. Future floating flooring is deferred, may be `0–3/4 in` thick, terminates independently around fixed work, and reduces eventual above-finished-floor clear/visible heights; it is not added to fixed part heights.
+
+**Field status:** owner confirms carpet, pad, tack strips, shelf, rods, trim, closet doors, and door tracks removed. Demolition removal is complete; exposed-condition photography, substrate identification/assessment, dimensional survey, and backing/service mapping remain pending.
+
+## Project release matrix
+
+| Scope | Governing stable document / internal revision | Current disposition | Required release record or decision |
+|---|---|---|---|
+| Room | `Office_Remodel_Final_Design_v1_0.md` / v1.1 | Coordinated design; not final construction release | HVAC/electrical/flooring/paint/material and writing-table decisions D1–D14 |
+| Whole closet | `Closet_Build_Spec_v1_22.md` / v1.34; `Closet_Cut_List_v1_26.md` / v1.38 | Composition and sequence coordinated | Every applicable module release below |
+| A | `Module_A_Jibukuro_Revised_Plan_Cut_List_A6.md` / A.7 | HOLD final field-fit fabrication | `Module_A_Field_Verification_and_Installation_Record_A7.md` |
+| B | `Module_B_Chigaidana_Build_Doc_B3.md` / B.4 | HOLD support ordering/fabrication and mortises | `Module_B_Support_Release_and_Mockup_Record_B4.md` |
+| C | Parent build spec / omitted | No cabinet; mandatory F closure only | F.1.1 closure release; no C fabrication |
+| D | `tokonoma_shop_packet/Module_D_Tokonoma_Shop_Spec_D2.md` / D.2.1 | HOLD final platform/base/retainer/valance cuts | `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` |
+| E | `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` / E.1.5 | Conventional non-load-bearing divider; ordinary field release | `Module_E_Field_Verification_and_Installation_Record_E1_5.md` |
+| F | `Module_F_Painted_Opening_Portal_Spec_F1.md` / F.1.1 | HOLD final liner/nosing/closure/extension cuts | `Module_F_Field_Verification_and_Installation_Record_F1_1.md`; owner `EX` selection |
+
+## Precedence by information type
+
+1. A signed **current** module record governs released field values and selected options.
+2. The current module specification governs module design, performance, and acceptance.
+3. The coordinated cut list governs part IDs and planning quantities, subject to the module release.
+4. The parent build specification governs cross-module interfaces and installation sequence.
+5. Diagrams and room renders are non-scalable aids and never override written release controls.
+
+A record may not silently revise design intent, load path, or part identity. Resolve contradictions with a coordinated written revision before fabrication.
 
 ## Governing diagrams
 
-- `Closet_Simplified_Design_v1_0.svg` — overall elevation and locked simplifications.
+- `Closet_Simplified_Design_v1_0.svg` — stable filename; internal v1.1 whole-build elevation, nominal proportions, F.1.1 split-head/closure coordination, and Japanese-design restraint. Composition only; no cut dimensions.
+- `Closet_Whole_Build_Design_Review_R1.md` — current whole-build technical disposition, dependency sequence, release matrix, and Japanese-design consistency evaluation.
 - `tokonoma_shop_packet/Module_D_Split_Platform_Plan.svg` — governing Module D D.2.1 platform footprint, split, movement-gap locations, and post/divider independence.
 
 ## Module A
@@ -21,6 +49,7 @@ This index prevents superseded diagrams from being used as shop drawings.
 ## Module B
 
 - `Module_B_Chigaidana_Build_Doc_B3.md` — governing internal revision B.4; upper-south/lower-north layout with independent upper-shelf support.
+- `Module_B_Support_Release_and_Mockup_Record_B4.md` — controlled B.4 pre-fabrication support/product/backing/load/movement record and installation acceptance.
 - `Module_B_South_Landing_Attachment.svg` — governing B.4 upper-south support concept: rated concealed back-wall bracket, ebizuka, and optional non-load-bearing divider reveal.
 - `Module_B_Shelf_Support_Overview.svg` — B.3 layout reference only; its former south-landing load path is superseded by B.4.
 - `Module_B_Shelf_Support_Joints.svg` — lower knife-bracket/recess/ledger/ebizuka concepts only; its upper landing detail is superseded by B.4.
@@ -72,18 +101,22 @@ Superseded/non-governing Module E drawings:
 
 ## Module F
 
-- `Module_F_Painted_Opening_Portal_Spec_F1.md` - governing paint-grade plywood liner, solid-poplar nosing, color transitions, baseboard termination, and lightweight upper tokobashira extension.
-- `Module_F_Portal_Overview.svg` - governing room-side elevation and portal-depth concept; establishes the casing-free painted frame and decorative oak continuation.
-- `Module_F_Portal_Edge_Details.svg` - governing finish details for the outer edge, supported head liner, hollow oak extension, and floating-floor/baseboard termination. Final dimensions remain FV.
+- `Module_F_Painted_Opening_Portal_Spec_F1.md` — governing stable filename; internal revision F.1.1 for the paint-grade liner, solid-poplar nosing, closure, color transitions, floor/baseboard termination, and optional upper-post treatment.
+- `Module_F_Field_Verification_and_Installation_Record_F1_1.md` — required opening/liner derivation, substrate/backing, closure/service, finish, optional-extension, pre-cut release, installation, and acceptance record.
+- `Module_F_Design_Review_F1_1.md` — current issue disposition, governing hierarchy, corrected defects, and remaining field holds.
+- `Module_F_Portal_Overview.svg` — governing F.1.1 room-side elevation and portal-depth concept; establishes the casing-free painted frame and optional decorative oak continuation.
+- `Module_F_Portal_Edge_Details.svg` — governing F.1.1 finish details for the outer edge, head-liner datum, optional hollow extension, and fixed-subfloor/floating-floor/baseboard termination. Final dimensions remain FV.
+- `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` — governing F.1.1 coordinate framework for closure framing/backing, independent D valance and optional extension backing, E/B keep-outs, protected low-voltage routing, no-drill zones, and pre-closure photographs.
 
 ## Room-level coordination references
 
-- `Office_Remodel_Final_Design_v1_0.md` — current room-level design review, Benjamin Moore paint schedule, and coordinated execution sequence.
+- `Office_Remodel_Final_Design_v1_0.md` — stable filename; internal v1.1 room-level design review, Japanese-inspired design standard, Benjamin Moore paint schedule, and coordinated execution sequence.
 - `01_floor_plan.png` — room layout and circulation reference.
 - `03_east_elevation.png` — east window/tatami-platform elevation.
 - `04_north_elevation.png` — north desk/feature-wall elevation.
 - `05_south_elevation.png` — south entry/credenza elevation.
+- `low_writing_desk_japanese_build_summary_v0_1.md` — room-level draft only; 14 1/2 in planning height remains subject to the 14–15 in zaisu/cushion ergonomic mockup in room decision D12.
 
 These room references do not govern closet fabrication dimensions. The former 02_west_closet_elevation.png remains absent and is superseded by `Closet_Simplified_Design_v1_0.svg` plus the module documents listed above. Do not infer cut dimensions from any room PNG.
 
-If any diagram conflicts with `Closet_Build_Spec_v1_22.md` v1.32, `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5, the completed E.1.5 field record, or `Closet_Cut_List_v1_26.md` v1.36, those documents govern in that order for their respective scope.
+Apply the precedence above to any conflict. Do not scale diagrams.

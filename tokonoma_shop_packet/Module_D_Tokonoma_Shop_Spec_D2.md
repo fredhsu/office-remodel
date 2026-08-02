@@ -3,7 +3,7 @@
 ## Revision D.2.1 · split platform, support stack, and install release
 
 **Status:** Coordinated design; **HOLD final platform, base, batten, seam, and tokogamachi cuts until `Module_D_Field_Verification_and_Installation_Record_D2_1.md` is completed through the pre-cut release.**
-**Governing documents:** `../Closet_Build_Spec_v1_22.md` v1.32, `../Closet_Cut_List_v1_26.md` v1.36, and `../Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5
+**Governing documents:** `../Closet_Build_Spec_v1_22.md` v1.34, `../Closet_Cut_List_v1_26.md` v1.38, and `../Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5
 **Governing drawings:** `Module_D_Split_Platform_Plan.svg`, `Module_D_Split_Base_Plan_D2_1.svg`, and `Module_D_Platform_Section_D2_1.svg`.
 
 ## 1. Design intent
@@ -14,7 +14,7 @@ The visible tokonoma remains a quiet 24 in alcove with:
 - Antique Pewter back/south planes.
 - A rift-oak tokobashira at the north/front corner.
 - One concealed warm valance wash.
-- One restrained display object.
+- One potted plant or bonsai in a stable waterproof removable tray; record the combined saturated plant/soil/pot/tray mass and keep it over the released support footprint.
 
 The concealed south recess is retained as platform area but is no longer part of the same wide solid-wood top. Splitting the platform reduces seasonal movement, simplifies installation, and places the seam where the existing return hides it.
 
@@ -25,16 +25,16 @@ The concealed south recess is retained as platform area but is no longer part of
 | WD | Visible tokonoma clear width | 24 in FV |
 | DD | Depth | 25 in FV |
 | HD | Height to head datum | 80 in FV |
-| PH | Platform top above future floor | 4 in |
-| F | Future floor assembly above subfloor | about 0.70 in FV |
+| PH | Physical platform top above current subfloor | 4 in; future visible height `PH - F` = 3 1/4–4 in |
+| F | Future floor assembly above subfloor | owner-accepted `0–3/4 in`; exact product deferred |
 | TT | Main solid top thickness | 7/8 in target |
-| HF | Main hidden frame height above future floor | `4 - TT`, nominal 3 1/8 in |
+| HF | Main hidden frame height above current subfloor | `PH - TT`, nominal 3 1/8 in |
 | TB | Tokobashira section | 3 1/2 in square |
 | NO | Main-top north offset behind post | about 2 3/4 in FV |
 | MW | Main top maximum width | `WD + NO`, about 26 3/4 in FV |
 | SW | Concealed south wing width | about 13 in FV |
-| HM | Main-base physical support height above subfloor | `PH + F - TT`, nominal `3 1/8 in + F` |
-| HW | Wing-base physical support height above subfloor | `PH + F - 3/4 in`, nominal `3 1/4 in + F` |
+| HM | Main-base physical support height above subfloor | `PH - TT`, nominal 3 1/8 in |
+| HW | Wing-base physical support height above subfloor | `PH - 3/4 in`, nominal 3 1/4 in |
 | PR | Batten projection below main-top underside | Actual batten height minus groove depth; nominal 3/4 in |
 | JS | Finished movement/installation gap at hidden south seam | Calculated/FV |
 | JN | Finished movement/installation gap at north post/divider shadow | Calculated/FV |
@@ -104,7 +104,7 @@ The top is registered to the base with one central removable retainer from below
 - Preferred visible corner joint: blind mitered dovetail into short return keys.
 - Practical fallback: housed pinned return blocks concealed in the post/wall shadows.
 - One central removable retainer locates the main top; do not glue the top into the beam.
-- Because the beam is 4 in high and its top is `PH = 4 in` above future finished floor, its bottom lands at the future-floor datum. Support it continuously from the current subfloor on fixed D-B06 plinth/blocks totaling `F`; do not suspend it from the top, set it on future floating flooring, or leave an unsupported gap below it.
+- Because the beam is 4 in high and its top is `PH = 4 in` above current subfloor, its bottom lands at the current-subfloor datum. Bear it continuously on a fixed D-B06 leveling/bearing strip or blocks as field required; do not suspend it from the top, set it on future floating flooring, or leave an unsupported gap below it.
 
 Use the blind dovetail only after a successful full-size scrap mockup. The housed pinned fallback is acceptable and much easier to tune on site.
 
@@ -139,14 +139,14 @@ The tokogamachi is the **last-closing member**. Keep the front open while fittin
 | D-B03 | Main side/step rails | PP/secondary hardwood | 3/4 × `HM` × FV | set | Clear post/shoe/anchor footprint; relieve batten crossings by `PR + 1/16 in` minimum |
 | D-B04 | Main cross rails/bearing pads | PP/secondary hardwood | 3/4 × `HM` × FV | 2–3 | Support top outside batten lanes; no volumetric conflict with battens/retainers |
 | D-B05 | Continuous leveling strips/solid anchor blocks | Hardwood/PP | FV | as needed | Continuous/closely spaced subfloor bearing; no point-supported rail spans; set main support plane to `HM` |
-| D-B06 | Tokogamachi support plinth/blocks | Hardwood/PP | 1 1/2 W × `F` H × 24 L FV or equivalent continuous support | 1 set | Fixed to current subfloor; future floor gaps around it; concealed removable beam fasteners accessible from base side |
+| D-B06 | Tokogamachi bearing/leveling strip or blocks | Hardwood/PP | Thin solid bearing/shim as field required × 24 L FV | 1 set | Beam bottom bears continuously at current subfloor datum; future floor gaps around it; concealed removable beam fasteners accessible from base side |
 | D-L01 | Valance fascia | PP/poplar | 3/4 × 2 1/2 × 24 L FV | 1 | AP, removable |
-| D-L02 | Valance cleat | Hardwood/PP | 3/4 square × about 23 L | 1 | Screw fixed |
+| D-L02 | Valance cleat | Hardwood/PP | 3/4 square × about 23 L | 1 | Screw-fixed to independently released building-anchored backing; not finish face/closure framing alone |
 | D-L03 | LED channel/diffuser | Aluminum | 22–24 L | 1 | 2700 K, 90+ CRI |
 
 ### 7.4 Valance and lighting support
 
-- Support D-L01/D-L02 only from verified back-wall/head material or released Module F closure backing. Maintain a finished noncontact reveal to Module E; do not fasten to or bear on the tokobashira, divider, E top rail, or E rear stile.
+- Support D-L01/D-L02 only from verified back-wall/head material or a released D-designated backing assembly that independently anchors to verified building wall/head framing through Module F. The finish face or closure framing alone is not a valance load path. Maintain a finished noncontact reveal to Module E; do not fasten to or bear on the tokobashira, divider, E top rail, or E rear stile.
 - Set channel setback and aiming by a full-size painted-valance/Antique-Pewter-wall mockup so the 2700 K source is concealed from normal seated and standing views while the diffuser remains removable. Record the approved setback/angle before drilling.
 - Route only protected low-voltage cable through grommeted penetrations with strain relief. Keep the listed driver, disconnect, and any line-voltage splice accessible on the Module A service board.
 
@@ -169,6 +169,7 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 
 1. Verify WD, DD, F, post/divider position, south recess, front datum, framing, and utilities.
 2. Record the intended display object and confirm this platform is not a seat or step; if human loading or an unusually heavy object is intended, redesign the hidden support before release.
+   For the selected plant/bonsai use, provide the waterproof removable tray and inspection/watering safeguards in the D.2.1 field record. The hardwax-oil finish is not waterproofing and Module D is not wet-area construction.
 3. Patch/paint the back and south recess AP.
 4. Install or accurately mock the complete E.1 framed divider/post after the framing gate passes.
 5. Complete the two-piece template, volumetric base/batten mockup, and insertion test.
@@ -179,7 +180,7 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 10. Fit the removable tokogamachi and selected corner joint, but leave it off for front access.
 11. Dry assemble the main top, wing, battens, beam, bases, and retainers; verify `JS`, `JN`, post/shoe clearances, support lands, and tool access.
 12. Prefinish both faces and every edge of the main top; seal the wing cap faces/edges and every field cut.
-13. Install/level/anchor both base sections to the current subfloor, physically accounting for F; future floating flooring stops around all fixed work with its manufacturer-required gap.
+13. Install/level/anchor both base sections to the current subfloor at the fixed 4 in platform-top datum; future floating flooring stops around all fixed work with its manufacturer-required gap and reduces visible platform height by actual `F`.
 14. Install the south wing, then the main top; complete seam registration and central/side retainers through the open front.
 15. Photograph and inspect concealed supports/retainers; install the tokogamachi last and confirm it remains removable for service.
 16. Route the low-voltage LED cable through a protected, grommeted path installed before closure. Keep the listed driver/disconnect accessible on the Module A service board; do not bury it in the valance, wall, or upper closure.
@@ -195,7 +196,7 @@ This test is mandatory; nominal geometry alone does not prove installation acces
 - Main top is mechanically located but not trapped.
 - Base rails/pads support the top outside batten lanes; every batten crossing has `PR + 1/16 in` minimum relief and permits the full calculated movement without contact.
 - Main and wing bases are independently supported and tied only in concealed, movement-safe ways.
-- Platform top is 4 in above future finished floor.
+- Platform top is 4 in above current subfloor; future visible height is `PH - F`, not less than 3 1/4 in at the accepted maximum floor build-up.
 - Main and wing support planes are independently set to `HM` and `HW`; the 1/8 in cap-thickness difference does not create a step.
 - Tokogamachi is straight, level, and 24 in FV.
 - Tokogamachi has continuous fixed support from current subfloor through D-B06, bears on no future floating flooring, and remains removable without disturbing the main top.

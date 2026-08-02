@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Module F F.1.1 upper closure backing and service map</title>
+  <desc id="desc">Diagrammatic room-side elevation locating perimeter closure framing, independent Module D valance backing, optional post-extension backing, protected low-voltage route, Module E keep-out, and field coordinate requirements.</desc>
+  <defs>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#2e2a27}.sub{font:13px Arial,sans-serif;fill:#575049}.h{font:700 17px Arial,sans-serif;fill:#2e2a27}.t{font:14px Arial,sans-serif;fill:#2e2a27}.s{font:12px Arial,sans-serif;fill:#575049}.tiny{font:11px Arial,sans-serif;fill:#575049}.light{fill:#fff}.hold{font:700 13px Arial,sans-serif;fill:#8f2f20}
+      .page{fill:#fff}.closure{fill:#f2eee5;stroke:#302c28;stroke-width:2}.open{fill:#fff;stroke:#302c28;stroke-width:2}.block{fill:#cbbda9;stroke:#302c28;stroke-width:1.6}.back{fill:#dfbd7d;stroke:#6f5527;stroke-width:1.6}.dback{fill:#d5a75b;stroke:#6f5527;stroke-width:2}.opt{fill:#d8c18f;stroke:#302c28;stroke-width:2;stroke-dasharray:7 5}.ekeep{fill:#f9e7dd;stroke:#a94328;stroke-width:2;stroke-dasharray:7 5}.bkeep{fill:#fff3d8;stroke:#9a741c;stroke-width:2;stroke-dasharray:7 5}.cable{stroke:#2f6f96;stroke-width:4;fill:none;stroke-dasharray:9 6}.nodrill{fill:none;stroke:#2f6f96;stroke-width:12;opacity:.18}.dim{stroke:#52626c;stroke-width:1.2;fill:none}.datum{stroke:#9b2c2c;stroke-width:1.5;stroke-dasharray:6 4}.leader{stroke:#575049;stroke-width:1.2;fill:none}.box{fill:#fffdf8;stroke:#302c28;stroke-width:1.5}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#52626c"/></marker>
+  </defs>
+  <rect class="page" width="1200" height="800"/>
+  <text x="45" y="42" class="title">Module F F.1.1 — upper closure backing + service map</text>
+  <text x="45" y="68" class="sub">Governing coordination zones; exact X/Y edges, fasteners, cable crossings, and no-drill limits are recorded after exposure.</text>
+
+  <text x="55" y="112" class="h">A. Room-side backing elevation</text>
+  <rect x="70" y="135" width="720" height="470" class="closure"/>
+  <rect x="90" y="300" width="680" height="285" class="open"/>
+
+  <!-- closure framing -->
+  <rect x="70" y="135" width="720" height="20" class="block"/>
+  <rect x="70" y="280" width="720" height="20" class="block"/>
+  <rect x="70" y="135" width="20" height="470" class="block"/>
+  <rect x="770" y="135" width="20" height="470" class="block"/>
+  <rect x="382" y="135" width="20" height="165" class="block"/>
+
+  <!-- finished zone datums -->
+  <rect x="90" y="300" width="225" height="285" fill="#777761" stroke="#302c28" stroke-width="1.5"/>
+  <rect x="315" y="300" width="34" height="285" fill="#c7a66c" stroke="#302c28" stroke-width="1.5"/>
+  <rect x="349" y="300" width="421" height="285" fill="#f4f0e8" stroke="#302c28" stroke-width="1.5"/>
+  <text x="202" y="455" text-anchor="middle" class="h light">D · 24 in FV</text>
+  <text x="332" y="450" text-anchor="middle" class="tiny" transform="rotate(-90 332 450)">E · 3 1/2 in FV</text>
+  <text x="560" y="455" text-anchor="middle" class="h">A · 44 1/2 in FV</text>
+
+  <!-- dedicated backing/keep-outs -->
+  <rect x="95" y="250" width="212" height="42" class="dback"/>
+  <text x="201" y="268" text-anchor="middle" class="s">D-L02 valance backing</text><text x="201" y="284" text-anchor="middle" class="tiny">independent of E and EX</text>
+  <rect x="312" y="155" width="40" height="125" class="opt"/>
+  <text x="332" y="215" text-anchor="middle" class="tiny" transform="rotate(-90 332 215)">optional F-X02 backing</text>
+  <rect x="307" y="145" width="50" height="445" class="ekeep" opacity=".55"/>
+  <text x="300" y="520" text-anchor="end" class="s light">E noncontact / no F bearing</text><line x1="305" y1="516" x2="318" y2="500" class="leader"/>
+  <rect x="655" y="305" width="110" height="110" class="bkeep" opacity=".65"/>
+  <text x="710" y="335" text-anchor="middle" class="tiny">B concealed</text><text x="710" y="351" text-anchor="middle" class="tiny">anchor/inspection</text><text x="710" y="367" text-anchor="middle" class="tiny">zone — FV</text>
+
+  <!-- cable route: diagrammatic only -->
+  <polyline points="200,250 200,205 292,205" class="nodrill"/>
+  <polyline points="372,205 625,205 625,440 730,440 730,470" class="nodrill"/>
+  <polyline points="200,250 200,205 292,205" class="cable"/>
+  <polyline points="372,205 625,205 625,440 730,440 730,470" class="cable"/>
+  <circle cx="200" cy="250" r="7" fill="#fff" stroke="#2f6f96" stroke-width="3"/>
+  <circle cx="730" cy="470" r="7" fill="#fff" stroke="#2f6f96" stroke-width="3"/>
+  <text x="520" y="177" text-anchor="middle" class="s">protected LV route/no-drill corridor · field-release clear of B drill paths</text>
+  <text x="332" y="228" text-anchor="middle" class="tiny">transition around E/EX backing · FV</text>
+  <text x="590" y="470" class="tiny">to accessible A service board</text>
+
+  <!-- datums -->
+  <line x1="90" y1="615" x2="770" y2="615" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="430" y="637" text-anchor="middle" class="s">WO = RW − BS − BN · finished D/E/A zones occur inside WO</text>
+  <text x="430" y="657" text-anchor="middle" class="tiny">24 / 3 1/2 / 44 1/2 are nominal; field record states whether reveals are included in D/A zones.</text>
+  <line x1="55" y1="585" x2="55" y2="135" class="datum"/>
+  <text x="82" y="596" class="tiny">X=0 south finished liner face</text>
+  <line x1="70" y1="605" x2="790" y2="605" class="datum"/>
+  <text x="690" y="596" class="tiny">Y=0 current subfloor</text>
+  <text x="705" y="294" class="tiny">H0 = 80 in</text>
+  <text x="680" y="153" class="tiny">ceiling / HC FV</text>
+
+  <!-- rules -->
+  <rect x="835" y="115" width="325" height="510" rx="6" class="box"/>
+  <text x="855" y="145" class="h">Release rules</text>
+  <text x="855" y="176" class="s">1. Record every backing edge in X/Y.</text>
+  <text x="855" y="200" class="s">2. Record backing thickness and fasteners.</text>
+  <text x="855" y="224" class="s">3. Photograph before F-C03 closes access.</text>
+  <text x="855" y="248" class="s">4. D-L02 and F-X02 use separate backing.</text>
+  <text x="855" y="272" class="s">5. No F connection or backing bears on E.</text>
+  <text x="855" y="296" class="s">6. B concealed work is accepted first.</text>
+  <text x="855" y="320" class="s">7. Cable route clears every B drill path.</text>
+  <text x="855" y="344" class="s">8. Driver/disconnect stays in Module A.</text>
+  <text x="855" y="368" class="s">9. No splice/receptacle/driver in closure.</text>
+  <text x="855" y="392" class="s">10. Keep room-side driver/removal access.</text>
+
+  <text x="855" y="435" class="h">Field record</text>
+  <text x="855" y="462" class="s">For each zone record:</text>
+  <text x="875" y="486" class="s">• X start/end from south liner face</text>
+  <text x="875" y="510" class="s">• Y start/end above current subfloor</text>
+  <text x="875" y="534" class="s">• substrate / thickness / fastener</text>
+  <text x="875" y="558" class="s">• cable crossing + no-drill offset</text>
+  <text x="875" y="582" class="s">• photograph / inspector acceptance</text>
+
+  <text x="45" y="705" class="sub">NOT TO SCALE · split head/nosing segments stop clear of E · route shown is diagrammatic and must be redrawn from actual exposed conditions.</text>
+  <text x="45" y="735" class="hold">HOLD CLOSURE FACE + FINAL CUTS — complete the F.1.1 coordinate map and pre-cut release.</text>
+</svg>

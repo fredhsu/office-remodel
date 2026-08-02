@@ -32,6 +32,7 @@ Module A is built-in furniture/cabinetry. Its plywood back controls cabinet rack
 | A-30 | High | `RA = D - C` could not safely define spacer thickness at a bowed/nonparallel wall. | Reclassified `RA` as planning only; every attachment now records `RA1`, `RA2`… and its solid fitted spacer/anchor ID. |
 | A-31 | High | Thermal, pocket, curb, and attachment records lacked worst-case/reproducible fields. | Added actual anchor schedule fields, worst-position 20 lb bin test and deflection record, curb backing/driver criteria, equipment de-energization sequence, and a reproducible thermal protocol. |
 | A-32 | High coordination | Parent hardware/acceptance lists retained obsolete Module E angles/structural fasteners and a shelf reaction at the divider landing. | Replaced with E-A01/E-A02/E-A03 positional hardware and independent Module B back-wall bracket + ebizuka support; removed superseded E sheets from the governing list. |
+| A-33 | Owner decision | Exact future flooring is deferred and fixed cabinet dimensions use the current subfloor; floor build-up will not exceed 3/4 in. | Fixed plinth `Z = 1 1/2 in` and cabinet top = 28 in above current subfloor; future visible values become `Z - F` and `28 in - F`, with minima of 3/4 in and 27 1/4 in. |
 
 ### Door-height arithmetic independently resolved
 
@@ -41,7 +42,7 @@ A delayed audit alleged that a nominal 25 in door had zero lift. That finding us
 
 1. Completed `Module_A_Field_Verification_and_Installation_Record_A7.md` and approved equipment data.
 2. `Module_A_Jibukuro_Revised_Plan_Cut_List_A6.md`, internal Revision A.7.
-3. Module A sections in `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
+3. Module A sections in `Closet_Build_Spec_v1_22.md` v1.34 and `Closet_Cut_List_v1_26.md` v1.38.
 4. `Module_A_Jibukuro_Governing_Views.svg`.
 5. `Module_A_North_Storage_Access_Detail.svg`.
 6. `Module_A_Shear_Back_Service_Detail.svg`.
@@ -54,8 +55,8 @@ Never scale an SVG for a cut dimension.
 
 These are normal project inputs, not unresolved design contradictions:
 
-- final `B`, `W`, `C`, `F`, `J`, `PF`, `TD`, `DB`, `NS`, each `RAi`, wall plane, full-envelope insertion test, and north-wall closure template;
-- exact printer model, mass, intake/exhaust/service envelope, and manufacturer limits;
+- final `B`, `W`, `C`, `F`, `J`, `PF`, `TD`, `DB`, `NS`, each `RAi`, wall plane, full-envelope insertion test through dry-fit E/F geometry, recorded A-before-final-F sequence, and north-wall closure template;
+- selected Brother HL-L3280CDW: official body size 15.7 W × 15.7 D × 10.8 H in and listed 33.9 lb with supplies are recorded; actual loaded mass, intake/exhaust clearance, open tray/door, rear-jam, cord-bend, consumable-replacement, removal, and thermal envelopes remain on HOLD pending the actual-unit mockup and manufacturer limits;
 - exact slide model, clearances, rating, orientation, disconnect, and full-extension travel;
 - verified framing, wall build-up, utilities/no-drill zones, cabinet fastener schedule, and solid fitted `RAi` spacers;
 - finished track/door caliper, `Dw`, `BO`, lift-out, overlap, pulls, and stops;

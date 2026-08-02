@@ -4,11 +4,11 @@
 
 **Status:** **HOLD final fabrication and installation release** until the A.7 field/equipment/mockup record is complete. Only oversize stock preparation is released.
 **Stable filename:** This file retains its historical `A6` filename; the internal revision above governs.
-**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.34 and `Closet_Cut_List_v1_26.md` v1.38.
 
 ## 1. Classification and design summary
 
-Module A is a 28 in-high built-in cabinet/furniture assembly. It carries its own cabinet, printer, and stated storage loads; it carries no building or Module E load. Module E is an independent non-load-bearing divider and does not brace or support Module A.
+Module A is a 28 in-high built-in cabinet/furniture assembly measured from the current subfloor. Future flooring up to 3/4 in may reduce its eventual visible height to 27 1/4 in. It carries its own cabinet, printer, and stated storage loads; it carries no building or Module E load. Module E is an independent non-load-bearing divider and does not brace or support Module A.
 
 The cabinet extends from its south outside datum to the north wall. It retains:
 
@@ -36,8 +36,8 @@ The racking back is furniture construction, not a building shear wall. Wall atta
 | `NO` | Clear north-pocket side opening behind front jamb and ahead of rear stile | `C - 3 3/4 in`; 18 1/4 in at `C = 22` |
 | `J` | Shadow/installation gap to Module E BW/post plane | 1/8 in nominal FV |
 | `RA` | Rear clearance planning estimate | `D - C`; actual attachments use individually measured `RA1`, `RA2`… |
-| `F` | Future floating-floor assembly above subfloor | about 0.70 in FV |
-| `Z` | Physical plinth height above current subfloor | `1 1/2 in + F` |
+| `F` | Future floating-floor assembly above subfloor | owner-accepted `0–3/4 in`; exact product deferred |
+| `Z` | Physical plinth height above current subfloor | `1 1/2 in`; future visible reveal `Z - F` |
 | `PF` | Front plinth-rail setback from cabinet front datum | about 1 in FV |
 | `CP` | Fixed plinth footprint depth | `C - PF` |
 | `LPC` | Clear plinth-crossmember blank between 3/4 in front/rear rails | `C - PF - 1 1/2 in`; 19 1/2 in at `C = 22`, `PF = 1` |
@@ -53,7 +53,7 @@ The racking back is furniture construction, not a building shear wall. Wall atta
 
 ### 2.1 Vertical stack
 
-Above future finished floor:
+Above current subfloor:
 
 - plinth reveal: 1 1/2 in;
 - cabinet frame: 26 1/2 in;
@@ -63,7 +63,7 @@ Above future finished floor:
 - clear opening between track members: approximately 24 1/2 in;
 - finished door height: approximately 25 in, finalized by the groove/engagement formula and lift-out mockup.
 
-The fixed plinth bears on current subfloor/shims. Future floating flooring stops clear of the plinth and is never continuous beneath it.
+The fixed plinth bears on current subfloor/shims. Future floating flooring stops clear of the plinth and is never continuous beneath it. After flooring, all listed visible elevations are reduced by actual `F`; at `F = 3/4 in`, the 28 in top is 27 1/4 in above finished floor and the 1 1/2 in plinth reveal is 3/4 in.
 
 ### 2.2 Horizontal datums
 
@@ -90,7 +90,7 @@ The fixed plinth bears on current subfloor/shims. Future floating flooring stops
 - Overall side frame runs from front datum to rear datum `C`.
 - Stiles: 1 1/2 in square × 26 1/2 in.
 - Rails: 1 1/2 in square; shoulder span `S`; blank length `S + 1 in` for nominal two 1/2 in tenons.
-- Floating solid-walnut panel: 1/2 in finished, vertical grain, unglued.
+- Floating solid-walnut panel: 1/2 in finished, unglued; sequence-match quiet vertical grain across the pair and avoid prominent cathedral figure at the focal front.
 - Panel blank depth is **not** the old fixed `S + 1/2 in`. Derive it as `S + 2T - MW` after calculating across-grain allowance and approving the finished groove/tongue coupon.
 - Panel blank height derives from the dry-assembled shoulder opening plus `2T - MF`.
 - Center the panel so tongue engagement remains adequate through the recorded RH range; do not bottom the tongues in their grooves.
@@ -196,7 +196,7 @@ Track/door acceptance:
 
 ## 8. Plinth and floating-floor interface
 
-- Physical plinth height: `Z = 1 1/2 in + F` from current subfloor.
+- Physical plinth height: `Z = 1 1/2 in` from current subfloor; future visible reveal is `Z - F`, not less than 3/4 in at the accepted maximum floor build-up.
 - Front and rear plinth rails use the recorded `W` envelope, less `NS` at the north wall, not `Wd`, because the plinth supports the south frame as well as the decks/pocket.
 - Front rail setback: `PF ≈ 1 in FV`; rear rail aligns with selected rear footprint.
 - Crossmember clear blank: `LPC = C - PF - 1 1/2 in`; nominal 19 1/2 in at `C = 22`, `PF = 1`.
@@ -222,7 +222,7 @@ Track/door acceptance:
 
 ## 10. Acceptance criteria
 
-- Top is 28 in above future finished floor; fixed plinth bears on subfloor and does not pin flooring.
+- Top is 28 in above current subfloor; future visible height is `28 in - F`, not less than 27 1/4 in at the accepted maximum floor build-up. Fixed plinth bears on subfloor and does not pin flooring.
 - Front, rear, south-side, L-shaped deck, `NS`, north closure, and plinth datums agree with the field record.
 - Plinth rails use `W - NS`; crossmembers use derived `LPC`; the obsolete 21 3/4 in crossmember is not used by default.
 - South panel and door panels include calculated movement allowance; maximum no-clearance envelopes are not used as cut dimensions.
