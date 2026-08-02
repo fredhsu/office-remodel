@@ -10,9 +10,9 @@
 
   <text x="50" y="112" class="h">Front elevation</text>
   <rect x="80" y="135" width="720" height="480" class="void"/>
-  <rect x="80" y="135" width="720" height="96" class="retired"/>
-  <text x="440" y="176" text-anchor="middle" class="h">Upper recess — no Module C</text>
-  <text x="440" y="198" text-anchor="middle" class="s">patch + Ballet White</text>
+  <rect x="80" y="135" width="720" height="96" class="bw"/>
+  <text x="440" y="170" text-anchor="middle" class="h">Framed flush upper closure — no Module C</text>
+  <text x="440" y="194" text-anchor="middle" class="s">Ballet White · no storage · backing for optional lightweight oak extension · see Module F §5</text>
 
   <rect x="80" y="231" width="240" height="384" class="ap"/>
   <rect x="320" y="231" width="35" height="384" class="oak"/>
@@ -46,7 +46,7 @@
 
   <text x="900" y="112" class="h">Locked simplifications</text>
   <circle cx="915" cy="145" r="4" fill="#72503c"/><text x="930" y="150" class="t">Module C omitted</text>
-  <circle cx="915" cy="177" r="4" fill="#72503c"/><text x="930" y="182" class="t">Vented shear back replaces ladder frame</text>
+  <circle cx="915" cy="177" r="4" fill="#72503c"/><text x="930" y="182" class="t">Vented furniture racking back replaces ladder frame</text>
   <circle cx="915" cy="209" r="4" fill="#72503c"/><text x="930" y="214" class="t">Open north pocket = low-load storage only</text>
   <circle cx="915" cy="241" r="4" fill="#72503c"/><text x="930" y="246" class="t">Shallow positively supported shelves</text>
   <circle cx="915" cy="273" r="4" fill="#72503c"/><text x="930" y="278" class="t">Split tokonoma platform</text>

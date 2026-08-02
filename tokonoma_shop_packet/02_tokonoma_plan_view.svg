@@ -22,6 +22,7 @@
   </defs>
   <rect class="bg" x="0" y="0" width="980" height="720"/>
   <text class="txt" x="48" y="48">Module D Tokonoma - Plan View</text>
+
   <text class="small" x="48" y="76">Room/front at bottom. Back wall at top. North cutout shown here; south recess extension shown in Diagram 10.</text>
 
   <!-- scale 12 px per inch: 24=288, 25=300, post 3.5=42 -->
@@ -78,4 +79,6 @@
     <text class="label" x="16" y="132">Do not glue top to walls or base.</text>
     <text class="label" x="16" y="156">For full south extension, see 10.</text>
   </g>
+  <rect x="28" y="678" width="924" height="30" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="40" y="698">SUPERSEDED / HISTORICAL — one-piece platform geometry. Use D.2.1 governing plan and section.</text>
 </svg>

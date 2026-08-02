@@ -9,7 +9,7 @@
   </defs>
   <rect width="1200" height="860" fill="#fff"/>
   <text x="45" y="42" class="title">Module B B.3 — flipped shelf supports</text>
-  <text x="45" y="68" class="s">Upper shelf south · lower shelf north · no rear cleat in the visible bay · all structural anchors into verified framing</text>
+  <text x="45" y="68" class="s" fill="#9a3b2f">B.3 LAYOUT ONLY — south landing load path superseded. Use B.4 independent back-wall bracket detail.</text>
 
   <text x="55" y="112" class="h">A. Front elevation — revised supports and load path</text>
   <rect x="75" y="135" width="720" height="390" class="wall"/>
@@ -20,7 +20,7 @@
 
   <!-- upper south shelf -->
   <rect x="95" y="235" width="365" height="16" class="oak"/>
-  <rect x="95" y="251" width="24" height="35" class="oakdark"/>
+
   <!-- lower north shelf -->
   <rect x="365" y="340" width="410" height="16" class="oak"/>
   <rect x="751" y="356" width="24" height="35" class="oakdark"/>
@@ -32,7 +32,7 @@
   <path d="M360 337 l14 16 l14 -16" fill="#a9824d" stroke="#302c28" stroke-width="2"/>
   <circle cx="374" cy="263" r="4" fill="#4f3424"/>
 
-  <text x="105" y="220" class="s">upper south landing</text>
+  <text x="105" y="220" class="s">divider clearance zone — B.4 bracket omitted</text>
   <line x1="176" y1="218" x2="108" y2="255" class="thin" marker-end="url(#arrow)"/>
   <text x="286" y="210" class="s">upper shelf extends 4–6 in past ebizuka</text>
   <text x="324" y="300" class="s">ebizuka</text>
@@ -51,7 +51,7 @@
   <path d="M430 195 V232" class="load" marker-end="url(#loadArrow)"/>
   <path d="M500 300 V337" class="load" marker-end="url(#loadArrow)"/>
   <path d="M700 300 V337" class="load" marker-end="url(#loadArrow)"/>
-  <text x="110" y="170" class="t">Upper load → south landing + ebizuka</text>
+  <text x="110" y="170" class="t">Upper → wall bracket + ebizuka</text>
   <text x="420" y="170" class="t">Lower/ebizuka load → knife bracket + recess cleat + north ledger</text>
 
   <line x1="825" y1="340" x2="825" y2="525" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
@@ -85,7 +85,7 @@
   <rect x="875" y="638" width="24" height="14" class="oak"/><text x="910" y="650" class="s">oak shelf</text>
   <rect x="875" y="665" width="24" height="14" class="steel"/><text x="910" y="677" class="s">return knife bracket</text>
   <rect x="875" y="692" width="24" height="14" class="cleat"/><text x="910" y="704" class="s">recess-only cleat</text>
-  <rect x="875" y="719" width="24" height="14" class="oakdark"/><text x="910" y="731" class="s">landing/ledger/ebizuka</text>
+  <rect x="875" y="719" width="24" height="14" class="oakdark"/><text x="910" y="731" class="s">bracket/ledger/ebizuka</text>
 
   <text x="55" y="837" class="s">Display loads only. If return framing cannot carry the knife bracket, reinforce the hidden return or use a concealed vertical support.</text>
 </svg>

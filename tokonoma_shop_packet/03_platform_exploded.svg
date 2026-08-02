@@ -16,6 +16,7 @@
   <rect class="bg" width="1050" height="780"/>
   <text class="txt" x="48" y="48">Module D Tokonoma - Platform Exploded Assembly</text>
   <text class="small" x="48" y="76">Floating walnut top, sliding battens, hidden base frame, and tokogamachi front beam.</text>
+  <text class="small" x="48" y="102">SUPERSEDED / HISTORICAL — one-piece top/base and assembly order are not governing. Use D.2.1.</text>
 
   <!-- isometric-ish platform -->
   <g transform="translate(190 120)">

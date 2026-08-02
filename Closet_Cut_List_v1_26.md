@@ -1,7 +1,7 @@
-# Closet Cut List — v1.32
+# Closet Cut List — v1.36
 
-Coordinated shop list for `Closet_Build_Spec_v1_22.md` v1.28. Detailed packets: Module A A.6, Module B B.3, Module D D.2, and Module E E.1.3.
-**Status: HOLD final cuts until field verification.** Dimensions marked **FV** are nominal planning values only.
+Coordinated shop list for `Closet_Build_Spec_v1_22.md` v1.32. Detailed packets: Module A A.7, Module B B.4, Module D D.2.1, and Module E E.1.5.
+**Status: HOLD final cuts until ordinary field verification. Module E is non-load-bearing.** Dimensions marked **FV** are nominal planning values only.
 
 ## 0. Conventions
 
@@ -27,22 +27,41 @@ Coordinated shop list for `Closet_Build_Spec_v1_22.md` v1.28. Detailed packets: 
 | W | Module A total span, south outside face to north wall | 57 1/2 in FV |
 | Wp | Module A portal outside width | `B + 3 in`; 47 1/2 in nominal FV |
 | X | Accessible north storage-pocket width | `W - Wp`; about 10 in FV |
-| Wd | Module A deck/back width, inside south jamb to north wall | `W - 1 1/2 in`; about 56 in FV |
+| Wd | Module A nominal deck/back envelope to north wall | `W - 1 1/2 in`; about 56 in FV |
 | D | Closet depth | 25 in FV |
 | C | Module A selected carcass depth, front datum to rear edge | 22 in planning value; FV; `C ≤ D` |
 | S | Module A south-side rail shoulder span | `C - 3 3/4 in`; 18 1/4 in at C = 22 in |
+| NO | Module A clear north-pocket side opening | `C - 3 3/4 in`; 18 1/4 in at C = 22 in |
 | J | Module A shadow/installation gap to Module E BW/post plane | 1/8 in nominal FV |
-| RA | Module A rear clearance to back-wall/Module E rear-stile zone | `D - C`; about 3 in FV; 2 in minimum without approved mockup |
+| RA | Module A rear-clearance planning estimate | `D - C`; attachment spacers use measured `RA1`, `RA2`… |
 | F | Future floor + underlayment above subfloor | about 0.70 in FV |
 | Z | Module A physical plinth height above subfloor | `1 1/2 + F` |
+| PF | Module A front plinth-rail setback | about 1 in FV |
+| LPC | Module A clear plinth crossmember blank | `C - PF - 1 1/2 in`; 19 1/2 in at C = 22 in and PF = 1 in |
+| Dw | Module A finished bypass-door width | `(B + overlap) / 2`; about 23 in FV |
+| BO | Module A maximum clear service opening with one door stacked | `B - Dw`; about 21 1/2 in FV |
+| TD | Module A front portal-track depth | 2 1/4 in planning/FV |
+| DB | Module A deck depth behind track | `C - TD`; 19 3/4 in at C = 22 |
+| NS | Module A north-wall insertion/scribe allowance | 1/8–1/4 in starting range, FV |
+| T | Module A actual floating-panel tongue projection | Finished coupon/mockup value; nominal 1/4 in |
+| MW | Module A total across-grain floating-panel movement allowance | Calculated from species, MC, occupied RH, and finished coupon |
+| MF | Module A along-grain/assembly fit allowance | Finished mockup value |
 | Hf | Module E top datum above future finished floor | 80 in FV |
 | Hp | Module E physical subfloor-to-top height | `Hf + F`; about 80.70 in planning value FV |
-| DE | Module E back wall to post rear/groove | about 21 1/2 in FV |
+| DE | Module E back wall to post rear/groove | about 21 1/2 in FV; site datum only |
+| LTR | Module E top-rail shoulder/blank length | Derived from dry-positioned frame and selected end joints, FV |
+| LBS | Module E bottom-shoe shoulder/blank length | Derived from dry-positioned frame and selected end joints, FV |
 | SD | Module B shelf depth | 15 in default; 14–16 in FV |
 | MD | Main tokonoma top maximum width behind post | about 26 3/4 in FV |
 | SW | Concealed south wing width | about 13 in FV |
+| PH | Module D finished platform top above future floor | 4 in |
+| TT | Module D actual main-top thickness | 7/8 in target; record actual |
+| HM | Module D main support height above subfloor | `PH + F - TT` |
+| HW | Module D wing support height above subfloor | `PH + F - 3/4 in` |
+| PR | Module D batten projection below top underside | actual batten height minus groove depth; about 3/4 in |
+| JS / JN | Module D south-seam / north-shadow movement gaps | Calculated and recorded; sum ≥ approved allowance |
 
-Also record wall squareness, return widths, framing/utility locations, printer size and clearances, slide clearance, DE, post location, Module E BW projection/anchor keep-out, and future-floor expansion requirement.
+Also complete `Module_A_Field_Verification_and_Installation_Record_A7.md` for Module A and `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` for Module D. Record wall squareness, return widths, framing/utility locations, printer/slide/moving envelope, `BO`, floating-panel movement allowances, DE, post location, Module E projection/anchor keep-outs, Module D HM/HW/PR/JS/JN, and future-floor expansion requirements.
 
 ## 2. Module A — jibukuro
 
@@ -57,36 +76,38 @@ Finished top: 28 in above future finished floor. Frame above plinth: 26 1/2 in. 
 | A-S01 | South rear stile | WS | 1 1/2 × 1 1/2 × 26 1/2 | 1 | Draw-pinned frame |
 | A-S02 | South upper rail | WS | 1 1/2 × 1 1/2 × `S + 1` L | 1 | Two 1/2 in tenons; 19 1/4 in blank at C = 22 in |
 | A-S03 | South lower rail | WS | 1 1/2 × 1 1/2 × `S + 1` L | 1 | Same |
-| A-S04 | South floating panel | WS | 1/2 × `S + 1/2` D × 24 H | 1 | 1/4 in tongue; 18 3/4 in D at C = 22 in; unglued |
+| A-S04 | South floating panel | WS | 1/2 × (`S + 2T - MW`) D × opening-height-derived H | 1 | Vertical grain; finished-coupon tongue/clearance; old `S + 1/2` is a no-clearance maximum, not a cut size; unglued |
 
 ### 2.2 Decks, back, and concealed structure
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| A-C01 | Continuous bottom deck | WP | 3/4 × C D × Wd FV | 1 | One piece; 22 in planning depth; field template; lipped at visible edge |
-| A-C02 | Continuous top deck | WP | 3/4 × C D × Wd FV | 1 | One piece; 22 in planning depth; rounded rear vent slots |
-| A-C03 | Deck front lipping | WS | 3/4 × 1 × Wd FV | 2 | Top and bottom as visible |
-| A-BK01 | Shear back with protected openings only | BP | 1/2 × field height × Wd FV | 1 | BW; intact preferred; cable openings grommeted; any vent retains min. 3 in perimeter/ligaments and 2 in radii |
+| A-C01 | One-piece L-shaped bottom deck | WP | 3/4 within `(Wd - NS) × C` envelope | 1 | Remove front `B × TD` track zone; body behind track is `DB`; field template |
+| A-C02 | One-piece L-shaped top deck | WP | 3/4 within `(Wd - NS) × C` envelope | 1 | Same portal-track removal; rounded rear vent slots only after air-path approval |
+| A-C03 | Deck exposed-edge lipping | WS | 3/4 × 1 × FV segments | set | Separate field-fit pieces only where actually exposed; no continuous `Wd` strip |
+| A-BK01 | Racking back with protected openings only | BP | 1/2 × field height × `(Wd - NS)` FV | 1 | Furniture back, not building shear work; BW; intact preferred; grommet openings; any vent retains min. 3 in perimeter/ligaments and 2 in radii |
 | A-BK02 | Back screw/anchor rails | Secondary hardwood/BP | 3/4 × 2 1/2 × field length | 2–3 | Behind back at top/bottom and as required; align anchors to framing |
-| A-BK04 | Rear stand-off spacer blocks/ledgers | Laminated BP/stable wood | RA depth × anchor-zone size FV | set | Solid bearing from A-BK02 to verified framing; clear Module E rear-stile zone |
-| A-N01 | Rear storage-boundary stile | Secondary hardwood/BP lamination | 1 1/2 square × field height | 1 | Behind north jamb; ties decks to shear back without blocking bin withdrawal |
-| A-N02 | Removable low bin curb | Hardwood/BP | 3/4 thick × 1–1 1/2 high × field depth | 1 | Screw-fixed at bay/pocket bottom boundary; eased edges |
-| A-N03 | Removable lidded storage bins | Plastic/finished plywood | fit open pocket, FV | 1–2 | Pull straps; combined stored load 20 lb maximum |
+| A-BK03 | North perimeter back cleat/stile | Secondary hardwood/BP | 3/4 × 2 1/2 × back height FV | 1 | Defines north screw land; tie to decks/plinth or verified return framing |
+| A-BK04 | Rear stand-off spacer blocks/ledgers | Laminated BP/stable wood | Individual `RAi` depth × attachment-zone size FV | set | Solid bearing from A-BK02 to verified framing for furniture anti-tip/anti-separation attachment; clear Module E rear-stile zone |
+| A-N01 | Rear storage-boundary stile | Secondary hardwood/BP lamination | 1 1/2 square × field height | 1 | Behind north jamb; ties decks to racking back without blocking bin withdrawal |
+| A-N02 | Removable low bin curb | Hardwood/BP | 3/4 thick × 1–1 1/2 high × `NO` FV | 1 | Accessible screws into backing from printer bay; no exposed points; driver path retained |
+| A-N03 | Removable lidded storage bins | Plastic/finished plywood | fit open pocket, FV | 1–2 | Pull straps; combined load 20 lb; test one loaded bin at least-supported north/front location |
 | A-N04 | Pocket bottom liner | Non-slip washable liner | field fit | 1 | Loose/reversible; no adhesive over future fasteners |
+| A-N05 | North-wall scribe/closure strip | Finished wood/BP | `NS` closure × FV | 1 | Removable or scribed after insertion; closes body allowance without forcing carcass to wall |
 | A-CL01 | Deck cleats | Hardwood | 3/4 × 3/4 × FV | set | Housed/screwed; concealed |
 
-The continuous decks, plinth, and shear back extend to the north wall. The low-load storage pocket remains open to the printer bay behind the north jamb. A-N01 ties the rear boundary together; A-N02 keeps bins north of the slide/cable zone without closing the opening. No wiring, electrical equipment, cable opening, or ventilation path enters the pocket. Keep the back intact except for protected cable openings within the printer bay unless the equipment mockup proves that a larger opening connects to a deliberate open rear air path. Predrill; use approximately 4 in screw spacing at the perimeter and 6 in at intermediate rails. Wall anchors pass only through reinforced rails into verified framing, not through unsupported plywood.
+The one-piece L-shaped decks, fixed plinth, and racking back stop by recorded `NS`; A-N05 closes the final north-wall scribe after insertion. The low-load storage pocket remains open to the printer bay behind the north jamb. A-N01 ties the rear boundary together; A-N02 keeps bins north of the slide/cable zone without closing the opening. No wiring, electrical equipment, cable opening, or ventilation path enters the pocket. Keep the back intact except for protected cable openings within the printer bay unless the equipment mockup proves that a larger opening connects to a deliberate open rear air path. Predrill; mock-test the approximately 4 in perimeter / 6 in intermediate starting pattern. Final wall attachments provide furniture-level anti-tip/anti-separation stability through reinforced rails, measured `RAi` spacers, and verified framing.
 
 ### 2.3 Plinth
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| A-P01 | Front plinth rail | PP | 3/4 × Z × Wd FV | 1 | Set back 1 in; continuous preferred |
-| A-P02 | Rear plinth rail | PP | 3/4 × Z × Wd FV | 1 | Continuous preferred |
-| A-P03 | Crossmembers | PP | 3/4 × Z × about 21 3/4 | 6–8 | Space beneath jambs, printer cradle, rear boundary/load, north end, and equipment board |
+| A-P01 | Front plinth rail | PP | 3/4 × Z × `(W - NS)` FV | 1 | Set back PF; supports south frame through north end; north closure separate |
+| A-P02 | Rear plinth rail | PP | 3/4 × Z × `(W - NS)` FV | 1 | Field fit after full-envelope insertion test |
+| A-P03 | Crossmembers | PP | 3/4 × Z × LPC FV | set | `LPC = C - PF - 1 1/2`; 19 1/2 in planning value, not obsolete 21 3/4; align under jambs, slide reactions, pocket, north end, equipment board |
 | A-P04 | Leveling/anchor blocks | Hardwood/PP | FV | as needed | Shim solidly; brackets/screws to subfloor |
 
-Module A/E interface: install or dry-locate Module E first. Align the Module A front datum with the tokobashira room face, maintain J to the finished BW/post plane, and field-template the A plinth around the bottom shoe, retainer, post base, and anchor keep-out with at least 1/8 in clearance. Maintain RA at the back. No Module A fastener enters Module E.
+Module A/E interface: install or dry-locate Module E first. Align the Module A front datum with the tokobashira room face, maintain J to the finished BW/post plane, and field-template the A plinth around the bottom shoe, post base, and fastener keep-out with at least 1/8 in clearance. Record each `RAi` attachment bearing gap independently. No Module A fastener enters Module E.
 
 ### 2.4 Tracks and doors
 
@@ -94,13 +115,13 @@ Module A/E interface: install or dry-locate Module E first. Align the Module A f
 |---|---|---|---:|---:|---|
 | A-T01 | Kamoi blank | WS | 1 1/4 H × 2 1/4 D × `B + 1` | 1 | Two 1/2 in end tenons; 5/8 in-deep double grooves |
 | A-T02 | Shikii blank | WS | 3/4 H × 2 1/4 D × `B + 1` | 1 | Two 1/2 in end tenons; 1/8 in-deep double grooves |
-| A-D01 | Door stiles | WS | 3/4 × 1 1/2 × 25 H FV | 4 | Draw-pinned M&T |
+| A-D01 | Door stiles | WS | 3/4 × 1 1/2 × 25 H starting/FV | 4 | `Dh = O + dL + eR`; nominal gives 3/8 upper engagement and 1/4 lift; mockup governs |
 | A-D02 | Door rails | WS | 3/4 × 1 1/2 × 21 L FV | 4 | 20 in shoulder span; 1/2 in tenons |
-| A-D03 | Floating door panels | WS | 1/2 × 20 1/2 W × 22 1/2 H FV | 2 | Vertical grain; 1/4 in tongues around 20 × 22 shoulder opening |
+| A-D03 | Floating door panels | WS | 1/2 × (`20 + 2T - MW`) W × (`22 + 2T - MF`) H FV | 2 | Vertical grain; 20 1/2 × 22 1/2 is maximum no-clearance envelope only; calculate movement and fit from finished mockup |
 | A-D04 | Removable door stops | WS | about 1/2 square × FV | 2–4 | Screw fixed |
 | A-D05 | UHMW shikii liners | UHMW tape | 13/16 W × FV | 2 | Reversible; install after mockup |
 
-Finished nominal door size is 23 × 25 in with 1 1/2 in closed overlap. Final height comes from the finished track mockup.
+Finished nominal door size is 23 × 25 in with 1 1/2 in closed overlap. Final height comes from the finished track mockup. Record `BO = B - Dw` (about 21 1/2 in) and prove the actual printer/tray/service envelope passes through it.
 
 ### 2.5 Printer cradle and tray
 
@@ -122,11 +143,12 @@ Default shelf depth is 15 in, positioned toward the back plane with an intermitt
 |---|---|---|---:|---:|---|
 | B-SH01 | Upper south shelf | OS | 1 × SD × about 26–28 L FV | 1 | South divider past ebizuka by 4–6 in; display loads |
 | B-SH02 | Lower north shelf | OS | 1 × SD × about 34–37 L FV | 1 | Ebizuka to north wall; includes recess; display loads |
-| B-LS01 | Upper south landing strip | OS | 1 × 2 × SD | 1 | Seat in 1/8 in divider dado; four #10/#12 × 1 1/2 in screws from AP side, or 1/4-20 insert alternate; rear end housed/pinned into E-F01; receives shelf dovetail/housed tongue + front pin |
+| B-DR01 | Optional upper south decorative reveal | OS | about 3/4 × 2 × SD FV | 0–1 | Non-load-bearing; light attachment to divider; maintain 1/8 in minimum finished shelf clearance; no support fasteners |
+| B-SB01 | Independent upper south concealed bracket | Manufacturer-rated steel bracket | FV for 1 in shelf and SD | as rated | **HOLD** pending support-release record: manufacturer/model, service load/placement, rod/blade configuration, required backing and fasteners; anchor only to verified back-wall framing/blocking; no Module E attachment |
 | B-LN01 | Lower north-wall ledger | Hardwood/OS | 1 × 2 × SD | 1 | Full depth; anchor to verified corner framing |
 | B-RC01 | Lower recess-only rear cleat | Hardwood/OS | 3/4 × 1 1/2 × about 13 L FV | 1 | Confined to xR–N north recess; slotted/oversize holes; preserve air path |
-| B-KB01 | North-return knife bracket | Steel | 1/8–3/16 blade × about 2 W × 10–12 D FV; mounting leg FV | 1 | Custom welded/formed; anchor to verified return framing; blade mortised flush into lower shelf underside; movement-safe holes |
-| B-EZ01 | Ebizuka | OS | 3/4–1 × 1 1/2 × height FV | 1 | Wedged lower tenon; draw-pinned upper tenon |
+| B-KB01 | North-return knife bracket | Steel | 1/8–3/16 blade × about 2 W × 10–12 D FV; mounting leg FV | 1 | **HOLD** pending manufacturer selection or released fabrication/attachment schedule: steel/weld/bend, permitted load, wall fasteners, backing, edge distances, driver side, mortise, and movement capture; never drywall alone |
+| B-EZ01 | Ebizuka | OS | 3/4–1 × 1 1/2 × height FV | 1 | Wedged lower tenon; front-bearing, movement-tolerant upper tenon; visible peg must not lock shelf across depth |
 | B-FG01 | Fude-gaeshi | OS | 1/2 × 1 × 4–6 L | 1 | Small pinned tenon |
 | B-PG01 | Peg and wedge stock | Oak/bamboo | 1/8–1/4 dia. | as needed | Match joint scale |
 
@@ -134,7 +156,7 @@ Deleted: visible-bay rear cleats, full-length 57 1/2 in shelving, 25 in shelf de
 
 ## 4. Module C — omitted
 
-No carcass, tracks, doors, back, or hardware are purchased or cut. Patch and paint the upper recess BW. A simple removable paint-grade dust panel is allowed only if field conditions leave an exposed unfinished cavity; it is not a storage shelf.
+No carcass, tracks, doors, back, or hardware are purchased or cut. Frame the upper recess and finish it flush with the room wall in BW in accordance with Module F. Do not add an incidental dust panel or storage shelf. A removable panel is permitted only where a verified service item requires deliberate concealed access; it must be backed, finish-matched, and identified in the field record.
 
 ## 5. Module D — split tokonoma platform
 
@@ -143,9 +165,9 @@ No carcass, tracks, doors, back, or hardware are purchased or cut. Patch and pai
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
 | D-W01 | Main stepped platform top | WS | 7/8 × 25 D FV × max. about 26 3/4 W FV | 1 | Grain front-back; field template; excludes south wing |
-| D-W02 | Tokogamachi | WS | 1 1/2 T × 4 H × 24 L FV | 1 | Rear rabbet; optional blind mitered dovetail to keys |
+| D-W02 | Tokogamachi | WS | 1 1/2 T × 4 H × 24 L FV | 1 | Rear rabbet; optional blind mitered dovetail to keys; continuous D-B06 support from current subfloor; removable fasteners from base side |
 | D-W03 | Front return keys | WS | 1 1/2 × 4 × about 2 1/2 | 2 | Short/hidden; simplify to housed pinned blocks if needed |
-| D-W04 | Main-top sliding battens | WS | 1 × 1 1/2 × about 25 1/2 L FV | 2 | South-to-north; length from actual main top; center reference pin |
+| D-W04 | Main-top sliding battens | WS | 1 × 1 1/2 × about 25 1/2 L FV | 2 | South-to-north; length from actual main top; common center reference; every base crossing relieved by `PR + 1/16 in` minimum |
 
 Movement allowance is based on the main top’s actual maximum width, nominally about 26 3/4 in. Provide at least 3/16 in total unless the milled stock and local seasonal range justify more.
 
@@ -154,8 +176,8 @@ Movement allowance is based on the main top’s actual maximum width, nominally 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
 | D-SW01 | South wing cap | WP | 3/4 × 25 D FV × about 13 W FV | 1 | Joint entirely behind south return; no battens |
-| D-SW02 | Wing edge/registration strip | WS/BP | FV | 1 | Mechanically registered to main base from below; not glued to main solid top |
-| D-SW03 | Wing support rails | PP | 3/4 × field height × FV | set | Independently supported on subfloor |
+| D-SW02 | Wing-side movement guide | WS/BP | FV | 1 | Fixed only to wing/base; loose/slotted main-top capture permits S–N translation and lift-out; access through open main-base front |
+| D-SW03 | Wing support rails | PP | 3/4 × `HW` × FV | set | Independently supported on current subfloor; 1/8 in taller support plane than main at target cap thicknesses |
 
 ### 5.3 Hidden main base and valance
 
@@ -163,33 +185,40 @@ If the main solid top is 7/8 in, nominal visible base-frame height above future 
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| D-B01 | Front rail | PP | 3/4 × 3 1/8 H × about 23 L FV | 1 | Behind tokogamachi |
-| D-B02 | Rear main rail | PP | 3/4 × 3 1/8 H × main width FV | 1 | Does not include south wing |
-| D-B03 | North side/step rails | PP | 3/4 × 3 1/8 H × FV | set | Clear post footprint |
-| D-B04 | Main cross rails | PP | 3/4 × 3 1/8 H × FV | 2–3 | Prevent drumming |
-| D-B05 | Leveling blocks and brackets | Hardwood/steel | FV | as needed | Set physical top to `4 + F` above subfloor |
+| D-B01 | Front rail | PP | 3/4 × `HM` × about 23 L FV | 1 | Behind removable last-closing tokogamachi; preserve front retainer access |
+| D-B02 | Rear main rail | PP | 3/4 × `HM` × main width FV | 1 | Main-top bearing outside batten lanes; excludes wing |
+| D-B03 | North side/step rails | PP | 3/4 × `HM` × FV | set | Clear post/shoe/anchors; relieve batten crossings by `PR + 1/16 in` minimum |
+| D-B04 | Main cross rails/bearing pads | PP | 3/4 × `HM` × FV | 2–3 | Support top outside batten and retainer lanes; prevent drumming |
+| D-B05 | Continuous leveling strips/solid anchor blocks | Hardwood/PP | FV | as needed | Continuous/closely spaced current-subfloor bearing; no point-supported rail spans |
+| D-B06 | Tokogamachi support plinth/blocks | Hardwood/PP | 1 1/2 W × `F` H × 24 L FV or equivalent continuous support | 1 set | Fixed to current subfloor; future floor stops/gaps around; beam remains removable |
 | D-L01 | Tokonoma valance fascia | PP/poplar | 3/4 × 2 1/2 × 24 L FV | 1 | AP; removable |
-| D-L02 | LED channel/diffuser | Aluminum | 22–24 L | 1 | 2700 K, 90+ CRI |
+| D-L02 | Valance cleat | Hardwood/PP | 3/4 square × about 23 L FV | 1 | Screw-fixed only to verified back-wall/head or released Module F backing; noncontact reveal to E; valance removable |
+| D-L03 | LED channel/diffuser | Aluminum | 22–24 L | 1 | 2700 K, 90+ CRI; protected low-voltage route; driver/disconnect on accessible Module A service board |
 
 The main base and south-wing base are mechanically tied at the hidden seam, but neither traps the solid main top.
 
-## 6. Module E — post and divider
+## 6. Module E — non-load-bearing post and framed divider (E.1.5)
+
+Complete `Module_E_Field_Verification_and_Installation_Record_E1_5.md` before final cutting. Module E provides only separation, alignment, anti-tip, and anti-rattle stability; it carries no shelf or building load. `DE` is not a cut length.
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| E-P01 | Tokobashira lamination boards | OS 8/4 | mill to two halves for 3 1/2 square × Hp FV | 2 | Hp = 80 + F; structural glue lamination; orient glue line to hidden corner |
-| E-D01 | Divider shear panel | PP, void-free | 3/4 × depth/height FV | 1 | AP/BW; captured about 1/4 in on all four edges; size from dry-assembled frame |
-| E-F01 | Concealed rear stile | FS, solid only | 1 1/2 × 2 × Hp FV | 1 | Hp = 80 + F; offset AP rabbet; panel screws from BW; no continuous retainer |
-| E-F02 | Structural top rail | FS | 1 1/2 × 1 1/2 × DE FV | 1 | Offset underside rabbet + BW retainer; explicit end joints to post/stile |
-| E-F03 | Rabbeted bottom shoe | FS | 1 1/2 × 1 1/2 × DE FV | 1 | Offset top rabbet + BW retainer; explicit end joints; subfloor anchored |
-| E-F04 | Front post panel groove/cleat | Integral oak or FS | 1/4–3/8 deep × actual panel caliper × FV | 1 | Stopped post groove preferred; concealed screwed-cleat fallback |
-| E-F05 | Top/bottom BW retaining strips | FS | about 3/4 × 3/4 × FV | 2 | Removable screw-fixed capture; no continuous rear strip |
-| E-F06 | Optional rear retaining blocks | FS | about 3/4 square × 2–3 L FV | 2–3 | Add only if mock load test shows rear-edge lift/chatter |
-| E-A01 | Bottom-shoe angle anchors | Steel | Small concealed angles, FV | 3–4 | Anchor to subfloor; clear platform/post; record keep-out for Module A plinth |
-| E-A02 | Rear-stile anti-bow/anchor fasteners | Structural screws/toggles | FV | set | Framing screws where available; toggles anti-bow only |
-| E-A03 | Top-rail head anchors | Structural screws/angles | FV | set | Only at verified head framing; rail remains structural frame member between post/stile |
-| E-A04 | Rear panel-to-stile screws | Washer/flat-head wood screws | FV | set | From BW face into E-F01; predrilled/countersunk; spacing finalized by mockup |
-| E-P02 | Post connection hardware/pegs | FV | FV | set | Choose wedged/pinned or concealed hardware after field gate |
+| E-PB01 | Tokobashira lamination blanks | OS 8/4 | Oversize for post section × Hp FV | 2 | Match grain; glue-plane end sketch required |
+| E-P01 | Completed tokobashira | Laminated OS | About 3 1/2 square × Hp FV | 1 | Non-load-bearing architectural post; concealed positional connections |
+| E-D01 | Divider panel | Void-free paint-grade plywood | TP × depth/height FV | 1 | Nonstructural; AP/BW; size from finished coupon and dry frame |
+| E-F01 | Concealed rear stile | Solid FS | Planning min. 1 1/2 × 2 × Hp FV | 1 | Panel seating/anti-bow only; no shelf reaction or continuous retainer |
+| E-F02 | Top rail | FS | 1 1/2 square × LTR FV | 1 | Installable end joints; offset rabbet + BW retainer |
+| E-F03 | Bottom shoe | FS | 1 1/2 square × LBS FV | 1 | AP-open top rabbet; panel seats without glue/screws; conventional anti-slide/rocking fasteners through seat before panel |
+| E-F04 | Optional front cleat fallback | FS | 3/4 × 1 1/2 × clear panel height FV | 1 | Use only instead of the E-P01 stopped groove |
+| E-F05 | Top BW retaining strip | FS | About 3/4 square × FV | 1 | Removable conventional screws; top only; no bottom/rear continuous strip |
+| E-F06 | Optional short rear retaining blocks | FS | About 3/4 square × 2–3 L FV | 0–3 | Only for panel anti-rattle |
+| E-A01 | Bottom-shoe fasteners | Substrate-appropriate hardware | FV | set | Position only; follow product instructions and utility exclusions |
+| E-A02 | Rear-stile anti-bow fasteners | Substrate-appropriate hardware | FV | set | No shelf/building load |
+| E-A03 | Optional top-rail anti-tip fastener/angle | Substrate-appropriate hardware | FV | set | Verified material; position only |
+| E-A04 | Rear panel-seating screws | Conventional wood screws | FV | set | Predrilled; avoid visible-face breakthrough |
+| E-A05 | Post base/top positional connections | Conventional concealed hardware/joinery | FV | set | Anti-tip/position only |
+| E-C01 | Four frame-corner joints | Concealed screws/connectors or simple joinery | FV | 4 | Select one installable detail |
+| E-PG01 | Optional visible pegs | Oak/bamboo | FV | as needed | Decorative or simple joinery pins only |
 
 ## 7. Stock estimate
 
@@ -198,9 +227,9 @@ Do not purchase final quantities until shelf depth and platform templates are ap
 | Stock | Planning quantity | Notes |
 |---|---:|---|
 | WP 3/4, 24 × 96 in maximum | 3 sheets | Module A decks (one each) + tokonoma south wing; confirm sheet availability |
-| BP 1/2, 4 × 8 | 1 sheet | Module A shear back and protected cable-opening parts |
+| BP 1/2, 4 × 8 | 1 sheet | Module A furniture racking back and protected cable-opening parts |
 | BP 3/4, 4 × 8 | 1 sheet | Printer cradle, service tray, concealed backers |
-| PP 3/4, 4 × 8 | 2 sheets | Divider, plinth, platform bases, valance, upper-recess closure if needed |
+| PP 3/4, 4 × 8 | 2 sheets | Divider, plinth, platform bases, valance, and required upper-closure backing/blocking; confirm final face-panel yield after field survey |
 | Walnut 4/4 | about 30–35 bf | Doors/panels, platform top, lipping; confirm main-top yield |
 | Walnut 6/4 | about 5–6 bf | Kamoi and thick track stock |
 | Walnut 8/4 | about 7–9 bf | Jambs, frame stock, tokogamachi |
@@ -214,11 +243,11 @@ Module C lumber, plywood, and hardware have been removed from the takeoff.
 ## 8. Hardware and service items
 
 - One pair 100 lb full-extension slides, selected before tray sizing.
-- Structural/cabinet screws sized for at least 1 1/2 in penetration into verified wood framing.
+- Manufacturer-approved cabinet-hanging/structural wood screws—never drywall/deck screws—scheduled after actual loaded-printer overturning condition, wall build-up, and framing are recorded.
 - Heavy toggles only for anti-bow restraint.
 - Small steel angles/brackets for hidden plinth/platform anchoring.
 - One custom welded/formed north-return knife bracket: 1/8–3/16 in blade, approximately 2 in wide × 10–12 in deep FV, with mounting leg and movement-safe shelf holes.
-- Three or four concealed steel angles for the divider bottom shoe, plus top-rail/rear-stile structural fasteners selected after framing verification.
+- Module E fasteners per E-A01/E-A02/E-A03: ordinary substrate-appropriate positional/anti-tip/anti-bow hardware selected after substrate, utilities, and driver access are verified; no prescribed angle count.
 - UHMW track liner or tape.
 - Grommets, strain relief, cable guide, and mounted listed power strip/LED driver.
 - One 2700 K, 90+ CRI LED run for the tokonoma; Module B lighting is not included.
@@ -236,26 +265,27 @@ May be milled oversize now:
 Hold final dimensions until field verification/mockups:
 
 - Every deck, back, plinth, divider, platform, wing, shelf, ledger, valance, and door final dimension.
+- Module A `NS`, L-shaped deck templates, north closure, north perimeter cleat, and each `RAi` until the full cabinet-envelope insertion test passes.
 - Track grooves and final door height until the track mockup passes.
 - Printer tray/cradle until slides and printer are measured.
 - All post/head/subfloor joinery until framing and utilities are verified.
 - Divider panel final size and every frame groove until the post, rear stile, top rail, bottom shoe, and actual plywood caliper are dry-assembled.
 - Frame rabbets, retaining strips, and rail/shoe end joints until the AP datum and complete dry frame have been verified.
 - Final Module E frame milling/grooves until FS has acclimated indoors, is approximately 8–12% MC, has been milled straight/square, rested, and rechecked for movement.
-- Main platform and south wing until the insertion/removal template test passes.
+- All Module D final platform/base/batten/seam/tokogamachi cuts until `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` passes its pre-cut release, including insertion, volumetric batten/base, movement, height-stack, and front-access tests.
 
 ## 10. Required mockups and tests
 
 1. Full track section plus one door bottom/top edge.
 2. One draw-pinned door corner.
-3. Shelf landing joint: tapered sliding dovetail and housed-tongue fallback.
-4. North-return knife-bracket template, shelf mortise, and movement-safe capture.
-5. Ebizuka wedge/pin joint and upper/lower overlap.
-6. Platform main-top/south-wing seam and insertion template.
+3. B-SB01 selected-bracket mortise and B-DR01 1/8 in minimum finished-clearance mockup.
+4. Released north-return bracket template, shelf mortise, back-wall ventilation/bearing section, and movement-safe capture.
+5. Ebizuka wedge/slot-retainer joint, front-reference line, upper/lower overlap, and minimum remaining shelf section.
+6. Module D D.2.1 main/wing insertion templates; HM/HW height stack; PR/base-rail relief; JS/JN movement gaps; open-front retainer access; removable last-closing tokogamachi.
 7. Printer slide, cable, access, and ventilation mockup.
 8. Freestanding Module A racking test before wall anchors.
-9. Module E framed-divider dry-square/racking test with simulated upper-landing load before finish.
+9. Module E finished-coupon fit test, full-size insertion/access test, and ordinary bump/rattle check; confirm Module B bracket support is independent.
 
 ---
 
-*v1.32 — deleted continuous rear retaining strip. Added direct BW-side panel-to-stile screws (E-A04) and optional short rear blocks (E-F06) only if the load test requires them. E-F05 now covers top/bottom retainers only. v1.31 joint corrections retained.*
+*v1.36 — corrected Module A L-shaped deck/track coordination, north perimeter screw land, insertion/scribe allowance, per-anchor RA measurements, worst-position pocket load test, service/thermal record, and stale Module E hardware language.*

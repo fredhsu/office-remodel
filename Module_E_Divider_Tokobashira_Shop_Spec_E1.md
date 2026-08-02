@@ -1,221 +1,190 @@
-# Module E — Framed Divider and Tokobashira
+# Module E — Non-Load-Bearing Divider and Tokobashira
 
-## Revision E.1.3 · direct rear-panel fastening
+## Revision E.1.5 · nonstructural correction
 
-**Status:** Coordinated A/E interface review 2026-07-12; shop-ready except dimensions marked **FV**
-**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.28 and `Closet_Cut_List_v1_26.md` v1.32
-**Diagrams:** `Module_E_Divider_Support_Overview.svg`, `Module_E_Divider_Frame_Joints.svg`, and `Module_A_E_Cabinet_Divider_Interface.svg`.
+**Status:** Architectural divider; shop-ready after ordinary field verification of dimensions, framing locations, utilities, and fastener access.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
+**Governing orientation drawing:** `Module_E_General_Arrangement_E1_RevC.svg`.
+**Assembly aid:** `Module_E_Isometric_Assembly_E1_RevC.svg` — nondimensional.
+**Field record:** `Module_E_Field_Verification_and_Installation_Record_E1_5.md`.
 
-## 1. Purpose
+Module E is an architectural closet divider. It does not support the house, opening header, Module A, Module B shelves, Module D platform, or Module F portal. No structural engineer is required for the intended conventional non-load-bearing installation unless field work would alter a load-bearing member or reveals an unusual/failed substrate.
 
-The divider separates the tokonoma from Modules A/B and receives the upper south shelf landing. A single 3/4 in plywood sheet fastened to conditional wall/head blocking is not sufficiently predictable. E.1 makes it an independent framed shear panel:
+## 1. Design intent
 
-- Visible rift-oak tokobashira at the front.
-- Concealed stable, milled rear stile at the back wall.
-- Structural top rail connecting post to rear stile.
-- Grooved bottom shoe independently anchored to the subfloor.
-- 3/4 in plywood housed on all four edges and acting as the shear diaphragm.
+Module E separates the Antique Pewter tokonoma side from the Ballet White storage/shelf side and provides the visible rift-oak tokobashira. The assembly consists of:
 
-The frame carries the divider even if no wall stud falls exactly at its rear edge. Verified wall/head framing is still used wherever available.
+- A laminated rift-oak tokobashira at the room/front edge.
+- A straight concealed rear stile at the back wall.
+- Top and bottom frame members connecting the post and rear stile.
+- A two-color 3/4 in plywood divider panel captured within the frame.
+- Conventional concealed fasteners that keep the divider plumb, straight, and resistant to normal bumps; they are not part of a shelf or building load path.
 
-## 2. Geometry
+### 1.1 Explicit nonstructural limits
+
+- Do not call E-D01 a shear panel or diaphragm.
+- Do not attach Module B shelf loads to E-D01, E-P01, or the divider frame.
+- Do not allow Module A or Module D to brace, trap, bear on, or fasten to Module E.
+- Module F is finish work and does not support Module E.
+- Module E connections provide position, anti-tip, anti-rattle, and ordinary impact stability only.
+
+Module B’s upper south shelf uses its own concealed, manufacturer-rated support anchored to verified back-wall framing/blocking. The former through-divider structural landing detail is superseded. A decorative landing/reveal piece may remain on the BW face only if it carries no vertical shelf reaction.
+
+## 2. Geometry and datums
 
 | Symbol | Meaning | Nominal |
 |---|---|---:|
-| Hf | Divider/post top datum above future finished floor | 80 in FV |
-| Hp | Physical post/frame height above subfloor | `Hf + F`; about 80.70 in planning value, FV |
-| DE | Back wall to rear face/groove of post | about 21 1/2 in FV |
+| Hf | Divider/post top above future finished floor | 80 in FV |
+| Hp | Physical post/frame height above current subfloor | `Hf + F`; about 80.70 in planning value, FV |
+| DE | Back wall to post rear/groove datum | about 21 1/2 in FV; site datum only |
+| LTR | Top-rail finished shoulder span / blank length | Derived from dry-positioned frame and selected joints, FV |
+| LBS | Bottom-shoe finished shoulder span / blank length | Derived from dry-positioned frame and selected joints, FV |
 | F | Future floor assembly above subfloor | about 0.70 in FV |
-| TP | Plywood caliper | about 3/4 in; measure actual |
-| FP | Tokobashira | 3 1/2 × 3 1/2 in FV |
-| RS | Rear stile | 1 1/2 × 2 in |
-| TR | Top rail | 1 1/2 × 1 1/2 in |
-| BS | Bottom shoe | 1 1/2 × 1 1/2 in |
-| G | Panel capture depth | about 1/4 in; front post may use 1/4–3/8 in |
+| TP | Fully finished plywood caliper | about 3/4 in; measure coupon |
+| FP | Finished tokobashira section | about 3 1/2 × 3 1/2 in FV |
+| RS | Rear-stile section | 1 1/2 × 2 in planning minimum |
+| TR | Top-rail section | 1 1/2 × 1 1/2 in planning value |
+| BS | Bottom-shoe section | 1 1/2 × 1 1/2 in planning value |
+| G | Minimum panel engagement after fit clearance | 1/4 in |
+| J | Module A shadow/installation gap | 1/8 in nominal minimum, FV |
 
-The panel blank is calculated from the dry-assembled shoulder dimensions plus capture engagement. Do not cut it from nominal DE/Hf/Hp alone.
+`DE` is not a rail or shoe cut length. Determine `LTR` and `LBS` from the squared, dry-positioned post and rear stile after the wall fit and selected joints are fixed.
 
-Height rule: the bottom shoe and post base bear on the current subfloor, while the architectural top datum is 80 in above the future finished floor. Therefore the physical post/frame height is **Hp = 80 in + F**, not 80 in measured from the subfloor. Record F before cutting E-P01, E-F01, the panel, or any post/top connection.
+Height rule: post and bottom shoe bear on current subfloor while the architectural top is 80 in above future finished floor. Physical height is therefore `Hp = Hf + F`.
 
-Datum rule: the AP/tokonoma face of the panel and concealed frame remains coplanar. Use offset AP-side rabbets. Use removable BW retaining strips at the top and bottom. At the rear stile, screw the panel directly into the stile from the BW side; do not install a continuous rear retaining strip. Do not center the panel in the frame members.
+Finish datum: the AP/tokonoma panel face and concealed frame are flush. The top retainer and additional frame thickness project toward BW/Module A.
 
-### 2.1 Module A interface
+## 3. Ordinary field-verification gate
 
-- Align the tokobashira room face with Module A’s front portal datum.
-- Module A sits on the BW/toko-waki side with a nominal 1/8 in field-approved shadow gap **J**. The cabinet may visually conceal lower divider construction, but it does not touch, brace, trap, or carry the divider/post.
-- Record the maximum BW-side projection of the bottom shoe, retaining strip, angles, post base, and structural screws before templating the Module A plinth. Maintain at least 1/8 in clearance around the entire keep-out.
-- Module A’s selected 22 in planning carcass depth ends approximately 3 in forward of the back wall. Maintain at least 2 in clear of the rear-stile/anchor zone unless a coordinated full-size mockup approves less.
-- The Module A south frame and shear back remain structurally independent. Do not cross-fasten the cabinet to the plywood divider, post, shoe, top rail, rear stile, or their anchors.
-- Seal/finish the lower BW divider face and concealed frame surfaces before Module A limits access.
+Before final cutting:
 
-## 3. Load path
+1. Confirm `F`, `Hf`, `Hp`, `DE`, wall condition, opening/head condition, and future floor boundaries.
+2. Locate ordinary wood framing/blocking where convenient for anti-tip/post/head fasteners.
+3. Locate wiring, plumbing, HVAC, and no-drill zones.
+4. Confirm driver access before Module A, D, or final Module F trim restricts it.
+5. Dry-position post and rear stile; record `LTR` and `LBS` from actual shoulder spans.
+6. Prove the panel/top-rail/rear-stile installation sequence with templates or dry parts.
+7. Verify that the independent Module B shelf bracket/backing does not rely on Module E.
 
-- Divider and upper shelf vertical reactions travel through the plywood/frame to the bottom shoe and subfloor.
-- Shelf pull-out/torsion is distributed through the landing strip, plywood diaphragm, rear stile, post, and top/bottom rails.
-- Out-of-plane racking is resisted by the four-edge-captured plywood and rectangular perimeter frame.
-- Front frame reactions travel into the independently anchored tokobashira.
-- Rear frame reactions travel through the rear stile to the bottom/top rails and verified wall framing where available.
-- The tokonoma platform is finish work only and carries none of these loads.
+A competent carpenter may select normal cabinet/partition fasteners appropriate to the verified substrate and hardware manufacturer’s instructions. Engineering is only a separate issue if the work would cut/alter a load-bearing header or other structural member, or if the substrate is damaged or atypical.
 
 ## 4. Components
 
-### 4.0 Concealed frame-stock options
+### 4.1 Tokobashira / E-P01
 
-Hardwood is optional for E-F01/E-F02/E-F03 because these parts are concealed. Use this preference order:
+- Laminated rift white oak, approximately 3 1/2 in square × `Hp` FV.
+- Use matched, straight-grained kiln-dried stock; record the glue-plane orientation on an end sketch.
+- Keep the stopped panel groove and concealed screws clear of a thin unsupported lamella.
+- Glue oversize, rest, and mill square before cutting the groove.
+- Secure base and top with concealed conventional joinery, angles, or screws into verified material sufficient to prevent movement or tipping. These are positional connections, not building or shelf supports.
 
-1. Clear kiln-dried Douglas fir or poplar — preferred balance of stability, machining, and cost.
-2. Carefully selected kiln-dried construction lumber — acceptable after acclimation and full milling.
-3. Laminated void-free cabinet-plywood strips — acceptable for the top rail and bottom shoe only.
-4. Maple or other stable hardwood — excellent but unnecessary unless already available.
+### 4.2 Rear stile / E-F01
 
-Construction-lumber requirements:
+- Clear straight KD Douglas fir, poplar, or stable hardwood; planning minimum 1 1/2 × 2 × `Hp` FV.
+- Fit to packers/shims without forcing the wall or stile straight.
+- AP-side rabbet receives the rear panel edge.
+- Attach to framing where conveniently available; otherwise use suitable hollow-wall anti-bow fasteners plus the top/bottom frame connections. It carries no shelf reaction.
+- Keep panel screws, wall fasteners, frame joints, and driver lanes separated.
 
-- Do not use pressure-treated, visibly wet, twisted, bowed, cupped, checked, pith-centered, waned, or heavily knotted stock.
-- Keep knots and grain runout out of panel grooves, frame joints, and structural-anchor zones.
-- Acclimate indoors before machining and target approximately 8–12% moisture content.
-- Joint one face/edge, rip/plane slightly oversize, allow the parts to rest, then correct movement and mill to final dimensions.
-- Cut panel grooves only after the pieces are stable and final-sized.
-- Seal all faces and end grain before inaccessible installation.
+### 4.3 Top rail / E-F02
 
-The rear stile is the most twist-sensitive member because it is approximately Hp long; use solid clear DF/poplar or exceptionally straight selected construction stock. Do not laminate the rear stile from narrow plywood strips unless a separate engineering/mockup review proves the assembly remains straight and accepts its wall/frame fasteners.
+- Planning section: 1 1/2 square; finished length `LTR` FV, not `DE`.
+- AP-side underside rabbet captures the panel; removable BW retaining strip closes the opposite side.
+- Use one installable end-joint scheme. Under the preferred field sequence, avoid fixed projecting tenons at both ends; use shallow housed shoulders with concealed screws/connectors or another joint that can close around the panel.
+- A concealed head screw/angle into verified material is recommended for anti-tip stability but is not a structural header connection.
 
-### 4.1 Tokobashira/front post
+### 4.4 Bottom shoe / E-F03
 
-- Laminated rift white oak, approximately 3 1/2 in square × **Hp** FV.
-- Structural glue lamination is permitted; orient the glue line toward the divider corner.
-- Preferred panel capture: stopped groove in the post’s rear face, actual plywood caliper wide × 1/4–3/8 in deep.
-- Groove begins above the bottom shoe and stops beneath the top rail joint.
-- Practical fallback: concealed hardwood cleat screwed to the post rear face and panel from the Ballet White side.
-- Post base/top joints are selected only after framing and utilities are verified.
+- Planning section: 1 1/2 square; finished length `LBS` FV, not `DE`.
+- Mill a shallow AP-open top rabbet: starting width = finished `TP` + about 1/32 in; target depth about 3/8 in while retaining at least `G` engagement after fit clearance.
+- The panel AP face aligns with the shoe AP face. Its sealed bottom edge bears on the rabbet seat and against the intact BW shoulder.
+- The bottom attachment is capture by the rabbet and surrounding frame—not glue or panel-to-shoe screws. No bottom retaining strip is required.
+- Bear on the current subfloor, not carpet or future floating floor.
+- Before inserting the panel, fasten through the rabbet seat into verified subfloor/blocking at end and intermediate position(s) as needed to prevent sliding or rocking. Keep compatible flat-head fasteners countersunk flush, or use the hardware maker's required flat-bottom counterbore/head condition. Quantity and spacing remain FV.
+- End joints close the divider frame; they do not carry Module B.
 
-### 4.2 Rear stile
+### 4.5 Divider panel / E-D01
 
-- Solid clear kiln-dried Douglas fir or poplar preferred; selected/milled kiln-dried construction lumber accepted; 1 1/2 × 2 in × **Hp** FV.
-- Orient 2 in dimension front-to-back for useful screw/groove room.
-- Cut an AP-side offset rabbet for approximately 1/4 in panel engagement. Screw the panel directly into the stile from the BW side using predrilled/countersunk washer- or flat-head screws. Extra stile thickness projects toward Module A.
-- Add two or three short removable retaining blocks only if the dry-frame landing-load test shows rear-edge lift, chatter, or inadequate capture.
-- Scribe or shim the back face to the wall; do not force a bowed wall straight.
-- Anchor to a stud/blocking if one exists. Otherwise the stile remains structurally tied to the bottom shoe/top rail and uses wall toggles only as anti-bow restraint.
-- Paint exposed tokonoma edge AP and toko-waki edge BW.
+- Flat, void-free 3/4 in paint-grade plywood; structural panel grade is not required.
+- Finish AP on the tokonoma face and BW on the storage/shelf face; seal every edge.
+- Size capture from a fully finished coupon. Practical starting point: groove/throat = finished `TP` + about 1/32 in; about 1/16 in total width/height fit clearance; maintain at least `G` engagement.
+- Front: stopped post groove or concealed BW-side cleat.
+- Top: offset rabbet plus removable BW retainer. Bottom: AP-open shoe rabbet with no retainer; see `Module_E_Bottom_Shoe_Panel_Detail_E1_5.svg`.
+- Rear: rabbet with light conventional screws sufficient to hold the panel seated and straight. No continuous rear retaining strip is required.
+- Do not force or rigidly pinch the panel.
 
-### 4.3 Top rail
+### 4.6 Module B interface
 
-- Clear KD Douglas fir/poplar, selected/milled construction lumber, stable hardwood, or laminated void-free cabinet-plywood strips; 1 1/2 in square × DE FV.
-- Rabbet the AP-side underside for 1/4 in panel engagement and add a screw-fixed BW retaining strip.
-- Join front to post and rear to stile with housed stub tenons or dowels plus concealed structural screws. Draw-pinned joints are an optional mockup-proven alternate.
-- Anchor to verified head framing where available.
-- The rail must remain capable of framing the panel between post/stile even if overhead blocking is discontinuous.
+The previous structural landing-through-divider detail is deleted.
 
-### 4.4 Bottom shoe
+- Upper shelf south support: concealed manufacturer-rated steel knife/floating-shelf bracket anchored to verified back-wall stud/blocking near the divider, sized and installed for the intended light display load under the bracket manufacturer’s instructions.
+- North/free-end support: ebizuka and the remaining B.3 support system.
+- No visible upper rear cleat is required.
+- Optional decorative reveal piece on E-D01: finish-matched oak, attached lightly for alignment/appearance only. Maintain **1/8 in minimum finished clearance FV** to the shelf across its full relationship; no caulk, shim, or finish buildup may bridge the gap or create shelf bearing.
+- No through-panel structural screws, structural dado, draw-pin, rear-stile shelf housing, or shelf reaction into Module E.
 
-- Clear KD Douglas fir/poplar, selected/milled construction lumber, stable hardwood, or laminated void-free cabinet-plywood strips; 1 1/2 in square × DE FV.
-- Rabbet the AP-side top face for 1/4 in panel engagement and add a screw-fixed BW retaining strip.
-- Join the front end to the post and rear end to the rear stile with housed shoulders plus dowels/stub tenons and concealed screws. These joints close the rectangular frame; the shoe does not anchor the post.
-- Bear directly on the verified subfloor, never on carpet or future floating flooring.
-- Anchor with three or four concealed steel angles from the hidden faces, or preplanned counterbored structural screws that do not conflict with the panel groove.
-- Keep anchors clear of the tokobashira base, platform framing, and concealed utilities.
+## 5. Finish and movement
 
-### 4.5 Plywood shear panel
+- Prefinish visible and inaccessible AP/BW faces, panel edges, and concealed frame faces.
+- Mask glue lands, connector bearing faces, and pilot zones.
+- Size grooves from a finished coupon.
+- Seal field-cut end grain before closure.
+- Record oak moisture content and expected room RH; maintain `J` and avoid caulk or cross-fasteners across the Module A/E shadow gap.
 
-- 3/4 in void-free paint-grade plywood; birch/maple core preferred where edge integrity matters.
-- AP on the tokonoma face and BW on the toko-waki face.
-- Seal all four edges and finish both faces before inaccessible assembly.
-- Engage approximately 1/4 in on all four edges: stopped post groove or cleat at front; offset rear rabbet + direct BW-side screws; offset top/bottom rabbets + BW retainers.
-- Fit snug without bowing the frame; plywood movement is small, but do not force an over-tight panel.
-- Pin/screw from concealed faces where needed to prevent chatter or lift. Structural adhesive is not required.
-
-## 5. Upper-shelf landing interface
-
-The B.3 upper south shelf landing strip is mounted at approximately 59 in AFF FV.
-
-- Route the 1/8 in-deep landing-strip dado only in the plywood face; do not cut through the panel veneer/core unnecessarily.
-- Through-fasten from the AP side as specified in Module B.
-- Position the shelf toward the back plane so the landing strip’s rear end meets the concealed rear stile.
-- House the landing strip rear end approximately 1/4 in into the rear stile, or secure it with one concealed screw/pin into the stile.
-- This rear-stile connection supplements, but does not replace, the four through-divider fasteners.
-- Keep the landing-strip front end clear of the front post groove and post fasteners.
-
-## 6. Cut list
+## 6. Coordinated cut list
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| E-P01 | Tokobashira lamination halves | Rift-oak 8/4 | mill/glue to 3 1/2 square × Hp FV | 2 | Hp = 80 + F; groove after lamination rests |
-| E-D01 | Divider shear panel | Void-free PP | 3/4 caliper × depth/height FV | 1 | Size from dry frame/capture; AP/BW |
-| E-F01 | Rear stile | Solid FS | 1 1/2 × 2 × Hp FV | 1 | Hp = 80 + F; offset rabbet; AP face flush; direct BW-side panel screws |
-| E-F02 | Top rail | FS | 1 1/2 square × DE FV | 1 | Offset rabbet; BW retainer; end joints both ends |
-| E-F03 | Bottom shoe | FS | 1 1/2 square × DE FV | 1 | Offset rabbet; BW retainer; end joints; subfloor anchored |
-| E-F04 | Front cleat fallback | FS | 3/4 × 1 1/2 × clear panel height FV | 1 | Use only instead of post groove |
-| E-F05 | Top/bottom BW retaining strips | FS | about 3/4 square × FV | 2 | Screw-fixed/removable; no continuous rear strip |
-| E-F06 | Optional rear retaining blocks | FS | about 3/4 square × 2–3 L FV | 2–3 | Add only if mock load test requires |
-| E-A01 | Bottom angles | Steel | FV | 3–4 | Hidden by platform/Module A |
-| E-A02 | Frame/head/rear anchors | Structural screws/angles | FV | set | Select after framing survey |
-| E-A03 | Anti-bow toggles | Heavy toggle | FV | as needed | Rear stile only; not structural shelf/racking support |
-| E-A04 | Rear panel screws | Washer/flat-head wood screws | FV | set | BW face into rear stile; predrill/countersink |
-| E-PG01 | Frame/post pegs | Oak/bamboo | 3/16–1/4 dia. | as needed | If draw-pinned frame joints selected |
+| E-PB01 | Tokobashira lamination blanks | Rift-oak 8/4 | Oversize for E-P01 × `Hp` FV | 2 | Match grain; record glue plane |
+| E-P01 | Completed tokobashira | Laminated rift oak | About 3 1/2 square × `Hp` FV | 1 | Non-load-bearing architectural post |
+| E-D01 | Divider panel | Void-free paint-grade plywood | `TP` × depth/height FV | 1 | Nonstructural; size from finished coupon and dry frame |
+| E-F01 | Rear stile | Solid FS | Planning min. 1 1/2 × 2 × `Hp` FV | 1 | Position/anti-bow only; no shelf reaction |
+| E-F02 | Top rail | FS | 1 1/2 square × `LTR` FV | 1 | Installable end joints; anti-tip head attachment as needed |
+| E-F03 | Bottom shoe | FS | 1 1/2 square × `LBS` FV | 1 | AP-open rabbet; no bottom retainer; fasten through seat before panel |
+| E-F04 | Optional front cleat fallback | FS | 3/4 × 1 1/2 × clear panel height FV | 1 | Only instead of post groove |
+| E-F05 | Top BW retaining strip | FS | About 3/4 square × FV | 1 | Removable conventional screws; top only |
+| E-F06 | Optional short rear blocks | FS | About 3/4 square × 2–3 L FV | 0–3 | Only for panel anti-rattle |
+| E-A01 | Shoe fasteners | Substrate-appropriate hardware | FV | set | Position only; follow product instructions |
+| E-A02 | Rear-stile anti-bow fasteners | Substrate-appropriate hardware | FV | set | No shelf or building load |
+| E-A03 | Top-rail anti-tip fastener/angle | Substrate-appropriate hardware | FV | set | Verified material; finish stability only |
+| E-A04 | Rear panel-seating screws | Conventional wood screws | FV | set | Predrilled; do not split stile or pierce visible face |
+| E-A05 | Post base/top positional connections | Conventional concealed hardware/joinery | FV | set | Anti-tip/position only |
+| E-C01 | Frame-corner joints | Concealed screws/connectors or simple joinery | FV | 4 | Select one installable detail |
+| B-SB01 | Independent upper-shelf south bracket | Manufacturer-rated concealed steel bracket | FV | as rated | Anchored to verified back-wall framing/blocking; not Module E |
 
-## 7. Joinery choices
+## 7. Shop and installation sequence
 
-Preferred visible/traditional:
+1. Complete the ordinary field record: dimensions, framing locations, utilities, shelf-bracket backing, and access.
+2. Acclimate/mill post and frame stock; record moisture content.
+3. Glue/rest/mill E-P01 and record the glue-plane end sketch.
+4. Measure a fully finished panel coupon and approve the groove/rabbet fit.
+5. Dry-position post and rear stile; record `DE`, `LTR`, and `LBS`.
+6. Cut the selected installable frame joints, top capture/retainer, and the bottom-shoe AP-open rabbet; dry-check the finished coupon.
+7. Dry-assemble and prove insertion/access: shoe/post → panel → top rail → rear stile closes last.
+8. Prefinish; keep glue/connector lands clean.
+9. Install bottom shoe and post with conventional concealed positional fasteners; photograph flush shoe-fastener heads before they are covered.
+10. Insert the sealed panel edge into the bottom rabbet/front capture with temporary support. Do not glue or screw the panel to the shoe.
+11. Install top rail, then bring rear stile into position last to close the frame.
+12. Install panel seating screws, retainers, rear anti-bow fasteners, and optional head anti-tip connection.
+13. Plumb/square the divider and perform a practical bump/rattle check; correct rocking, binding, loose retainers, or wall contact.
+14. Photograph concealed fasteners and record Module A/D keep-outs.
+15. Install Module A and D independently.
+16. Install Module B’s concealed south shelf bracket into verified back-wall framing/blocking, then its shelves/supports. Do not transfer shelf load into Module E.
+17. Complete final Module F finish without using it as support.
 
-- Post base wedged tenon and upper pinned tenon where verified framing accepts them.
-- Post/top-rail housed or draw-pinned joint.
-- Plywood captured by the stopped post groove, top/bottom rabbet retainers, and direct rear-stile screws.
+## 8. Acceptance criteria
 
-Preferred concealed/practical:
-
-- Structural screws and steel angles at the bottom shoe, rear stile, and verified head locations.
-- Concealed screwed cleat if routing the post groove is risky after post fabrication.
-- Mechanical panel pins/screws from the BW face.
-
-Do not add complicated visible joinery to concealed rails solely for appearance.
-
-## 8. Shop assembly
-
-1. Verify Hf, F, Hp, DE, panel plane, Module A front/south/rear datums, J, cabinet plinth keep-out, post location, platform cutout, subfloor, head framing, back-wall framing, and utilities.
-2. Acclimate FS indoors; reject unsuitable stock and verify approximately 8–12% MC.
-3. Mill/laminate/rest the post; joint/rip/plane FS slightly oversize, rest it, then correct and final-size the rear stile/top rail/bottom shoe.
-4. Measure actual plywood caliper and cut test grooves in matching FS scrap.
-5. Cut the stopped post groove, offset rear/top/bottom rabbets, top/bottom retaining strips, optional short rear blocks, and rail/shoe end joints only after final milling.
-6. Dry-assemble the perimeter frame without the final panel; verify square.
-7. Measure shoulder-to-shoulder openings and cut the panel with groove engagement.
-8. Dry-assemble the complete framed panel and verify diagonals.
-9. Temporarily attach a mock landing strip and apply a representative display load; check panel bow/racking.
-10. Adjust groove fit/anchors before finish.
-11. Seal/pre-finish AP/BW faces, every panel edge, FS faces/end grain, and concealed frame surfaces.
-
-## 9. Installation
-
-1. Mark post, rear stile, top rail, bottom shoe, landing, and platform datums.
-2. Verify all proposed subfloor/head/wall anchors against framing and utilities.
-3. Install/anchor the bottom shoe to the subfloor.
-4. Install the tokobashira with the selected verified base/top connection.
-5. Install rear stile plumb; connect to bottom shoe and restrain to wall without pulling the wall flat.
-6. Fit the plywood into the bottom/front/rear capture, install the bottom BW retainer, and screw the rear panel edge directly into the stile from the BW side.
-7. Install the top rail between post and rear stile, close its two end joints, capture the panel top with the BW retainer, and anchor at verified head points.
-8. Add any remaining concealed panel retainers from the BW face.
-9. Confirm the frame is square/plumb and independent of the platform.
-10. Record the BW projection and bottom-shoe/post-anchor keep-out; approve the Module A 1/8 in shadow-gap/plinth template before cabinet installation.
-11. Install Module A independently and verify it does not touch or load the divider/post.
-12. Install the upper shelf landing, including its rear-stile end connection, then repair AP fastener heads.
-13. Template/install the split platform around—not beneath—the post/divider frame.
-
-## 10. Acceptance criteria
-
-- Divider is an independent rectangular frame with post, rear stile, top rail, and bottom shoe.
-- Plywood engages all four edges approximately 1/4 in; AP face remains flush, top/bottom retainers are secure/removable, and rear BW-side screws are properly seated.
-- No continuous rear retaining strip is installed; optional short blocks appear only if justified by the mock load test.
-- Bottom shoe bears on/anchors to the subfloor.
-- Top rail structurally joins post to rear stile and uses verified head anchors where available.
-- Rear stile does not depend on drywall or an exactly aligned stud for primary stability.
-- Tokobashira has an independent verified base/top connection.
-- Tokobashira/divider top is 80 in above future finished floor; physical subfloor-to-top height is Hp = 80 + F.
-- Platform carries neither divider nor post.
-- Module A front datum aligns with the post room face; its south side maintains J, its plinth clears all shoe/post anchors, and its rear edge clears the rear-stile zone.
-- No Module A fastener or load enters Module E.
-- Upper landing strip is through-fastened to the panel and connected at its rear end to the rear stile.
-- Divider remains plumb and shows no meaningful bow/racking during the mock shelf-load test.
-- AP/BW finishes and all edges are sealed.
+- Divider is plumb, straight, stable under ordinary hand contact, and free of rocking/rattle.
+- Module E carries no Module B, A, D, F, header, or building load.
+- Module B upper south support is visibly/photographically tied to verified back-wall framing/blocking, not E-D01 or E-F01.
+- `DE`, `LTR`, `LBS`, `Hf`, `F`, `Hp`, `TP`, `G`, and `J` are recorded.
+- Top is 80 in above future finished floor; physical height is `Hp = Hf + F`.
+- Panel fit is based on a finished coupon and does not bind or bow.
+- AP face is flush; BW projections preserve Module A clearance.
+- No continuous rear panel retainer and no upper shelf rear cleat are present.
+- Concealed fasteners and utility exclusions are documented before adjacent modules restrict access.
+- AP/BW finishes and exposed/field-cut edges are sealed.
 
 ---
 
-*E.1.3 coordinated review 2026-07-12 — retained direct rear-panel fastening; corrected the 80 in AFF versus Hp = 80 + F physical-height rule; added Module A shadow gap, rear clearance, plinth/anchor keep-out, and independent-load-path requirements.*
+*E.1.5 design correction 2026-08-01 — confirmed Module E as a conventional non-load-bearing closet divider; removed structural-engineering, shear-panel, load-reaction, and proof-test requirements; moved the Module B upper-shelf south reaction to an independent manufacturer-rated concealed bracket anchored to verified back-wall framing/blocking; retained ordinary field verification, anti-tip/anti-rattle fastening, finished-panel fit, and the corrected installable frame sequence.*

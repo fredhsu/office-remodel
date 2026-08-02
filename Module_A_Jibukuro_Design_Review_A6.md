@@ -1,5 +1,7 @@
 # Module A Jibukuro — coordinated design review
 
+**SUPERSEDED:** This A.6 review is retained for history only. Current review: `Module_A_Jibukuro_Design_Review_A7.md`, dated 2026-08-01.
+
 **Review date:** 2026-07-12  
 **Reviewed:** Module A A.6 shop document, coordinated cut list, closet build specification, drawing status, and all Module A SVG content.
 

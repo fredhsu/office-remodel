@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600" role="img" aria-labelledby="title desc">
+<title id="title">Module E E.1.5 General Arrangement — non-load-bearing divider</title>
+<desc id="desc">Clear broad-face elevation, aligned plan, room-end elevation, typical panel section, dimensions, and orientation for the framed divider and tokobashira.</desc>
+<defs>
+<style>
+.page{fill:#f7f5ef}.panelbox{fill:#fffefa;stroke:#2c2925;stroke-width:2}.title{font:700 38px Arial,sans-serif;fill:#292621}.sub{font:17px Arial,sans-serif;fill:#5d5650}.h{font:700 24px Arial,sans-serif;fill:#292621}.t{font:17px Arial,sans-serif;fill:#292621}.s{font:15px Arial,sans-serif;fill:#554e48}.tiny{font:13px Arial,sans-serif;fill:#554e48}.oak{fill:#c99e63;stroke:#2c2925;stroke-width:3}.frame{fill:#a9875b;stroke:#2c2925;stroke-width:3}.panel{fill:#d7d1c5;stroke:#2c2925;stroke-width:3}.ap{fill:#666655;stroke:#2c2925;stroke-width:2}.bw{fill:#f1ebdf;stroke:#2c2925;stroke-width:2}.wall{fill:#e1ded6;stroke:#2c2925;stroke-width:3}.floor{fill:#d1c9bc;stroke:#2c2925;stroke-width:3}.steel{fill:#71818b;stroke:#2c2925;stroke-width:2}.note{fill:#fff3d2;stroke:#aa812a;stroke-width:2}.line{stroke:#2c2925;stroke-width:3;fill:none}.thin{stroke:#625b54;stroke-width:1.5;fill:none}.hidden{stroke:#766b5d;stroke-width:2;stroke-dasharray:10 7;fill:none}.center{stroke:#47707d;stroke-width:1.5;stroke-dasharray:18 5 3 5}.dim{stroke:#4e6370;stroke-width:1.6;fill:none}.dimtxt{font:15px Arial,sans-serif;fill:#4e6370}.view{stroke:#9b3d31;stroke-width:2.5;fill:none}.viewtxt{font:700 15px Arial,sans-serif;fill:#9b3d31}.tag{font:700 14px Arial,sans-serif;fill:#292621}.datum{stroke:#9b3d31;stroke-width:2;stroke-dasharray:10 7}.zoneA{fill:#edf3f5;stroke:#5f7d88;stroke-width:1.5}.zoneD{fill:#f4ead9;stroke:#9a7240;stroke-width:1.5}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#625b54"/></marker>
+<marker id="viewArrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#9b3d31"/></marker>
+<marker id="dimArrow" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9z" fill="#4e6370"/></marker>
+</defs>
+<rect class="page" width="2400" height="1600"/>
+<text x="60" y="58" class="title">MODULE E — GENERAL ARRANGEMENT</text>
+<text x="60" y="88" class="sub">Revision E.1.5 / drawing Rev C · NON-LOAD-BEARING DIVIDER · ordinary field verification required · NOT TO SCALE</text>
+<rect x="60" y="108" width="2280" height="55" class="note"/>
+<text x="82" y="133" class="t">READ FIRST: Broad-face elevation and plan share the same front-post and back-wall datums. The narrow room-end view is intentionally mostly post;</text>
+<text x="82" y="153" class="t">use Detail 4 for top capture; use the dedicated E.1.5 bottom-shoe detail for the base. Physical height is Hp = 80 in + F from current subfloor.</text>
+
+<!-- LEFT MAIN ORTHOGRAPHICS -->
+<rect x="60" y="190" width="1535" height="1340" class="panelbox"/>
+<text x="92" y="232" class="h">1. BROAD-FACE ELEVATION — viewed from TOKONOMA / Antique Pewter side</text>
+<text x="92" y="258" class="s">Front/room at left; back wall at right. This is the primary fabrication elevation.</text>
+
+<!-- elevation geometry -->
+<g id="elevation">
+<rect x="220" y="330" width="1170" height="35" class="wall"/><text x="1240" y="319" class="s">VERIFIED HEAD FRAMING WHERE AVAILABLE</text>
+<rect x="1360" y="330" width="42" height="660" class="wall"/>
+<rect x="165" y="990" width="1280" height="45" class="floor"/>
+<line x1="180" y1="960" x2="1425" y2="960" class="datum"/><text x="1170" y="950" class="viewtxt">FUTURE FINISHED FLOOR</text>
+<!-- panel behind frame -->
+<rect x="350" y="385" width="925" height="545" class="panel"/>
+<rect x="350" y="385" width="8" height="545" class="ap"/>
+<!-- post and frame -->
+<rect x="260" y="350" width="110" height="640" class="oak"/>
+<rect x="1260" y="350" width="62" height="640" class="frame"/>
+<rect x="350" y="350" width="910" height="55" class="frame"/>
+<rect x="350" y="915" width="910" height="45" class="frame"/>
+<!-- panel engagement hidden -->
+<path d="M350 405H375 M1235 405H1260 M350 915H375 M1235 915H1260" class="hidden"/>
+<!-- Module B shelf/support intentionally omitted from the divider elevation; see B.4 detail -->
+<!-- bottom attachment is governed by the dedicated E.1.5 base detail; no angle count implied here -->
+<text x="650" y="980" class="s">E-A01 shoe fastening: see E.1.5 bottom-shoe detail · type/quantity/substrate FV</text>
+<!-- labels -->
+<text x="286" y="690" class="tag" transform="rotate(-90 286 690)">E-P01 · 3 1/2 in SQ RIFT-OAK TOKOBASHIRA</text>
+<text x="1290" y="710" class="tag" transform="rotate(-90 1290 710)">E-F01 · 1 1/2 × 2 PLANNING-MIN. REAR STILE</text>
+<text x="650" y="379" class="tag">E-F02 · 1 1/2 in SQ TOP RAIL</text>
+<text x="650" y="947" class="tag">E-F03 · 1 1/2 in SQ BOTTOM SHOE</text>
+<text x="665" y="705" class="h">E-D01 · 3/4 in PAINT-GRADE DIVIDER PANEL</text>
+<text x="720" y="735" class="t">AP face shown · non-load-bearing; no Module B shelf reaction</text>
+<text x="650" y="500" class="s">MODULE B: upper shelf ≈59 in AFF FV; independent concealed back-wall bracket</text>
+<text x="650" y="566" class="s">No shelf fasteners, load, or rear-stile connection into Module E</text>
+<!-- view labels -->
+<text x="205" y="1070" class="viewtxt">ROOM / FRONT</text><text x="1250" y="1070" class="viewtxt">BACK WALL</text>
+<!-- dimensions -->
+<line x1="260" y1="292" x2="1402" y2="292" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<line x1="260" y1="292" x2="260" y2="350" class="thin"/><line x1="1402" y1="292" x2="1402" y2="350" class="thin"/>
+<text x="831" y="283" text-anchor="middle" class="dimtxt">OVERALL FRONT FACE TO BACK WALL ≈ 25 in FV — planning only</text>
+<line x1="370" y1="1085" x2="1402" y2="1085" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<line x1="370" y1="990" x2="370" y2="1104" class="thin"/>
+<text x="886" y="1111" text-anchor="middle" class="dimtxt">DE ≈ 21 1/2 in FV — SITE DATUM ONLY, NOT E-F02/E-F03 CUT LENGTH</text>
+<line x1="1490" y1="350" x2="1490" y2="990" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<line x1="1322" y1="350" x2="1510" y2="350" class="thin"/><line x1="1322" y1="990" x2="1510" y2="990" class="thin"/>
+<text x="1520" y="670" text-anchor="middle" class="dimtxt" transform="rotate(-90 1520 670)">Hp = 80 in + F — physical height FV</text>
+<line x1="1450" y1="350" x2="1450" y2="960" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<text x="1370" y="650" class="dimtxt" transform="rotate(-90 1370 650)">80 in AFF architectural datum</text>
+</g>
+
+<!-- plan aligned beneath elevation -->
+<text x="92" y="1170" class="h">2. PLAN VIEW — aligned directly below elevation</text>
+<text x="92" y="1196" class="s">Same front post and back-wall datums as elevation above. AP side is below; BW / Module A side is above.</text>
+<g id="plan">
+<rect x="260" y="1260" width="110" height="110" class="oak"/>
+<rect x="350" y="1300" width="910" height="34" class="panel"/>
+<rect x="350" y="1300" width="910" height="7" class="bw"/>
+<rect x="350" y="1327" width="910" height="7" class="ap"/>
+<rect x="1260" y="1282" width="62" height="70" class="frame"/>
+<rect x="1360" y="1235" width="42" height="185" class="wall"/>
+<path d="M350 1288V1346 M380 1288V1346" class="hidden"/>
+<path d="M1235 1300H1280V1334H1235" class="hidden"/>
+<line x1="260" y1="1218" x2="260" y2="1430" class="center"/><line x1="1402" y1="1218" x2="1402" y2="1430" class="center"/>
+<text x="600" y="1286" class="tag">BW / MODULE A SIDE — retain J ≈ 1/8 in to cabinet</text>
+<text x="600" y="1360" class="tag">AP / TOKONOMA SIDE — FLUSH FINISH DATUM</text>
+<text x="274" y="1320" class="tiny">POST</text><text x="1262" y="1272" class="tiny">REAR STILE</text><text x="1362" y="1450" class="tiny">BACK WALL</text>
+<line x1="370" y1="1470" x2="1402" y2="1470" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<text x="886" y="1496" text-anchor="middle" class="dimtxt">DE ≈ 21 1/2 in FV</text>
+</g>
+
+<!-- RIGHT COLUMN -->
+<rect x="1625" y="190" width="715" height="1340" class="panelbox"/>
+<text x="1655" y="232" class="h">3. ROOM-END ELEVATION</text>
+<text x="1655" y="258" class="s">Looking from room/front toward back wall.</text>
+<text x="1655" y="280" class="s">The post intentionally masks most of the divider.</text>
+<!-- end view zones -->
+<rect x="1740" y="330" width="440" height="50" class="wall"/>
+<rect x="1700" y="890" width="520" height="45" class="floor"/>
+<!-- hidden panel behind post -->
+<rect x="1850" y="410" width="95" height="480" fill="none" class="hidden"/>
+<rect x="1810" y="380" width="175" height="510" class="oak"/>
+<rect x="1850" y="410" width="95" height="480" fill="none" class="hidden"/>
+<line x1="1897" y1="350" x2="1897" y2="930" class="center"/>
+<text x="1838" y="650" class="tag" transform="rotate(-90 1838 650)">3 1/2 in SQ POST — PRIMARY VISIBLE ELEMENT</text>
+<text x="1998" y="650" class="s">Panel and rear stile</text><text x="1998" y="670" class="s">continue behind post</text>
+<path d="M1995 680L1945 650" class="thin" marker-end="url(#arrow)"/>
+<line x1="1810" y1="980" x2="1985" y2="980" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<text x="1897" y="1005" text-anchor="middle" class="dimtxt">FP ≈ 3 1/2 in FV</text>
+<rect x="1680" y="1040" width="600" height="75" class="note"/>
+<text x="1700" y="1066" class="t">This view is geometrically correct but not useful for panel joinery.</text>
+<text x="1700" y="1090" class="t">Use Detail 4 below for top capture; use the dedicated shoe detail at the base.</text>
+
+<text x="1655" y="1170" class="h">4. TRANSVERSE CAPTURE DETAIL — TOP ONLY</text>
+<text x="1655" y="1196" class="s">Section across panel thickness, looking AP → BW; not the rear-stile joint.</text>
+<!-- section -->
+<text x="1685" y="1250" class="tag">TOKONOMA / AP</text><text x="2075" y="1250" class="tag">MODULE A / BW</text>
+<rect x="1870" y="1275" width="58" height="180" class="panel"/>
+<rect x="1870" y="1275" width="8" height="180" class="ap"/>
+<rect x="1920" y="1275" width="8" height="180" class="bw"/>
+<rect x="1928" y="1350" width="95" height="55" class="frame"/>
+<path d="M1945 1362V1393 M1970 1362V1393 M1995 1362V1393" class="thin"/>
+<line x1="1805" y1="1275" x2="1805" y2="1455" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+<text x="1700" y="1360" class="dimtxt">TP ≈ 3/4 in</text><text x="1700" y="1380" class="dimtxt">actual caliper</text>
+<text x="2035" y="1367" class="s">BW top</text><text x="2035" y="1387" class="s">retaining strip</text>
+<path d="M2030 1390L2000 1385" class="thin" marker-end="url(#arrow)"/>
+<text x="1680" y="1490" class="tiny">AP face stays coplanar; all extra thickness projects toward BW / Module A.</text>
+
+<!-- footer -->
+<text x="60" y="1570" class="tiny">SOURCE: Module_E_Divider_Tokobashira_Shop_Spec_E1.md E.1.5 · NON-LOAD-BEARING · DE is site datum; use recorded LTR/LBS · conventional fasteners provide position/anti-tip only.</text>
+</svg>

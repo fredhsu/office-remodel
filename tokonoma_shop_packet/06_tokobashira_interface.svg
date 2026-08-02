@@ -16,6 +16,7 @@
   </defs>
   <rect class="bg" width="1000" height="760"/>
   <text class="txt" x="48" y="48">Module D/E Interface - Platform to Tokobashira</text>
+
   <text class="small" x="48" y="76">The platform scribes to the post shadow; the post is independently locked at floor and lintel.</text>
 
   <g transform="translate(120 130)">
@@ -56,5 +57,7 @@
     <text class="label" x="0" y="56">Top: hozo tenon into lintel underside, pinned with komisen.</text>
     <text class="label" x="0" y="80">The painted partition behind the post is a closure plane, not the post's main structure.</text>
   </g>
+  <rect x="28" y="718" width="944" height="30" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="40" y="738">CONCEPT ONLY — D.2.1/E.1.5 govern movement gap, positional post connection, and independent support.</text>
 </svg>
 

@@ -2,8 +2,8 @@
 
 ## Revision F.1 - paint-grade liner and solid-poplar edge
 
-**Status:** Design-development document; dimensions marked **FV** must be field verified.  
-**Governing documents:** `Closet_Build_Spec_v1_22.md` and `Closet_Cut_List_v1_26.md`.  
+**Status:** Shop/installation packet after field verification; dimensions marked **FV** must be field verified.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
 **Diagrams:** `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Details.svg`.
 
 ## 1. Purpose and design intent
@@ -65,9 +65,19 @@ Stop room baseboard at the portal with a closed mitered end return. Do not wrap 
 
 ## 5. Upper closure and decorative post extension
 
-Frame the deleted upper recess from the 80 in head to the ceiling and finish it flush with the room wall. Provide a vertical stud or plywood backing directly behind the oak extension. This backing, not ceiling drywall, restrains the lightweight extension.
+Module C is omitted and the former recess becomes a **required full-width flush closure**, not a storage cavity or an optional patch. Frame the closure from the finished 80 in head liner to the ceiling, across the complete finished opening width. Provide a vertical stud or plywood backing directly behind the oak extension. This backing, not ceiling drywall, restrains the lightweight extension.
 
-### 5.1 Preferred hollow extension
+### 5.1 Closure assembly and service rule
+
+1. Use dry, straight 1x3 or wider framing/blocking at the head, ceiling, both sides, and every liner/extension fastening zone. Add 3/4 in plywood backing where the post-extension cleat, portal liner, or any documented service item fastens.
+2. Install a 1/2 in paint-grade plywood face panel (or the selected matching wall-board repair where the existing wall system requires it) flush with the room wall plane. Screw to the blocking; fill, prime, and paint Ballet White. Do not use loose shims or ceiling drywall as structural backing.
+3. Seal the concealed/back face and all panel edges before closure. Finish every room-visible surface Ballet White; the closet-side face is also Ballet White where exposed.
+4. Do not place a shelf, cabinet, driver, receptacle, splice, or loose wiring in the closed cavity. The tokonoma driver remains accessible in the Module A service bay.
+5. No removable dust panel is permitted. A removable, finish-matched service panel is allowed only when a verified existing service cannot be relocated; it must be framed on all sides, fastened to solid backing, labeled in the field record, and provide access only to that listed service—not storage.
+
+The installed closure must be continuous at the room face except for the deliberate oak-extension shadow joints below. Its fasteners and seams are finish work; all shelf, divider, cabinet, and post reactions continue independently to verified framing.
+
+### 5.2 Preferred hollow extension
 
 - Match the visible outside width and depth to the field-measured solid post, nominally 3 1/2 x 3 1/2 in.
 - Make a three-sided U shell from 1/4 or 3/8 in oak-veneered plywood with mitered visible corners.
@@ -77,7 +87,7 @@ Frame the deleted upper recess from the 80 in head to the ceiling and finish it 
 - Scribe the top and retain a 1/16-1/8 in ceiling shadow line. Do not wedge the shell against the ceiling.
 - The shell is not a handhold and carries no structural load.
 
-### 5.2 Flat-face alternate
+### 5.3 Flat-face alternate
 
 A 1/4 in-thick, 3 1/2 in-wide oak-veneer plywood strip may be applied where a shallow pilaster is acceptable. Center it over the post and preserve the transition reveal. Do not use a wide solid-oak strip, which may cup.
 
@@ -96,11 +106,12 @@ A 1/4 in-thick, 3 1/2 in-wide oak-veneer plywood strip may be applied where a sh
 3. Complete blocking, wiring, upper-recess framing, and Module E anchor preparation.
 4. Dry-fit liners and a full-size poplar-nosing corner sample.
 5. Prime and seal concealed faces and edges.
-6. Install liners and nosing; verify clear opening and 80 in head datum.
-7. Complete limited wall patching, perimeter joint, primer, and enamel.
-8. Install Module E independently and verify J.
-9. Fit the hollow or flat decorative extension to backing and ceiling slope.
-10. Install Modules A, B, and D without cross-fastening to Module F.
+6. Dry-fit liners and record every Module E positional-fastener coordinate, packer, bypass hole/sleeve, fastener path, and driver-access zone. Any fastener intended to engage framing must bypass finish-only liner material and seat on verified framing/packers.
+7. Complete and photograph Module E positional framing/fasteners; install and inspect the non-load-bearing divider under its E.1.5 field record before irreversible liner/nosing closure.
+8. Install/final-fit liners and nosing; verify the clear opening and 80 in head datum without using Module F as structural bearing.
+9. Complete limited wall patching, perimeter joint, primer, and enamel.
+10. Fit the hollow or flat decorative extension to backing and ceiling slope.
+11. Install Modules A, D, and approved B supports without cross-fastening to Module F.
 
 ## 8. Acceptance criteria
 

@@ -1,4 +1,4 @@
-# Closet Build Spec — v1.28
+# Closet Build Spec — v1.32
 
 West-wall closet conversion · tokonoma + toko-waki · Japandi office  
 This file governs the closet build. Dimensions marked **FV** must be field verified.
@@ -11,11 +11,11 @@ This file governs the closet build. Dimensions marked **FV** must be field verif
 | **B** | Chigaidana | 28–80 in | Two shallow decorative oak shelves | Build |
 | **C** | Tenbukuro | Above 80 in | **Omitted** | Do not build |
 | **D** | Tokonoma | South 24 in, 0–80 in | Walnut platform with separate concealed south wing | Build |
-| **E** | Tokobashira and divider | 0–80 in | Laminated rift-oak post and painted plywood divider | Build after framing check |
+| **E** | Tokobashira and framed divider | 0–80 in | Laminated rift-oak post and two-color non-load-bearing panel | Build after ordinary field verification |
 
 The composition remains 24 in tokonoma + 3 1/2 in tokobashira zone + 44 1/2 in toko-waki = 72 in nominal opening.
 
-Module C is deleted. The high recess above the 80 in lintel is patched and painted Ballet White. This avoids a difficult lift-in cabinet, inaccessible pulls, uncertain header loading, and a third set of sliding doors.
+Module C is deleted. The full-width zone above the 80 in head is framed, flush closed, and painted Ballet White as specified in Module F; it is not patched as an open recess and it contains no storage. This avoids a difficult lift-in cabinet, inaccessible pulls, uncertain header loading, and a third set of sliding doors.
 
 ## 2. Governing geometry and field gates
 
@@ -43,7 +43,7 @@ Do not cut a post tenon, drill the head, or fasten into the subfloor until frami
 - **Walnut:** visible Module A framing and doors, kamoi/shikii, tokonoma main top, tokogamachi.
 - **Rift/quarter white oak:** chigaidana shelves, ebizuka, fude-gaeshi, tokobashira.
 - **Kiri/paulownia:** printer tray.
-- **Walnut veneer plywood:** Module A top and bottom diaphragm decks; optional visible edging.
+- **Walnut veneer plywood:** Module A top and bottom one-piece L-shaped decks; optional visible edging.
 - **Birch/maple cabinet plywood:** vented Module A back and concealed structural parts.
 - **Paint-grade plywood:** plinths, divider, platform base, valances, and concealed south platform wing substrate.
 - **Ballet White OC-9 matte:** toko-waki wall/back, Module A back, north recess, divider north face, and high recess above the lintel.
@@ -69,55 +69,47 @@ Future finished-floor datum = current subfloor + actual floor assembly **F**.
 
 ## 5. Module A — jibukuro
 
-Detailed shop document: `Module_A_Jibukuro_Revised_Plan_Cut_List_A6.md`.
+Detailed shop document: `Module_A_Jibukuro_Revised_Plan_Cut_List_A6.md`, internal Revision A.7. Complete `Module_A_Field_Verification_and_Installation_Record_A7.md` before final field-fit cuts.
 
-### 5.1 Form and structure
+### 5.1 Form, plinth, and racking back
 
-- Finished height: 28 in above future finished floor.
-- Finished depth: 25 in maximum, **FV**.
-- Planning carcass depth is 22 in from the front portal datum to the rear deck/back edge; field-selected depth **C** must not exceed 25 in. Derive the south-side rail shoulder span as `C - 3 3/4 in` rather than using the superseded 19 in value.
-- Clear door bay: approximately 44 1/2 in wide; portal outside width approximately 47 1/2 in. Continuous decks, plinth, and shear back extend to the north wall, approximately 57 1/2 in total FV.
-- Visible south side and front portal: solid-walnut frame-and-panel.
-- Top and bottom: continuous 3/4 in walnut-veneer plywood diaphragm decks, field templated.
-- Back: 1/2 in void-free birch/maple plywood, painted Ballet White, housed in shallow rabbets and mechanically fastened. Retain a continuous perimeter and intermediate screw rail for racking resistance.
-- Prefer an intact shear back with protected cable openings and high top-deck outlets. Provide a larger rounded-corner rear vent only if it connects to a deliberate open rear air path; do not vent into a sealed wall or blind recess.
-- Retain at least a 3 in plywood perimeter and 3 in ligaments between openings, with minimum 2 in inside corner radii. Predrill the back at approximately 4 in on center around the perimeter and 6 in on center at intermediate rails; confirm the schedule by full-size racking test.
-- Anchor the cabinet through the back/perimeter rails into available framing after fitting solid bearing spacers and any thin corrective shims. Toggles are anti-bow fasteners only.
-- Because the planning rear stand-off RA is about 3 in, use solid fitted spacer blocks or ledgers at structural anchor zones. Do not stack loose shims or allow long screws to bridge an unsupported gap. Keep the southmost spacer/anchor clear of the Module E rear stile, landing connection, and wall fasteners.
-- At Module E, align the cabinet front with the tokobashira room face, maintain a nominal 1/8 in shadow gap to the BW/post plane, keep the cabinet rear at least 2 in forward of the rear-stile/back-wall zone unless a mockup approves less, and notch/template the plinth around the bottom-shoe/post-anchor keep-out. Module A does not fasten to or carry Module E.
+- Module A is built-in furniture/cabinet work. It carries its printer and stated storage load but no building or Module E load.
+- Finished top is 28 in above future floor; selected carcass depth `C` is 22 in planning and 25 in maximum FV.
+- One-piece L-shaped decks occupy the nominal `Wd × C` envelope but omit the front `B × 2 1/4 in` portal-track zone; their body behind the tracks is `DB = C - 2 1/4 in`. The decks, 1/2 in plywood **racking back**, and fixed plinth stop by recorded north insertion/scribe allowance `NS`; a removable/scribed strip closes the wall after insertion.
+- Front plinth setback is `PF ≈ 1 in FV`. The crossmember blank is `LPC = C - PF - 1 1/2 in`, nominally 19 1/2 in at `C = 22`; the obsolete 21 3/4 in default is deleted.
+- The fixed plinth bears on current subfloor/shims. Future floating flooring stops around it with manufacturer-required gaps and never runs beneath or is pinned by the plinth.
+- Derive the south rail span and clear pocket side opening independently as `S = NO = C - 3 3/4 in` at the current geometry.
+- Prefer an intact racking back. Protected printer-bay openings retain a 3 in connected perimeter/ligaments and 2 in inside radii. Mock-test the approximately 4 in perimeter / 6 in intermediate starting screw pattern rather than treating drawing dots as a released schedule.
+- Wall attachments provide furniture-level position, anti-tip, anti-separation, and operational stability. Record `RA1`, `RA2`… as the perpendicular bearing gap at each attachment; `D - C` is planning only. Use reinforced rails, a defined north perimeter cleat, manufacturer-rated cabinet fasteners into verified framing, and one solid fitted spacer/ledger at every attachment. No long screw spans air or stacked shims; toggles are local anti-bow only.
+- With the actual printer fully extended, require no progressive rocking, wall separation, plinth lift, fastener loosening, or joint opening before the cabinet is accepted.
+- At Module E, maintain `J ≈ 1/8 in FV`, template around shoe/post/fastener keep-outs, record each `RAi`, and never fasten to or bear on the divider.
 
-The simplified back replaces the former rear ladder frame, continuous rear ladder rails, and pocket diagonal brace.
+### 5.2 Open north storage pocket
 
-### 5.2 Accessible-bay service
+- Pocket width is `X = W - (B + 3 in)`; clear side-access depth is `NO = C - 3 3/4 in`, not `C - 2 1/4 in`.
+- Keep the side behind the north jamb open. Install a concealed rear boundary stile and a removable 1–1 1/2 in-high curb sized from `NO`.
+- Use lidded pull-strap bins and a loose washable liner; support the pocket with plinth crossmembers below.
+- Limit combined storage to 20 lb. Test the worst permitted arrangement, including one loaded bin at the least-supported north/front location; record loaded deflection and require no residual set. No liquids, food, flammables, aerosols, loose batteries, toner, bulk paper, textiles, heat-sensitive goods, wiring, receptacles, drivers, cords, splices, or vent paths enter the pocket.
+- Prove bin withdrawal in the actual door/cradle position. Pass requires no progressive sag, residual set after unloading, curb/stile movement, racking, loosening, or service interference.
 
-Module A has an open north **storage pocket**, not a service chase. The pocket opens directly to the printer bay behind the north portal jamb, while the continuous decks, plinth, and shear back extend to the north wall. No partition, access door, or removable panel closes the pocket.
+### 5.3 Doors, tracks, and floating panels
 
-- Maintain printer clearances within the accessible door bay and operate with the door open and tray extended unless the thermal test proves another condition.
-- Mount the LED driver and listed power strip on a removable equipment board inside the door bay, clear of slide travel and reachable after extending or disconnecting the cradle.
-- Route protected mains and low-voltage cables separately; keep the disconnect accessible.
-- Do not store paper, toner, textiles, or heat-sensitive materials around the printer or equipment board.
-- Use lidded pull-strap bins, a washable non-slip liner, a removable 1–1 1/2 in-high bottom curb, and a concealed rear boundary stile. Extend or disconnect the printer cradle when needed for unobstructed bin withdrawal.
-- Limit storage to 20 lb distributed. Do not store liquids, food, flammables, aerosols, loose batteries, toner, bulk paper, textiles, or heat-sensitive items.
-- The pocket contains no ventilation opening, wiring, receptacle, driver, power strip, cable splice, or other service equipment. Inspect, prefinish/seal, and clean it before final assembly.
-- Mechanically connect the rear boundary stile to the continuous decks and shear back; support the pocket load from the plinth below. Do not rely on the wall finish.
-- No bin or stored item may cross the curb into the slide, cable-loop, door, or printer-clearance zones.
+- Two approximately 23 × 25 in FV walnut bypass doors; north/front door slides south.
+- At the nominal 24 1/2 in clear opening, 1/8 in lower groove, and 5/8 in upper groove, a 25 in door has 3/8 in resting upper engagement and 1/4 in available lift. The finished mockup still governs.
+- Prototype the finished 2 1/4 in double track. Record resting upper engagement ≥1/4 in, lift ≥3/16 in, lower-groove clearance, overlap, stops, pull, and removal sequence.
+- Record `BO = B - Dw`, nominally about 21 1/2 in, and prove the actual printer/tray/service envelope passes through it.
+- Door and south-side solid panels remain unglued and must include calculated across-grain movement allowance based on species, MC, occupied RH, actual tongue projection, and a finished coupon.
+- The former 20 1/2 × 22 1/2 in door-panel size is only the maximum no-clearance envelope. Final width is shoulder opening `+ 2T - MW`; final height is shoulder opening `+ 2T - MF`.
+- Use waxed wood running faces and reversible UHMW shikii liners. Concealed manufacturer-rated sliding hardware remains the fallback if the mockup binds.
 
-### 5.3 Doors and tracks
+### 5.4 Printer, ventilation, and service
 
-- Two walnut frame-and-panel bypass doors, approximately 23 in × 25 in **FV**.
-- North/front door is the primary mover and slides south.
-- Draw-pinned mortise-and-tenon frame corners and floating solid panels.
-- Walnut kamoi and shikii retain the Japanese expression.
-- Prototype the 2 1/4 in-wide double track before final door trimming.
-- For a nominal 23 × 25 in door with 1 1/2 in rails/stiles, use a nominal 20 1/2 × 22 1/2 in panel blank when 1/4 in tongues occur on all four edges; final dimensions come from the completed shoulder opening and groove-depth mockup.
-- Use waxed running surfaces and reversible UHMW liners in the shikii grooves. Concealed commercial sliding hardware is an acceptable fallback if the wood mockup does not run reliably.
-
-### 5.4 Printer
-
-- Mount the printer on a removable slide cradle and 100 lb full-extension slides selected before tray sizing.
-- The printer should normally operate with its door open and tray extended unless temperature testing and the manufacturer’s instructions permit otherwise.
-- Provide a positive travel stop, managed cable loop, protected grommets, and accessible power disconnect.
-- Mount the LED driver/power strip to a cleat or removable service tray; never leave mains equipment loose on the cabinet floor.
+- Select the exact printer and 100 lb full-extension slides before sizing the cradle/tray.
+- Keep the complete moving envelope within `BO` and clear of jambs, tracks, doors, curb, cables, and ventilation paths.
+- Mount driver and listed power strip on a removable service board in the door bay; keep receptacle/disconnect accessible and separate mains from low voltage.
+- Do not route flexible cords through walls or hide plug-strip connections behind fixed work; confirm local electrical requirements.
+- Normal printing is door open and tray extended unless a recorded worst-case test passes another condition.
+- Thermal protocol records ambient start, actual equipment, worst representative job/duration, door/tray position, sensor locations, maximum values, and margins. Compare printer intake to its ambient rating and service-board components to their own listings; temperatures must be stable or declining at the end.
 
 ## 6. Module B — decorative chigaidana
 
@@ -133,12 +125,14 @@ Module B is display shelving, not a bookcase.
 
 Support:
 
-- Upper south shelf: solid-oak south landing strip plus the ebizuka near its north/free end. No rear cleat is installed behind the visible upper shelf.
+- Upper south shelf: manufacturer-rated concealed bracket anchored to verified back-wall framing/blocking near the divider, plus the ebizuka near its north/free end. Module E carries no reaction. No upper rear cleat is installed.
 - Lower north shelf: ebizuka at its south/free end, a concealed steel knife bracket at the north return line, a rear cleat confined to the 13 in north recess, and a full-depth north-wall ledger.
 - The knife bracket is a recessed steel blade/seat anchored to verified return framing and mortised flush into the lower shelf underside. It must permit front-to-back wood movement and remain hidden by the return shadow. Toggles are not a substitute for return framing.
 - Keep a continuous or repeated rear air gap in the recess so Module A exhaust can rise into the open bay.
-- Tapered sliding dovetails may be used at solid landing strips after a successful mockup. A housed tongue with a front draw-pin is the preferred lower-risk substitute.
-- Ebizuka uses a wedged tenon into the lower north shelf and a draw-pinned tenon into the upper south shelf. Fude-gaeshi uses a small pinned tenon at the upper shelf’s north/free end.
+- An optional oak landing/reveal may be lightly attached to the divider for appearance only; maintain shelf clearance so it carries no load. The upper shelf bracket/mortise follows its manufacturer’s instructions and mockup.
+- Ebizuka uses a wedged tenon into the lower north shelf and a front-bearing, movement-tolerant tenon into the upper south shelf. The visible upper peg retains but does not draw-lock the shelf across its depth. Fude-gaeshi uses a small pinned tenon at the upper shelf’s north/free end.
+
+Before final B mortises, approve one full-size combined bracket/ebizuka movement mockup. The solid shelves move front-to-back: establish one front-edge reference point at the ebizuka, relieve the upper bracket blade/rod pocket and both ebizuka tenons in that direction, and do not add another tight pin, rear screw, or tight-end bore. A visible upper peg may retain the joint but must be slotted or otherwise detailed so it does not lock the shelf across its depth. If the selected rated upper bracket cannot both carry its specified light display load and permit this movement within a 1 in shelf, select compatible rated hardware or revise the shelf construction before cutting.
 
 The prior visible-bay rear cleats, 25 in shelf depth, full-span book loading, and continuous steel book stiffener are deleted. The only rear cleat is inside the north recess; the return-line knife bracket is a localized structural support.
 
@@ -146,7 +140,7 @@ Module B lighting is omitted by default. The tokonoma remains the primary lit di
 
 ## 7. Module D — tokonoma
 
-Detailed shop document: `tokonoma_shop_packet/Module_D_Tokonoma_Shop_Spec_D2.md`.
+Detailed shop document: `tokonoma_shop_packet/Module_D_Tokonoma_Shop_Spec_D2.md` D.2.1. Complete `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` through pre-cut release before final platform work.
 
 - Visible opening: 24 in wide × 80 in high × approximately 25 in deep, **FV**.
 - Finished platform height: 4 in above future finished floor.
@@ -164,28 +158,33 @@ The platform is two coordinated pieces:
 
 Use two sliding dovetail battens under the main top, running south-to-north and sized from the actual approximately 26 3/4 in maximum width. Nominal batten length is approximately 25 1/2 in **FV**, not 23 1/2 in. Pin the top at one central reference only and allow at least 3/16 in total cross-grain movement, adjusted from actual stock and local seasonal conditions.
 
+Set the main and wing support planes independently: `HM = 4 + F - TT` and `HW = 4 + F - 3/4 in`. At target cap thicknesses, the wing support plane is 1/8 in higher so the finished top planes remain flush. Record south-seam gap `JS` and north post/divider gap `JN`; their sum must accommodate the approved movement and neither may be bridged by caulk, shim, glue, or finish. Relieve every base-rail crossing below a batten by the actual projection `PR` plus at least 1/16 in, and support the top on bearing lands outside batten lanes.
+
 The concealed plywood wing does not require sliding battens. Its base is independently supported and mechanically tied to the main hidden base without trapping the solid top.
 
-Perform a full-size template insertion/removal test before cutting walnut.
+Perform a full-size template and volumetric insertion/removal test before cutting walnut. Preserve front tool access for seam registration and retainers; the removable tokogamachi is the last-closing member. Module D is display architecture only—no sitting or stepping. Route the 2700 K source through protected low-voltage cable; keep its listed driver/disconnect accessible on the Module A service board.
 
-## 8. Module E — tokobashira and divider
+## 8. Module E — tokobashira and framed divider
 
-Detailed shop document: `Module_E_Divider_Tokobashira_Shop_Spec_E1.md`.
+Detailed shop document: `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5. Field record: `Module_E_Field_Verification_and_Installation_Record_E1_5.md`.
 
-- Tokobashira: approximately 3 1/2 in square; top datum 80 in above future finished floor. Because its base bears on subfloor, physical length is `80 in + F` FV, laminated from two selected 8/4 rift-oak boards.
-- Orient the glue line toward the post/divider corner.
-- Divider: one 3/4 in void-free paint-grade plywood shear panel, Antique Pewter toward the tokonoma and Ballet White toward the toko-waki. Seal every edge and finish both faces.
-- Build the divider as an independent framed panel: tokobashira at the front, concealed 1 1/2 × 2 in rear stile of physical length `80 + F`, structural 1 1/2 in-square top rail, and a 1 1/2 in-square rabbeted bottom shoe anchored to the subfloor.
+**Module E is a conventional non-load-bearing closet divider.** It carries no shelf, house, header, cabinet, platform, or portal load. No structural engineer is needed for the intended ordinary installation unless field work would alter a load-bearing member or reveals a damaged/atypical substrate. Module B’s upper south reaction is carried by an independent manufacturer-rated concealed bracket anchored to verified back-wall framing/blocking.
+
+- Tokobashira: approximately 3 1/2 in square; top datum 80 in above future finished floor. Because its base bears on subfloor, physical length is `Hp = 80 in + F` FV, laminated from matched 8/4 rift-oak blanks.
+- Record the lamination glue plane on an end-section sketch; keep the stopped groove and fasteners clear of thin unsupported lamellae. Do not use the ambiguous former instruction “glue line toward the corner.”
+- Divider: one fully finished, field-sized void-free paint-grade plywood panel, Antique Pewter toward the tokonoma and Ballet White toward the toko-waki. It is not a shear panel or shelf support.
+- Build the divider as an independent architectural frame: tokobashira at the front, concealed rear stile, top rail, and rabbeted bottom shoe. Connections provide alignment, anti-tip, anti-slide, and anti-rattle stability only.
 - The concealed rear stile/top rail/bottom shoe do **not** require hardwood. Preferred stock is clear kiln-dried Douglas fir or poplar. Carefully selected kiln-dried construction lumber is acceptable after indoor acclimation, jointing, ripping, planing, and a second movement check. Laminated cabinet-plywood strips are also acceptable for the top rail and bottom shoe.
 - Construction stock must be straight, free of pith, large knots, checks, wane, and defects in groove/anchor zones. Target approximately 8–12% moisture content before final milling; do not use wet or pressure-treated lumber. Cut panel grooves only after the parts have acclimated and reached final dimensions.
-- Capture the plywood approximately 1/4 in on all four edges. Use offset AP-side rabbets so the Antique Pewter face remains flush while extra frame thickness projects toward Module A. Use removable BW retaining strips at the **top and bottom only**. At the rear stile, screw the panel directly into the rabbet from the BW side; add two or three short removable retaining blocks only if the load mockup shows they are needed. A stopped groove remains acceptable at the tokobashira. Structural adhesive is not required.
-- The bottom shoe carries the divider vertically and resists lateral movement. Anchor it with concealed steel angles or preplanned structural screws into the verified subfloor.
-- The top rail ties the post to the rear stile and frames the panel even where overhead blocking is discontinuous. Anchor it to verified head framing where available.
-- The rear stile makes the assembly independent of a wall stud falling exactly at the divider line. Anchor it to framing where available; otherwise use base/top frame connections plus anti-bow wall fasteners. Toggles do not carry shelf or racking loads.
+- Size capture from a fully finished coupon; maintain fit clearance and at least 1/4 in engagement. At the top, use the offset rabbet and removable BW retainer. At the bottom, use the AP-open shoe rabbet shown in `Module_E_Bottom_Shoe_Panel_Detail_E1_5.svg`: the panel seats against the intact BW shoulder with no glue, panel-to-shoe screws, or bottom retainer. At the rear stile, use the direct-fastener/rabbet detail; no continuous rear retaining strip.
+- `DE` is a site datum only. Final top-rail and bottom-shoe lengths are `LTR` and `LBS`, derived from the dry-positioned shoulder spans and selected installable end connections.
+- Use conventional concealed fasteners appropriate to verified substrate and manufacturer instructions. Attach to framing where convenient; suitable hollow-wall fasteners may be used for rear anti-bow restraint because the divider carries no shelf/building load.
+- The rear stile keeps the panel straight and seated; it carries no Module B reaction.
 - House the front panel edge 1/4–3/8 in into a stopped groove in the back of the tokobashira. A concealed screwed cleat is the practical fallback.
 - The platform does not carry the divider or post.
-- A wedged base tenon and pinned upper tenon may be used only after verifying the subfloor/head framing and concealed services. Concealed steel post bases or structural screws hidden by the platform/valance are acceptable practical substitutes.
-- The upper south shelf landing strip terminates at the rear stile with a shallow housing or concealed screw/pin, in addition to its through-divider fasteners. This transfers part of the shelf reaction directly into the divider frame.
+- Select one simple installable connection at each frame corner—concealed screws/connectors or practical joinery—and confirm driver access before milling.
+- The corrected field sequence places the panel into the post/shoe capture, fits the top rail with an installable connector, and brings the rear stile into position last to close the frame. A complete shop-assembled installation is allowed only after a full-size access mockup.
+- Delete the former through-divider structural landing. Support the upper shelf independently with a manufacturer-rated concealed bracket at verified back-wall framing/blocking. An oak landing/reveal may remain on the divider only as a non-load-bearing decorative element with shelf clearance. No upper rear cleat is installed.
 - Install/dry-locate Module E before final Module A templates. Record its BW-side projection, bottom-shoe/post-anchor keep-out, and rear-stile zone. Module A maintains the coordinated shadow/rear clearances and remains structurally independent.
 
 ## 8.5 Module F - painted opening portal
@@ -217,24 +216,24 @@ Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Det
 1. Demolish and expose the subfloor.
 2. Record all field dimensions and floor build-up.
 3. Verify framing and utilities.
-4. Mock up Module A tracks/doors, printer/storage access, the Module A/E shadow-gap/plinth/rear-clearance interface, Module C deletion closure, Module B shelf depth/elevation, north-return knife bracket, and Module D platform insertion.
+4. Mock up Module A tracks/doors, printer/storage access, the Module A/E shadow-gap/plinth/rear-clearance interface, Module C framed upper-closure/extension backing, Module B shelf depth/elevation, combined upper-bracket/ebizuka movement, north-return knife bracket, and Module D platform insertion.
 5. Approve paint samples under the actual tokonoma LED.
 
 ### Phase B — shop fabrication
 
 1. Mill and rest solid stock.
 2. Build Module A plinth, cabinet, vented back, doors, tracks, and removable printer cradle.
-3. Build and dry-square the Module E framed divider: post, rear stile, top rail, bottom shoe, and housed plywood panel.
+3. Complete the Module E E.1.5 ordinary field record; then build, insertion-test, dry-square, and bump/rattle-check the non-load-bearing divider.
 4. Template and build Module D base, main top, concealed wing, and tokogamachi.
-5. Build Module B shelves and mock up the housed/dovetailed landing, knife-bracket mortise, and ebizuka joints.
+5. Build the Module B upper-south concealed-bracket, lower knife-bracket, and ebizuka mockups.
 6. Dry assemble and load/racking test before finish.
 
 ### Phase C — finish and installation
 
 1. Paint inaccessible walls, recesses, backs, and divider faces.
-2. Install divider and tokobashira after the framing gate passes.
+2. Dry-fit Module F liners; install the divider/tokobashira after E.1.5 dimensions, utilities, substrate locations, fit, and insertion access are verified. Photograph concealed fasteners before final Module F closure.
 3. Record the installed divider/post projection and anchor keep-out; field-template, install, and independently anchor Module A, then verify level/racking and A/E clearances.
-4. Install the tokonoma base, concealed wing, main top, and tokogamachi.
+4. Install the tokonoma bases and concealed wing; install the main top and movement-safe retainers through the open front; photograph concealed work; install the removable tokogamachi last.
 5. Install Module B supports and shelves.
 6. Install lighting, mounted driver, printer cradle, and doors.
 7. Test door removal, slide travel, ventilation, electrical access, floor expansion clearances, and seasonal movement gaps.
@@ -243,10 +242,10 @@ Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Det
 
 - All final dimensions derive from recorded field measurements.
 - Module A is square and resists racking before wall anchors are fully tightened.
-- The vented back retains a continuous structural perimeter.
+- The racking back retains connected furniture screw lands at south, north, top, and bottom; any vent stays wholly between reinforced rails.
 - Doors slide reliably and remain lift-out removable.
 - Printer cables cannot enter the slide path; service equipment is mounted and accessible.
-- Module B upper shelf is south/high and bears on the landing + ebizuka; the lower shelf is north/low and bears on the return knife bracket + recess cleat + north ledger.
+- Module B upper shelf bears on its independent manufacturer-rated concealed bracket at verified back-wall framing/blocking plus the ebizuka; any divider landing/reveal remains clear and non-load-bearing. The lower shelf bears on the return knife bracket + recess cleat + north ledger.
 - No Module B rear cleat is visible in the open bay; the knife bracket anchors to verified return framing and remains concealed.
 - Both shelves are movement-tolerant and clearly designated for display loads.
 - Module A’s heat path remains open behind/around the shelves.
@@ -254,17 +253,18 @@ Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Det
 - Platform height is 4 in above future finished floor.
 - Divider and post connections were selected only after framing verification.
 - Divider/post top is 80 in above future finished floor; its physical subfloor-to-top height is `80 + F`.
-- Divider is captured on four edges by its independent frame; its rear support does not depend on a stud occurring exactly at the panel edge.
-- Bottom shoe bears on/anchors to the subfloor, the top rail connects post to rear stile, and the platform carries neither component.
+- Divider is captured using finished-coupon clearance and remains explicitly non-load-bearing.
+- Bottom shoe bears on current subfloor, frame connections prevent ordinary movement/rattle, and the platform carries neither divider nor post.
+- Module B’s upper south support anchors independently to verified back-wall framing/blocking and transfers no shelf load into Module E.
 - Module A aligns with the post room face, maintains its shadow gap, clears the bottom-shoe/post anchors and rear-stile zone, and has no cross-fastener or bearing contact with Module E.
 - The future floating floor retains its manufacturer-required expansion gap.
-- Module C is absent and the upper recess is cleanly patched/painted.
+- Module C is absent. The upper recess is framed, flush closed, and painted Ballet White in accordance with Module F; it contains no storage shelf. Any service access is deliberate, backed, and concealed—not an incidental dust panel.
 - Module F liners and poplar nosing are straight, supported by framing, and remain finish-only; structural loads bypass them.
 - The room baseboard closes at the portal, oak shadow joints remain uncaulked, and any upper decorative post shell carries no load.
 
 ## 12. Drawing status
 
-The PNG drawings named in older revisions and the former companion “Office_Remodel_Final_Design_v1_0.md” are not present in this package and are retired as governing references. Any archived Module A drawing that shows the rear ladder frame and the listed historical Module D SVGs that show a one-piece 39 3/4 in platform are **concept-only and superseded**.
+The room-level `Office_Remodel_Final_Design_v1_0.md` and room PNGs are present as coordination references but do not govern closet fabrication dimensions. Any archived Module A drawing that shows the rear ladder frame and the listed historical Module D SVGs that show a one-piece 39 3/4 in platform are **concept-only and superseded**.
 
 The governing visual references are:
 
@@ -273,17 +273,19 @@ The governing visual references are:
 - `Module_A_North_Storage_Access_Detail.svg`
 - `Module_A_Shear_Back_Service_Detail.svg`
 - `Module_A_E_Cabinet_Divider_Interface.svg`
-- `Module_B_Shelf_Support_Overview.svg`
-- `Module_B_Shelf_Support_Joints.svg`
+- `Module_A_Mockup_Diagrams.svg`
 - `Module_B_South_Landing_Attachment.svg`
-- `Module_E_Divider_Support_Overview.svg`
-- `Module_E_Divider_Frame_Joints.svg`
+- `Module_E_General_Arrangement_E1_RevC.svg`
+- `Module_E_Isometric_Assembly_E1_RevC.svg`
+- `Module_E_Bottom_Shoe_Panel_Detail_E1_5.svg`
 - `Module_F_Portal_Overview.svg`
 - `Module_F_Portal_Edge_Details.svg`
 - `tokonoma_shop_packet/Module_D_Split_Platform_Plan.svg`
 
 If a diagram conflicts with this specification or the coordinated cut list, this specification governs.
 
+Coordination-only: `Module_B_Shelf_Support_Overview.svg` and `Module_B_Shelf_Support_Joints.svg` retain useful B.3 layout/joinery context, but the B.4 south-landing detail governs upper support. Superseded Module E structural sheets are excluded from the governing list; see `DRAWING_STATUS.md`.
+
 ---
 
-*v1.28 — removed the continuous rear-stile retaining strip. Rear panel edge now sits in the offset rabbet and is screw-fixed directly to the stile from the BW side; two or three short retaining blocks are optional only if the load mockup requires them. Top/bottom BW retaining strips remain. v1.27 joint corrections retained.*
+*v1.32 — corrected Module A L-shaped deck/track geometry, north insertion and racking-back perimeter details, per-anchor spacer measurement, worst-position pocket test, thermal protocol, Module B acceptance wording, Module E hardware language, and governing drawing hierarchy.*

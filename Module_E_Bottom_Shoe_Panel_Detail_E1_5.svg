@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Module E E.1.5 — bottom shoe and panel attachment detail</title>
+  <desc id="desc">Enlarged transverse and longitudinal sections showing the non-load-bearing divider panel seated in an AP-open rabbet in the bottom shoe, shoe fasteners installed before the panel, current subfloor bearing, and future floating-floor clearance.</desc>
+  <defs>
+    <style>
+      .title{font:700 25px Arial,sans-serif;fill:#2c2926}.sub{font:700 13px Arial,sans-serif;fill:#9a3b2f}.h{font:700 17px Arial,sans-serif;fill:#2c2926}.t{font:14px Arial,sans-serif;fill:#2c2926}.s{font:12px Arial,sans-serif;fill:#554f49}.tiny{font:11px Arial,sans-serif;fill:#554f49}.box{fill:#fbfaf7;stroke:#b5afa8}.note{fill:#f7f1e8;stroke:#c7b9a8}.shoe{fill:#d4b485;stroke:#302c28;stroke-width:2}.panel{fill:#ded5c7;stroke:#302c28;stroke-width:2}.ap{fill:#7a7560}.bw{fill:#eee9df}.floor{fill:#aaa39b;stroke:#302c28;stroke-width:2}.future{fill:#e1ca91;stroke:#6f665d;stroke-width:1.5}.blocking{fill:#c6a36e;stroke:#302c28;stroke-width:1.5}.metal{fill:#66757e;stroke:#302c28;stroke-width:1.2}.line{stroke:#302c28;stroke-width:2;fill:none}.thin{stroke:#625b55;stroke-width:1.2;fill:none}.dash{stroke:#625b55;stroke-width:1.4;stroke-dasharray:7 5;fill:none}.dim{stroke:#405e6a;stroke-width:1.2;fill:none}.dimtxt{font:12px Arial,sans-serif;fill:#405e6a}.red{stroke:#9a3b2f;stroke-width:2.2;fill:none}.step{fill:#eef2f2;stroke:#7b8a8e;stroke-width:1.5}</style>
+      <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#625b55"/></marker>
+      <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#405e6a"/></marker>
+      <marker id="redArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#9a3b2f"/></marker>
+  </defs>
+
+  <rect width="1200" height="900" fill="#fff"/>
+  <text x="45" y="42" class="title">MODULE E — BOTTOM SHOE + PANEL ATTACHMENT</text>
+  <text x="45" y="68" class="sub">E.1.5 · NON-LOAD-BEARING · panel seats in rabbet; shoe fastens to subfloor · no glue or panel-to-shoe screws · NOT TO SCALE</text>
+
+  <!-- Panel A -->
+  <rect x="45" y="95" width="535" height="505" class="box"/>
+  <text x="65" y="128" class="h">A. Enlarged transverse section — AP to BW</text>
+  <text x="75" y="162" class="t">TOKONOMA / AP</text>
+  <text x="425" y="162" class="t">MODULE A / BW</text>
+
+  <!-- future floor and subfloor -->
+  <rect x="70" y="496" width="100" height="24" class="future"/>
+  <rect x="450" y="496" width="105" height="24" class="future"/>
+  <path d="M170 490V522 M450 490V522" class="red"/>
+  <text x="120" y="513" text-anchor="middle" class="tiny">FUTURE FLOOR</text><text x="502" y="513" text-anchor="middle" class="tiny">FUTURE FLOOR</text>
+  <rect x="60" y="520" width="500" height="34" class="floor"/>
+  <text x="330" y="575" class="tiny">future-floor gaps per manufacturer</text>
+  <text x="65" y="592" class="s">CURRENT SUBFLOOR — verify material, thickness, blocking, utilities</text>
+
+  <!-- shoe section with AP-open rabbet -->
+  <path d="M190 375 H320 V335 H430 V520 H190 Z" class="shoe"/>
+  <text x="345" y="405" class="t">E-F03</text>
+  <text x="345" y="425" class="s">1 1/2 in square</text>
+  <text x="345" y="442" class="s">planning section</text>
+
+  <!-- panel -->
+  <rect x="190" y="180" width="125" height="195" class="panel"/>
+  <rect x="190" y="180" width="7" height="195" class="ap"/>
+  <rect x="308" y="180" width="7" height="195" class="bw"/>
+  <text x="207" y="220" class="t">E-D01</text>
+  <text x="207" y="240" class="s">finished TP</text>
+  <text x="207" y="257" class="s">sealed edge</text>
+
+  <!-- fastener representative -->
+  <path d="M255 375V578" class="metal" stroke-width="7"/>
+  <path d="M238 369L255 380L272 369Z" class="metal"/>
+  <path d="M255 578L247 562 M255 578L263 562" class="metal" stroke-width="3"/>
+  <rect x="225" y="554" width="60" height="28" class="blocking"/>
+  <text x="345" y="470" class="s">E-A01 · head flush before panel</text>
+  <path d="M340 475L267 405" class="thin" marker-end="url(#arrow)"/>
+
+  <!-- dimensions -->
+  <line x1="190" y1="318" x2="430" y2="318" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="310" y="307" text-anchor="middle" class="dimtxt">BS = 1 1/2 in planning width</text>
+  <line x1="172" y1="335" x2="172" y2="520" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="159" y="428" text-anchor="middle" class="dimtxt" transform="rotate(-90 159 428)">1 1/2 in planning height</text>
+  <line x1="190" y1="392" x2="320" y2="392" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="255" y="412" text-anchor="middle" class="dimtxt">finished TP + ~1/32 in start</text>
+  <line x1="138" y1="335" x2="138" y2="375" class="dim" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="125" y="355" text-anchor="middle" class="dimtxt" transform="rotate(-90 125 355)">~3/8 target; G ≥1/4</text>
+
+  <rect x="340" y="185" width="205" height="82" class="note"/>
+  <text x="352" y="205" class="s">AP-open rabbet:</text>
+  <text x="352" y="224" class="s">• panel + shoe AP faces align</text>
+  <text x="352" y="243" class="s">• intact BW shoulder backs edge</text>
+  <text x="352" y="262" class="s">• no glue / panel screws / retainer</text>
+
+  <!-- Panel B -->
+  <rect x="610" y="95" width="545" height="505" class="box"/>
+  <text x="630" y="128" class="h">B. Assembly sequence — why there is no bottom retainer</text>
+
+  <rect x="635" y="155" width="495" height="112" rx="6" class="step"/>
+  <text x="655" y="183" class="h">1 · Install shoe first</text>
+  <path d="M680 228H820V248H680Z" class="shoe"/>
+  <path d="M750 220V255" class="metal" stroke-width="5"/>
+  <text x="850" y="210" class="t">Fasten through rabbet seat before panel.</text>
+  <text x="850" y="231" class="s">Head flush; verify utilities and substrate.</text>
+  <text x="850" y="250" class="s">Photograph concealed condition.</text>
+
+  <rect x="635" y="282" width="495" height="112" rx="6" class="step"/>
+  <text x="655" y="310" class="h">2 · Lower sealed panel into rabbet</text>
+  <path d="M720 325V365" class="red" marker-end="url(#redArrow)"/>
+  <rect x="690" y="316" width="60" height="45" class="panel"/>
+  <path d="M680 368H820V388H680Z" class="shoe"/>
+  <text x="850" y="338" class="t">Panel bears on wood seat/BW shoulder.</text>
+  <text x="850" y="359" class="s">No glue. No screws into panel edge.</text>
+  <text x="850" y="378" class="s">Do not force a swollen finished panel.</text>
+
+  <rect x="635" y="409" width="495" height="165" rx="6" class="step"/>
+  <text x="655" y="437" class="h">3 · Surrounding frame completes capture</text>
+  <rect x="690" y="470" width="60" height="78" class="panel"/>
+  <path d="M680 548H820V568H680Z" class="shoe"/>
+  <path d="M680 458H820V474H680Z" class="shoe"/>
+  <path d="M675 458V568 M825 458V568" class="shoe" stroke-width="13"/>
+  <text x="850" y="475" class="t">Post/front capture + top rail + rear stile</text>
+  <text x="850" y="496" class="s">keep the panel seated and aligned.</text>
+  <text x="850" y="521" class="s">Bottom shoe only carries panel self-weight</text>
+  <text x="850" y="540" class="s">and prevents base sliding/rocking.</text>
+  <text x="850" y="561" class="sub">NO Module B or building load.</text>
+
+  <!-- Panel C -->
+  <rect x="45" y="625" width="1110" height="215" class="box"/>
+  <text x="65" y="657" class="h">C. Longitudinal section — along bottom shoe</text>
+  <rect x="115" y="700" width="970" height="70" class="shoe"/>
+  <rect x="115" y="674" width="970" height="35" class="panel"/>
+  <rect x="95" y="770" width="1010" height="30" class="floor"/>
+  <text x="125" y="695" class="s">E-D01 seated continuously in rabbet</text>
+  <text x="125" y="792" class="s">verified current subfloor / blocking as required</text>
+
+  <!-- one representative fastener only -->
+  <path d="M600 710V802" class="metal" stroke-width="6"/>
+  <path d="M586 705L600 714L614 705Z" class="metal"/>
+  <text x="635" y="735" class="t">ONE REPRESENTATIVE E-A01 POSITION</text>
+  <text x="635" y="755" class="s">Repeat at end/intermediate positions only as selected after substrate + utility survey.</text>
+  <text x="115" y="824" class="sub">SCHEMATIC ONLY — fastener family, quantity, spacing, embedment, and no-drill zones remain field/product dependent.</text>
+
+  <text x="45" y="875" class="tiny">GOVERNING: Module_E_Divider_Tokobashira_Shop_Spec_E1.md E.1.5. Mill rabbet from a fully finished TP coupon; maintain G ≥ 1/4 in. Shoe bears on current subfloor; future floating floor stops clear per manufacturer.</text>
+</svg>

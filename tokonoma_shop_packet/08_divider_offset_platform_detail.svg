@@ -23,6 +23,7 @@
   </defs>
   <rect class="bg" width="940" height="700"/>
   <text class="txt" x="40" y="44">Divider offset within the post zone, and what it does to the platform</text>
+
   <text class="small" x="40" y="72">Plan detail at the north/front corner. Scale 20 px per inch. Back wall at top, room at bottom.</text>
 
   <!-- main plan, X0 (post tokonoma face) at svg x=300, depth group translated down -->
@@ -93,4 +94,6 @@
     <text class="label" x="30" y="154">that stepped edge.</text>
     <text class="label" x="16" y="178">&#8226; 1/16 in reveal at the post absorbs movement.</text>
   </g>
+  <rect x="24" y="660" width="892" height="28" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="36" y="679">SUPERSEDED / HISTORICAL — use D.2.1 plan/section and E.1.5 field-recorded post/shoe clearances.</text>
 </svg>

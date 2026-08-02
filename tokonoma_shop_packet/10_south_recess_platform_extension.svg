@@ -26,6 +26,7 @@
   <text class="txt" x="42" y="46">D.2 South Recess Extension - Remove South Panel</text>
   <text class="small" x="42" y="74">Plan view. The visible front opening stays 24 in, but the walnut platform continues into the 13 in south recess behind the return.</text>
 
+
   <!-- scale 9 px/in: south recess 13=117, visible toko 24=216, post zone 3.5=31.5, toko-waki 44.5=400.5 -->
   <g transform="translate(95 145)">
     <!-- existing front returns / walls -->
@@ -97,4 +98,6 @@
     <text class="label" x="16" y="130">Keep the north post footprint clear as before.</text>
     <text class="label" x="16" y="154">Do not build or install the old south panel.</text>
   </g>
+  <rect x="24" y="740" width="1032" height="28" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="36" y="759">SUPERSEDED / HISTORICAL — one-piece extension/base implications are deleted. Use D.2.1 split-platform plan/section.</text>
 </svg>

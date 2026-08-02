@@ -21,6 +21,7 @@
   <rect class="bg" x="0" y="0" width="900" height="900"/>
   <text class="txt" x="48" y="48">Module D Tokonoma - Overall Front Elevation</text>
   <text class="small" x="48" y="76">Nominal clear alcove: 24 in W x 80 in H. Platform: 4 in AFF. Tokobashira shown at north/front boundary.</text>
+  <text class="small" x="48" y="102">SUPERSEDED / HISTORICAL — DO NOT BUILD OR SCALE. Use D.2.1.</text>
 
   <!-- scale: 8 px per inch; 24 in = 192 px, 80 in = 640 px -->
   <g transform="translate(245 150)">

@@ -24,6 +24,7 @@
   </defs>
   <rect class="bg" width="1120" height="900"/>
   <text class="txt" x="48" y="48">Tokonoma / Partition / Toko-waki Relationship</text>
+
   <text class="small" x="48" y="76">Plan view: the platform extends into the south recess and steps around the tokobashira. The north divider is a 3/4 in plywood plane behind the post.</text>
 
   <!-- scale 9 px per inch, simplified width: south pocket 13, tokonoma 24, post 3.5, toko-waki 44.5, north pocket 13 -->
@@ -145,4 +146,6 @@
     <rect class="walnut" x="12" y="104" width="30" height="16"/>
     <text class="label" x="60" y="150">platform (4 in) - does NOT carry the divider</text>
   </g>
+  <rect x="28" y="860" width="1064" height="30" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="40" y="880">SUPERSEDED / HISTORICAL — divider/support and one-piece platform geometry are not governing. Use D.2.1 + E.1.5.</text>
 </svg>

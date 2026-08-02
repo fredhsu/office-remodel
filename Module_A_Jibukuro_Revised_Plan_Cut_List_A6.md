@@ -1,236 +1,239 @@
 # Module A — Jibukuro Base Cabinet
 
-## Revision A.6 · vented plywood-backed version
+## Revision A.7 · corrected vented plywood-backed version
 
-**Status:** Coordinated review issue 2026-07-12; shop-ready except dimensions marked **FV**
-**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.28 and `Closet_Cut_List_v1_26.md` v1.32
+**Status:** **HOLD final fabrication and installation release** until the A.7 field/equipment/mockup record is complete. Only oversize stock preparation is released.
+**Stable filename:** This file retains its historical `A6` filename; the internal revision above governs.
+**Governing documents:** `Closet_Build_Spec_v1_22.md` v1.32 and `Closet_Cut_List_v1_26.md` v1.36.
 
-## 1. Design summary
+## 1. Classification and design summary
 
-Module A is a 28 in-high walnut-fronted jibukuro whose continuous decks, plinth, and shear back extend from the south portal datum to the north wall. The printer bay terminates at the north portal jamb; the remaining north volume is an open, low-load storage pocket directly accessible from the printer bay behind the north jamb. Revision A.6 uses the following simplified concealed structure:
+Module A is a 28 in-high built-in cabinet/furniture assembly. It carries its own cabinet, printer, and stated storage loads; it carries no building or Module E load. Module E is an independent non-load-bearing divider and does not brace or support Module A.
 
-- Retain the visible solid-walnut portal, south frame-and-panel side, Japanese wood tracks, and frame-and-panel doors.
-- Retain continuous walnut-plywood top and bottom diaphragm decks.
-- Replace the rear ladder frame, continuous rear rails, north rib duplication, and diagonal brace with one housed, mechanically fastened, vented 1/2 in plywood shear back.
-- Keep all printer ventilation, power equipment, and cable management inside the accessible door bay.
-- Leave the storage pocket open to the printer bay behind the north portal jamb. Use a low bin curb, non-slip liner, lidded pull-strap bins, and a concealed rear boundary stile; do not place cords, vents, receptacles, drivers, or other service equipment in the storage volume.
+The cabinet extends from its south outside datum to the north wall. It retains:
 
-## 2. Governing dimensions
+- visible solid-walnut front portal and south frame-and-panel side;
+- Japanese wood bypass-door tracks and frame-and-panel doors;
+- continuous walnut-plywood top and bottom decks from the inside face of the south jamb to the north wall;
+- one mechanically fastened 1/2 in plywood **racking back**;
+- an open, low-load north storage pocket behind the north jamb;
+- a removable printer cradle and accessible service equipment in the door bay only.
 
-| Symbol | Meaning | Nominal |
+The racking back is furniture construction, not a building shear wall. Wall attachments provide cabinet position, anti-tip, anti-separation, and operational stability, especially with the printer tray extended.
+
+## 2. Governing dimensions and derived values
+
+| Symbol | Meaning | Planning value |
 |---|---|---:|
-| B | Clear door opening | 44 1/2 in FV |
-| W | Total cabinet span, south outside face to north wall | 57 1/2 in FV |
-| Wp | Portal outside width | `B + 3 in`; 47 1/2 in nominal FV |
-| X | Accessible north storage-pocket width | `W - Wp`; about 10 in FV |
-| Wd | Continuous deck/back width, inside south jamb to north wall | `W - 1 1/2 in`; about 56 in FV |
-| D | Maximum installed depth | 25 in FV |
-| C | Selected carcass depth, front datum to rear edge | 22 in planning value; FV |
-| S | South-side rail shoulder span | `C - 3 3/4 in` |
-| J | Shadow/installation gap to Module E BW face and post | 1/8 in nominal FV |
-| RA | Rear clearance from cabinet back to back wall/Module E rear-stile zone | `D - C`; about 3 in FV |
-| F | Future floor assembly above subfloor | about 0.70 in FV |
-| Z | Physical plinth height | `1 1/2 + F` |
-| H | Cabinet frame above plinth | 26 1/2 in |
+| `B` | Clear portal width between jambs | 44 1/2 in FV |
+| `W` | Cabinet span: south outside datum to north wall | 57 1/2 in FV |
+| `Wp` | Portal outside width | `B + 3 in`; 47 1/2 in nominal |
+| `X` | North storage-pocket width | `W - Wp`; about 10 in FV |
+| `Wd` | Deck/back nominal envelope: inside south jamb to north wall | `W - 1 1/2 in`; about 56 in FV |
+| `D` | Maximum installed depth | 25 in FV |
+| `C` | Selected carcass depth: front datum to rear deck/back edge | 22 in planning; FV |
+| `S` | South-side rail shoulder span | `C - 3 3/4 in`; 18 1/4 in at `C = 22` |
+| `NO` | Clear north-pocket side opening behind front jamb and ahead of rear stile | `C - 3 3/4 in`; 18 1/4 in at `C = 22` |
+| `J` | Shadow/installation gap to Module E BW/post plane | 1/8 in nominal FV |
+| `RA` | Rear clearance planning estimate | `D - C`; actual attachments use individually measured `RA1`, `RA2`… |
+| `F` | Future floating-floor assembly above subfloor | about 0.70 in FV |
+| `Z` | Physical plinth height above current subfloor | `1 1/2 in + F` |
+| `PF` | Front plinth-rail setback from cabinet front datum | about 1 in FV |
+| `CP` | Fixed plinth footprint depth | `C - PF` |
+| `LPC` | Clear plinth-crossmember blank between 3/4 in front/rear rails | `C - PF - 1 1/2 in`; 19 1/2 in at `C = 22`, `PF = 1` |
+| `Dw` | Finished bypass-door width | `(B + overlap) / 2`; about 23 in FV |
+| `BO` | Maximum clear service opening with one door stacked | `B - Dw`; about 21 1/2 in FV |
+| `TD` | Portal-track depth occupying the front deck zone | 2 1/4 in planning/FV |
+| `DB` | Deck depth behind the portal tracks | `C - TD`; 19 3/4 in at `C = 22` |
+| `NS` | North-wall insertion/scribe allowance | 1/8–1/4 in starting range, FV from full-envelope test |
+| `Dh` | Finished door height | about 25 in; verify by track formula and mockup |
+| `T` | Actual panel-tongue projection | from finished mockup; nominal 1/4 in |
+| `MW` | Total across-grain floating-panel movement allowance | shop-calculated from species, MC, occupied RH, and finished coupon |
+| `MF` | Along-grain/assembly fit allowance | finished mockup value |
 
-Vertical stack above future floor:
+### 2.1 Vertical stack
 
-- Plinth reveal: 1 1/2 in.
-- Cabinet frame: 26 1/2 in.
-- Finished top: 28 in.
-- Kamoi: 1 1/4 in.
-- Shikii: 3/4 in.
-- Clear door opening: approximately 24 1/2 in.
-- Door height: approximately 25 in, finalized from mockup.
+Above future finished floor:
 
-Horizontal datums:
+- plinth reveal: 1 1/2 in;
+- cabinet frame: 26 1/2 in;
+- cabinet/portal top: 28 in;
+- shikii: 3/4 in;
+- kamoi: 1 1/4 in;
+- clear opening between track members: approximately 24 1/2 in;
+- finished door height: approximately 25 in, finalized by the groove/engagement formula and lift-out mockup.
 
-- Front datum is the visible front face of the portal jambs and tracks.
-- Rear datum is the rear edge of the decks/back at selected carcass depth **C**; keep `C ≤ D`.
-- Align the cabinet front datum with the room face of the tokobashira. Set the cabinet south outside face north of the finished Module E BW/post plane by shadow gap **J**; do not scribe the cabinet tightly against the divider.
-- Measure **W** from the installed cabinet south datum after **J** is established to the north wall. The nominal 57 1/2 in is planning information, not a sum to force into the field opening.
-- Maintain rear clearance `RA = D - C` between the cabinet shear back and the back-wall/Module E rear-stile zone. Target about 3 in and do not reduce below 2 in without a coordinated anchor/ventilation mockup.
-- Portal outside width is `Wp = B + 3 in`. The deck/back begins at the inside face of the 1 1/2 in south jamb and continues to the north wall, so `Wd = W - 1 1/2 in` unless the field template requires a scribe allowance.
-- The storage pocket is `X = W - Wp`, about 10 in at the planning dimensions. Continuous decks, plinth, shear back, low curb, rear boundary stile, and required supports occupy X.
-- Top-deck ventilation slots, electrical service panels, cable openings, and equipment remain south of the open storage boundary.
-- Do not combine the 22 in planning carcass depth with the former 19 in rail shoulder span. For `C = 22 in`, **S = 18 1/4 in**.
+The fixed plinth bears on current subfloor/shims. Future floating flooring stops clear of the plinth and is never continuous beneath it.
 
-## 3. Structure
+### 2.2 Horizontal datums
+
+- Front datum is the visible room face of the portal jambs and tracks.
+- Align that datum with the tokobashira room face, then set Module A north of Module E by `J`; do not scribe tight to the divider.
+- Measure `W` from the installed Module A south datum to the north wall. The nominal value is not a forced cut sum.
+- `Wd` applies to decks and racking back. It does **not** apply to the plinth rails, which support the south frame and therefore span `W` FV.
+- Subtract recorded `NS` from every one-piece deck/back/plinth blank approaching the north wall. Close the allowance with a removable or scribed strip; do not force a rigid carcass tight to an irregular wall.
+- `NO` is the clear side-access depth between the rear face of the 2 1/4 in-deep north jamb and the front face of the 1 1/2 in-deep rear boundary stile.
+- Keep vents, cable openings, and equipment south of the open storage boundary.
+
+## 3. Visible cabinet structure
 
 ### 3.1 Front portal
 
 - South and north jambs: 1 1/2 in wide × 2 1/4 in deep × 26 1/2 in high.
-- Kamoi blank: 1 1/4 in × 2 1/4 in × `B + 1 in`.
-- Shikii blank: 3/4 in × 2 1/4 in × `B + 1 in`.
-- Track shoulder span equals B; each end carries a 1/2 in tenon.
-- Draw-pin track-to-jamb joints after the track/door mockup passes.
+- Kamoi blank: 1 1/4 in × 2 1/4 in × `B + 1 in`, including two nominal 1/2 in end tenons.
+- Shikii blank: 3/4 in × 2 1/4 in × `B + 1 in`, including two nominal 1/2 in end tenons.
+- Shoulder span of both track members equals recorded `B`.
+- Draw-pin only after the full-size track/door mockup proves tenon thickness, pin location, lift-out, and no splitting.
 
 ### 3.2 South visible side
 
-- Overall south frame runs from the front datum to rear datum **C**.
+- Overall side frame runs from front datum to rear datum `C`.
 - Stiles: 1 1/2 in square × 26 1/2 in.
-- Rails: 1 1/2 in square; shoulder span **S** and blank length `S + 1 in` for two 1/2 in tenons. At `C = 22 in`, use 18 1/4 in shoulders and 19 1/4 in blanks.
-- Floating panel: 1/2 in; blank depth `S + 1/2 in` and height 24 in for 1/4 in tongues. At `C = 22 in`, nominal depth is 18 3/4 in.
-- Panel has a 1/4 in tongue and remains unglued in its groove.
-- The south frame is structurally part of Module A but remains independent of Module E. Maintain shadow gap **J** along the finished BW divider/post interface; use a removable dark compressible dust gasket only if the full-size visual mockup requires it.
-- No Module A screw, dowel, draw-pin, cleat, or adhesive enters the divider panel, tokobashira, bottom shoe, rear stile, or their anchors.
+- Rails: 1 1/2 in square; shoulder span `S`; blank length `S + 1 in` for nominal two 1/2 in tenons.
+- Floating solid-walnut panel: 1/2 in finished, vertical grain, unglued.
+- Panel blank depth is **not** the old fixed `S + 1/2 in`. Derive it as `S + 2T - MW` after calculating across-grain allowance and approving the finished groove/tongue coupon.
+- Panel blank height derives from the dry-assembled shoulder opening plus `2T - MF`.
+- Center the panel so tongue engagement remains adequate through the recorded RH range; do not bottom the tongues in their grooves.
+- Maintain `J`; no screw, dowel, pin, cleat, or adhesive enters Module E.
 
-### 3.3 Continuous decks
+### 3.3 One-piece L-shaped decks
 
-- Top and bottom: 3/4 in walnut-veneer plywood × **C** deep × Wd FV (22 in planning value).
-- If the field-approved carcass depth changes, recalculate the south rails and panel from **S**.
-- Field template each deck; do not calculate final width from nominal dimensions alone.
-- House/register decks on concealed cleats and fasten mechanically.
-- Retain solid walnut lipping at visible front edges.
-- Top deck receives several short rounded-end rear vent slots, kept away from corners and anchor zones.
-- Set the bottom-deck top flush with the shikii top and the top-deck top flush with the kamoi/jamb top unless the full-size datum mockup records a different approved relationship.
+- Top and bottom: 3/4 in walnut-veneer plywood, field-templated as one-piece **L-shaped** decks within the nominal `C × Wd` envelope.
+- Remove the front `B × TD` portal-track zone so the decks do not occupy the same volume as the kamoi/shikii. At `C = 22`, the deck body behind the tracks is `DB = 19 3/4 in` deep.
+- Stop the north edge by recorded `NS`; field-scribe or fit a removable closure strip at the wall.
+- Recalculate `S`, `NO`, `DB`, plinth geometry, and service clearances if `C` or `TD` changes.
+- Register on concealed housed cleats; fasten mechanically from concealed faces.
+- Housing depth is 1/4 in maximum and must leave adequate cleat/member thickness.
+- Provide separate field-fit solid-walnut lipping only at actually exposed deck edges; a single continuous `Wd` front strip is not a released part.
+- Keep top-deck vent slots short, rounded, and clear of corners, attachment zones, and handhold locations.
+- Bottom-deck top aligns with shikii top; top-deck top aligns with portal top, subject to the full-size datum stick.
 
-### 3.4 Vented shear back
+## 4. Racking back and cabinet-to-wall attachment
 
 Use one 1/2 in void-free birch/maple plywood back, painted Ballet White.
 
-- House it in shallow rabbets or continuous rear cleats at the cabinet perimeter.
-- Screw at a consistent moderate spacing after predrilling; adhesive is not required.
-- Retain a minimum approximately 3 in-wide continuous perimeter around openings.
-- Keep at least 3 in of plywood between adjacent openings and use a minimum 2 in inside radius at service/vent opening corners.
-- Add an intermediate horizontal screw/anchor rail where needed for racking and wall attachment.
-- Use rounded-corner openings to avoid stress concentrations.
-- Fit solid RA-depth bearing spacers at structural anchor zones; use only thin corrective shims between solid bearing faces. Do not pull a bowed wall flat with cabinet screws.
-- Anchor through reinforced back/rail zones into verified framing.
-- Toggles may restrain bowing but do not replace framing anchors.
+- House it in shallow perimeter rabbets or continuous cleats and fasten mechanically.
+- Prefer an intact sheet. Protected cable openings are allowed in the accessible printer bay. A larger rear vent exists only when a verified open rear air path is present.
+- Retain at least a 3 in connected perimeter and 3 in ligament between openings; use minimum 2 in inside radii.
+- Provide 2 1/2 in-wide reinforced attachment rails at top/bottom and where required by framing and operational stability.
+- Provide a continuous north-edge perimeter cleat/stile, nominally 3/4 × 2 1/2 in × back height FV, tied to the decks/plinth or verified return framing. The back must have defined south, north, top, and bottom screw lands.
+- A starting back-to-cleat screw pattern of approximately 4 in at the perimeter and 6 in at intermediate rails may be mock-tested, but final quantity and spacing follow the full-size racking-back mockup. Repeated drawing dots are not a released schedule.
+- Use washer/pan-head cabinet screws with flat bearing, or flat-head screws with proper countersinks; do not use mismatched head geometry. Predrill and prevent visible-face breakthrough.
+- Record the perpendicular bearing gap as `RA1`, `RA2`… at every wall-attachment point; `D - C` is planning only. Fit one solid spacer block/ledger at each measured gap and record its dimensions and anchor ID. Thin fixed corrective shims may occur only between solid bearing faces. No screw spans unsupported air or stacked loose shims.
+- Select manufacturer-rated cabinet fasteners for the verified wall build-up and framing. Toggles may control local bow but are not the primary anti-tip attachment.
+- Keep south attachment/spacer zones clear of Module E and Module B backing.
+- Locate utilities before drilling.
 
-Recommended fabrication schedule, subject to a successful full-size racking test:
+Before loading the printer tray, secure the cabinet to verified framing. With the actual printer installed and the tray fully extended, the cabinet must show no progressive rocking, wall separation, fastener loosening, plinth lift, joint opening, or interference. If it does, revise the attachment/plinth arrangement before use.
 
-- Predrill the back and use washer-head cabinet screws sized for at least 5/8 in penetration into the cleat/rail without breaking through a finished face.
-- Space back screws at approximately 4 in on center around the perimeter and 6 in on center at intermediate rails; keep fasteners at least 3/4 in from plywood edges.
-- Place wall anchors only through labeled 2 1/2 in-wide reinforced rails. Select listed structural cabinet screws for the actual wall build-up and at least 1 1/2 in embedment into verified framing; the former generic “about 3 in” screw note is retired.
-- Where RA exceeds 1 in, bridge it at every structural wall anchor with a single solid, fitted spacer block or continuous stand-off ledger of stable plywood/wood. Mechanically seat the spacer against the reinforced back rail and wall framing; do not stack loose shims or let a long screw span an unsupported air gap.
-- Keep the southmost Module A spacer/anchor clear of Module E’s rear stile, rear-panel screws, shelf-landing connection, and wall fasteners. Shift it north to separate verified framing if necessary.
-- Do not drill anchor zones until concealed wiring, plumbing, and framing have been located.
-- Prefer an intact shear back. Provide only protected cable/grommet openings required by the selected equipment. A larger rear vent opening is permitted only if it connects to a deliberate open rear air path; never vent into a sealed wall or blind recess. Top-deck outlet slots are ventilation openings, not handholds, and may not interrupt anchor zones.
+## 5. Open north storage pocket
 
-The back should resist racking before the cabinet is anchored. If the full-size racking test is unsatisfactory, enlarge the perimeter zones or add a concealed plywood corner gusset rather than reinstating the ladder frame.
+The pocket is storage only, not a service chase.
 
-## 4. Accessible-bay service and ventilation
+- Leave the side opening behind the north jamb permanently open; clear opening depth is `NO`, not `C - 2 1/4 in`.
+- Install one 1 1/2 in-square rear boundary stile aligned behind the north jamb and tied mechanically to both decks and the racking back.
+- Install a removable 3/4 in-thick × 1–1 1/2 in-high curb along the boundary. Its length derives from `NO`; accessible screws enter a backing cleat from the printer bay with no exposed points or blocked driver path.
+- Ease and seal all exposed edges before assembly.
+- Use one or two lidded bins with pull straps and a loose washable non-slip liner.
+- Combined stored load is 20 lb maximum. Test the worst permitted arrangement, including one loaded bin at the least-supported north/front location; do not assume even distribution.
+- Keep liquids, food, flammables, aerosols, loose batteries, toner, bulk paper, textiles, heat-sensitive items, receptacles, drivers, cords, splices, and ventilation paths out of the pocket.
+- Prove bin retrieval through the actual door position and around the disconnected/extended printer cradle.
 
-The north pocket is storage only, not a service chase. All service components remain in the printer bay and are reachable through the bypass-door opening after the printer tray is extended or disconnected.
+Acceptance under the 20 lb test: record loaded deflection; require no progressive sag, residual set after unloading, curb/stile movement, fastener loosening, cabinet racking, or contact with slides, cables, doors, or printer clearances. Apply a durable concealed label stating the combined 20 lb limit and prohibited contents.
 
-- Maintain the printer manufacturer’s side, rear, top, intake, and exhaust clearances within the accessible bay.
-- Mount the driver and listed power strip on a removable equipment board or tray inside the accessible bay, clear of the printer and slide travel.
-- Arrange the tray so its fasteners and disconnect remain reachable after removing or disconnecting the printer cradle.
-- Cable openings receive grommets or eased protective liners.
-- Keep mains cable, low-voltage leads, and printer slide travel separated.
-- Do not store paper, toner, textiles, or heat-sensitive materials around the printer or equipment board.
-- Keep the branch-circuit receptacle and power disconnect accessible without removing fixed cabinetry. Do not route flexible cords through a wall or conceal plug-strip connections behind a non-removable panel; confirm local electrical requirements before fabrication.
+## 6. Tracks, doors, and floating panels
 
-### 4.1 Open north storage pocket
+Track planning section:
 
-- Leave the full side of the pocket open to the printer bay behind the north portal jamb. Ease and seal every exposed plywood edge; no access door or removable panel is used.
-- Add a concealed 1 1/2 in-square rear boundary stile aligned behind the north jamb and mechanically tied to the top deck, bottom deck, and shear back. It may not project far enough to obstruct bin withdrawal.
-- Add a 1–1 1/2 in-high screw-fixed curb along the bottom boundary between the printer bay and pocket. Round/ease its upper edges. The curb retains bins but remains removable for cleaning or future reconfiguration.
-- Use one or two removable, lidded bins with pull straps so contents can be retrieved without reaching blindly to the north wall. Provide a non-slip washable liner on the bottom deck.
-- Design storage load is **20 lb maximum, evenly distributed**, subject to the full-size load/racking test. Do not store liquids, food, flammables, aerosols, loose batteries, toner, bulk paper, textiles, or heat-sensitive items.
-- The pocket is storage only. No receptacle, driver, power strip, flexible cord, low-voltage splice, vent grille, cable grommet, or printer exhaust path enters it.
-- Keep every bin and loose item fully north of the curb. Nothing may protrude into the printer slide, cable-loop, door, or ventilation clearances.
-- Inspect and prefinish the pocket before final assembly. It must remain dry, clean, smooth-edged, and free of debris or unapproved penetrations.
-
-## 5. Tracks and doors
-
-Track cross-section:
-
-| Feature | Dimension |
+| Feature | Planning dimension |
 |---|---:|
-| Track depth | 2 1/4 in |
+| Total depth | 2 1/4 in |
 | Front/rear wall | 3/16 in each |
-| Each groove | 13/16 in wide |
+| Each groove | 13/16 in |
 | Center divider | 1/4 in |
 | Kamoi groove depth | 5/8 in |
 | Shikii groove depth | 1/8 in |
 
-Prototype one full track cross-section before trimming the doors. Plane and wax the running faces; use reversible UHMW liners in the shikii. If seasonal movement or weight prevents reliable action, conceal commercial rollers/track within the walnut profiles.
+Prototype the finished/waxed track before final door trimming. If seasonal movement or weight prevents reliable action, conceal manufacturer-rated rollers/track within the walnut profiles.
 
-Nominal door geometry for B = 44 1/2 in and 1 1/2 in overlap:
+Door-height relationship: with clear opening `O`, lower-groove depth `dL`, and resting upper engagement `eR`, use `Dh = O + dL + eR`. Upward travel before top bottoming is `dU - eR`. At `O = 24 1/2`, `dL = 1/8`, `dU = 5/8`, and `Dh = 25`, `eR = 3/8` and lift travel is 1/4 in, so the nominal 25 in starting height satisfies the 1/4 in engagement and 3/16 in lift criteria before finish/mockup tuning.
 
-- Finished door: 23 in wide × 25 in high FV × 3/4 in thick.
-- Four stiles: 3/4 in × 1 1/2 in × 25 in.
-- Four rails: 3/4 in × 1 1/2 in × 21 in blanks; 20 in shoulder span.
-- Two panels: 1/2 in × approximately 20 1/2 in × **22 1/2 in**. This includes 1/4 in tongues on all four edges around the 20 in × 22 in shoulder opening.
-- Rail tenons: approximately 1/2 in long × 1/4 in thick with a haunch at the panel groove.
-- Draw-pin corners with scale-appropriate 1/8 or 3/16 in pegs.
-- Keep stops screw-fixed and removable.
+For nominal `B = 44 1/2 in` and 1 1/2 in overlap:
 
-Track/door mockup acceptance before cutting finished doors:
+- finished door: `Dw ≈ 23 in × Dh ≈ 25 in × 3/4 in`, all FV;
+- rail shoulder span: 20 in; nominal blank 21 in with two 1/2 in tenons;
+- shoulder opening: approximately 20 in × 22 in;
+- floating panels: 1/2 in solid walnut, vertical grain, with tongues on all edges;
+- old 20 1/2 × 22 1/2 in is the **maximum no-clearance envelope**, not a released cut size;
+- actual panel width = shoulder opening width `+ 2T - MW`;
+- actual panel height = shoulder opening height `+ 2T - MF`;
+- center the panel and verify minimum tongue engagement at both seasonal extremes;
+- rail tenons approximately 1/2 in long × 1/4 in thick, haunched at panel grooves;
+- screw-fixed removable stops.
 
-- With the door resting in the 1/8 in shikii groove, retain at least 1/4 in engagement in the kamoi groove.
-- Door must lift at least 3/16 in, enough to clear the lower 1/8 in groove plus finish and seasonal allowance, without bottoming in the 5/8 in kamoi groove.
-- The 13/16 in groove provides only 1/16 in total nominal side clearance around a 3/4 in door; prove the finished, waxed sample does not bind before committing to this caliper.
-- Verify the 1 1/2 in closed overlap, accessible pull, stop locations, and lift-out sequence with both doors installed.
+Track/door acceptance:
 
-The north/front door is the primary mover and slides south. Route the pull in its meeting stile or face, not in a location blocked by the overlap.
+- resting door retains at least 1/4 in upper engagement;
+- door lifts at least 3/16 in and clears the lower groove without bottoming in the upper groove;
+- finished caliper moves freely without rattle or binding;
+- closed overlap is 1 1/2 in;
+- north/front door slides south to expose the printer/pocket side;
+- maximum clear opening `BO = B - Dw` is recorded and the actual printer/tray/service envelope passes through it;
+- pull, stops, and two-door lift-out sequence remain accessible.
 
-## 6. Printer cradle
+## 7. Printer cradle, service, ventilation, and anti-tip gate
 
-- Select 100 lb-rated full-extension slides before sizing the tray; follow their required side clearance and mounting orientation.
-- Build the slide cradle as a removable plywood assembly.
-- Nominal clear distance between slide faces: 20 1/2 in FV.
-- Nominal tray outside size for 1/2 in-clearance side slides: 19 1/2 in wide × 17 in deep FV.
-- Kiri tray sides may use hand-cut dovetails or simpler pinned rabbets if the soft stock does not hold a crisp dry dovetail.
-- Add a positive travel stop and managed cable loop.
-- Position the printer so its control panel, paper path, and service covers are usable with the tray extended.
-- Normal operating condition is door open and tray extended unless manufacturer instructions and temperature testing permit otherwise.
-- During the representative print test, instrument the printer intake, side/rear exhaust clearance, driver tray, and top outlet. Temperatures must remain inside every manufacturer limit with operating margin; otherwise enlarge the top/rear air path or add a quiet, serviceable fan rather than allowing closed-door operation.
+- Select the exact 100 lb-rated full-extension slides before sizing the cradle or tray; follow required clearance and orientation.
+- Fixed cradle cheeks: 3/4 in plywood; nominal clear distance between slide-mounting faces 20 1/2 in FV.
+- Tray outside width is slide-clearance dependent; 19 1/2 in is only the value produced by nominal 1/2 in-per-side slides.
+- Keep the complete moving printer/tray envelope within recorded `BO` and clear of jambs, tracks, door pulls, stops, curb, and cable loop.
+- Add a positive travel stop and strain-relieved cable loop.
+- Mount driver and listed power strip only as their listings permit on a removable board/tray in the accessible door bay. Keep the branch-circuit receptacle, strip switch, and printer plug accessible **before** cradle removal; de-energize before disconnecting or removing equipment. No daisy chains or pinched cords.
+- Do not route flexible cords through a wall or conceal plug-strip connections behind fixed work. Confirm local electrical requirements.
+- Maintain every manufacturer intake, exhaust, top, side, rear, paper-path, control, and service clearance.
+- Normal operation is door open and tray fully extended unless a recorded worst-case thermal test permits another condition.
+- Thermal protocol records actual printer/slide models and masses, ambient start, representative worst job and duration, door/tray configuration, sensor locations, maximum values, and acceptance margins. Compare intake air to the printer ambient rating and service-board components to their own listings. Pass only when every applicable limit is met and temperature is stable or declining at the end. If not, revise the deliberate air path or add a quiet serviceable fan.
 
-## 7. Plinth and floor interface
+## 8. Plinth and floating-floor interface
 
-Physical height above current subfloor: `Z = 1 1/2 in + F`.
+- Physical plinth height: `Z = 1 1/2 in + F` from current subfloor.
+- Front and rear plinth rails use the recorded `W` envelope, less `NS` at the north wall, not `Wd`, because the plinth supports the south frame as well as the decks/pocket.
+- Front rail setback: `PF ≈ 1 in FV`; rear rail aligns with selected rear footprint.
+- Crossmember clear blank: `LPC = C - PF - 1 1/2 in`; nominal 19 1/2 in at `C = 22`, `PF = 1`.
+- Place crossmembers under both jambs, both slide-cheek/reaction lines, the rear boundary/storage pocket, north end, and equipment board as required.
+- Field-template the south plinth edge around Module E shoe/post/fastener keep-outs, maintaining at least 1/8 in clearance.
+- Bear only on exposed verified subfloor through fixed noncompressible shims. Record substrate thickness/joists/utilities and accessible anti-slide fastener locations before drilling; subfloor fasteners do not replace wall anti-tip ties.
+- Future floating flooring stops around the fixed plinth with manufacturer-required gaps hidden by cabinet overhang; it does not run beneath or get pinned by the plinth.
 
-- Front rail set back approximately 1 in.
-- Continuous front/rear rails preferred; split sections are acceptable if mechanically tied.
-- Crossmembers under both jambs, the printer cradle, the rear boundary stile, the north-wall end, and the storage load; add one beneath the accessible equipment board if its load path requires it.
-- Field-template the plinth south edge around Module E’s bottom shoe, BW retainer, post base, and steel-angle/structural-screw keep-out. Maintain at least 1/8 in clearance; the plinth may conceal these parts but may not bear on, trap, or fasten through them.
-- Shim to continuous bearing and anchor to the subfloor.
-- Hide, but do not eliminate, the future floating-floor manufacturer’s expansion gap beneath the cabinet overhang.
+## 9. Assembly and installation
 
-## 8. Assembly and installation
+1. Complete `Module_A_Field_Verification_and_Installation_Record_A7.md`.
+2. Install or dry-locate Module E; record `J`, the planning rear envelope, bottom-shoe/post keep-outs, and shared front datum.
+3. Select printer and slides; record `Dw`, `BO`, printer/tray moving envelope, service clearances, and cable path.
+4. Make full-size track/door, floating-panel, datum-stack, deck-housing, racking-back/attachment, pocket-access, and printer-cradle mockups.
+5. Run a full-size cabinet-envelope insertion test; record `NS`, north-wall scribe/closure strategy, and each `RAi`.
+6. Field-template and build the fixed plinth from `W - NS`, `C`, `PF`, and `LPC`; prove floor and Module E clearances.
+7. Assemble portal and south side using derived `S` and approved floating-panel clearances.
+8. Fit the L-shaped decks, perimeter cleats, racking back, attachment rails, rear boundary stile, and north closure.
+9. Test diagonals/racking before wall attachment.
+10. Install solid `RAi` spacers and attach to verified framing; then run the fully extended printer anti-tip/operational test.
+11. Install doors, stops, cradle, cables, service board, curb, liner, bins, and durable pocket label.
+12. Run worst-arrangement pocket load/access and representative print-temperature tests.
 
-1. Install/dry-locate Module E, then verify B, W, Wd, D, C, J, RA, F, wall planes, divider/post projection, bottom-shoe anchor keep-out, framing, utilities, printer, slides, and floor gap.
-2. Make and approve the track/door mockup.
-3. Make a full-size datum stick/cross-section confirming the future-floor line, plinth top, deck faces, shikii, kamoi, 28 in finished top, and selected carcass depth C.
-4. Make a plywood shear-back corner/opening mockup and prove the screw schedule without splitting cleats or stripping plywood.
-5. Template and build the plinth with the Module E shoe/anchor keep-out.
-6. Assemble the draw-pinned front portal and south side using the derived S dimension.
-7. Dry-fit the continuous decks and concealed cleats.
-8. Fit the full vented back and reinforcing rails.
-9. Assemble the cabinet mechanically and test diagonals/racking before wall anchors.
-10. Build and test the removable printer cradle, accessible-bay equipment board, open storage pocket/curb/bins, cable path, and mounted driver tray.
-11. Pre-finish walnut and paint the back BW before final assembly where access is limited.
-12. Set the plinth to the future-floor datum and anchor it.
-13. Install the cabinet on its plinth, fit the solid RA anchor spacers and thin corrective shims, confirm square, then anchor through reinforced zones into framing.
-14. Install doors, stops, slides, cables, and service equipment.
-15. Run a representative print-temperature test before placing any adjacent contents.
+## 10. Acceptance criteria
 
-## 9. Acceptance criteria
-
-- Top is 28 in above future finished floor.
-- Cabinet resists racking with the vented back installed before wall anchoring.
-- Back openings retain continuous perimeter and rounded corners.
-- Cabinet anchors land in verified framing wherever they carry racking load.
-- Doors slide, overlap, and lift out after finish.
-- Door panels include the intended tongues; nominal panel blank is 20 1/2 × 22 1/2 in for a 23 × 25 in door.
-- South frame, deck, and rear datum agree; no 19 in shoulder-span rail is used with the 22 in carcass-depth datum.
-- Cabinet front aligns with the tokobashira room face; the south side maintains J without touching or loading Module E.
-- Cabinet plinth/decks clear the divider bottom shoe, BW retainer, post base, and anchors; cabinet rear remains at least 2 in forward of the rear-stile/back-wall zone unless an approved mockup documents otherwise.
-- Every wall anchor has solid RA-depth bearing to verified framing; no unsupported screw bridges the rear gap and no spacer conflicts with Module E.
-- Printer tray clears jambs/tracks and cannot overtravel.
-- Cable loop, driver, and power strip remain outside moving/hot zones.
-- Continuous decks, plinth, and shear back reach the north wall; the printer bay ends at the north portal jamb.
-- The north storage pocket is openly accessible behind the north jamb; its curb and bins do not enter the printer, slide, cable, door, or ventilation paths.
-- Stored load is at most 20 lb distributed; lidded bins are retrievable without blind reaching and prohibited contents are absent.
-- The storage pocket contains no wiring, electrical equipment, cable opening, or ventilation path.
-- Driver, power strip, disconnects, and cable management are accessible from the door bay after the cradle is extended or disconnected.
-- Rear/top ventilation path remains open.
-- Future floating floor can expand beneath the overhang without being pinned.
+- Top is 28 in above future finished floor; fixed plinth bears on subfloor and does not pin flooring.
+- Front, rear, south-side, L-shaped deck, `NS`, north closure, and plinth datums agree with the field record.
+- Plinth rails use `W - NS`; crossmembers use derived `LPC`; the obsolete 21 3/4 in crossmember is not used by default.
+- South panel and door panels include calculated movement allowance; maximum no-clearance envelopes are not used as cut dimensions.
+- Doors slide, overlap, lift out, and produce recorded service opening `BO` after finish.
+- Actual printer/tray passes through `BO`, operates without interference, and does not destabilize the cabinet at full extension.
+- Racking back is connected around openings; fasteners do not split, strip, or break through.
+- Every primary wall attachment lands in verified framing through its recorded solid `RAi` bearing spacer; no unsupported screw span or stacked shims.
+- Pocket clear depth uses `NO`; bins withdraw without blind snagging and remain clear of service/ventilation paths.
+- Cabinet remains clear of and independent from Module E.
+- All electrical disconnects and service parts remain accessible.
 
 ---
 
-*A.6 coordinated review 2026-07-12 — corrected the door-panel height and south-frame depth derivation; defined datums; added back screw/anchor/opening criteria, electrical and thermal gates, and track lift-out acceptance checks. The A.6 shear-back concept remains unchanged.*
+*A.7 coordinated review 2026-08-01 — corrected plinth width/crossmember derivation, north-pocket clear depth, floating-panel movement sizing, bypass service opening, furniture-level racking/anti-tip classification, full-extension stability test, future-floor depiction, and drawing coordination.*

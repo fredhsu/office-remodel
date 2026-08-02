@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Module E — Framed Divider and Tokobashira: Three Views and Isometric</title>
+  <desc id="desc">Coordinated shop drawing for Module E E.1.3 showing plan, Antique Pewter elevation, end elevation, and an isometric projection of the independent framed divider and tokobashira.</desc>
+  <defs>
+    <style>
+      .sheet{fill:#f8f6f1}.box{fill:#fffdf9;stroke:#332f2a;stroke-width:2}.title{font:700 34px Arial,sans-serif;fill:#2d2925}.sub{font:16px Arial,sans-serif;fill:#5e5650}.h{font:700 21px Arial,sans-serif;fill:#2d2925}.t{font:16px Arial,sans-serif;fill:#2d2925}.s{font:14px Arial,sans-serif;fill:#534d47}.tiny{font:12px Arial,sans-serif;fill:#534d47}.oak{fill:#c7a16a;stroke:#332f2a;stroke-width:2}.frame{fill:#af8b5d;stroke:#332f2a;stroke-width:2}.ply{fill:#d7d1c5;stroke:#332f2a;stroke-width:2}.ap{fill:#666653;stroke:#332f2a;stroke-width:1.4}.bw{fill:#f2ede2;stroke:#332f2a;stroke-width:1.4}.wall{fill:#e3dfd6;stroke:#332f2a;stroke-width:2}.floor{fill:#d6cec1;stroke:#332f2a;stroke-width:2}.steel{fill:#71828b;stroke:#332f2a;stroke-width:1.5}.line{stroke:#332f2a;stroke-width:2;fill:none}.thin{stroke:#625b53;stroke-width:1.25;fill:none}.hidden{stroke:#79684e;stroke-width:1.5;stroke-dasharray:8 5;fill:none}.datum{stroke:#a23d31;stroke-width:1.5;stroke-dasharray:8 5;fill:none}.dim{stroke:#4f6470;stroke-width:1.25;fill:none}.dimtxt{font:13px Arial,sans-serif;fill:#4f6470}.note{fill:#fff4d8;stroke:#b58a2a;stroke-width:1.5}.tag{fill:#f2e6cb;stroke:#8a704d;stroke-width:1}.cut{fill:#a96f3d;stroke:#332f2a;stroke-width:2}.load{stroke:#a23d31;stroke-width:2;fill:none}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#625b53"/></marker>
+    <marker id="dimarr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4f6470"/></marker>
+    <marker id="loadarr" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#a23d31"/></marker>
+  </defs>
+
+  <rect class="sheet" width="1800" height="1200"/>
+  <text x="55" y="55" class="title">MODULE E — FRAMED DIVIDER + TOKOBASHIRA</text>
+  <text x="55" y="82" class="sub" fill="#a23d31">SUPERSEDED — NON-GOVERNING. Prior View C was misleading. Use E.1.5 Rev C GA and isometric sheets.</text>
+  <rect x="55" y="100" width="1690" height="34" class="note"/>
+  <text x="75" y="123" class="s">GOVERNING RULES: independent framed shear panel · AP face flush toward tokonoma · BW projections toward Module A · physical height Hp = 80 in + F from subfloor · platform does not carry divider/post.</text>
+
+  <!-- A PLAN -->
+  <rect x="55" y="160" width="810" height="460" class="box"/>
+  <text x="80" y="195" class="h">A. PLAN VIEW — looking down at divider, typical mid-height</text>
+  <text x="80" y="218" class="s">Front/room is left; back wall is right. This establishes the AP flush datum and BW-side projections.</text>
+  <!-- plan wall -->
+  <rect x="690" y="260" width="52" height="250" class="wall"/>
+  <text x="679" y="535" class="s">BACK WALL</text>
+  <!-- post -->
+  <rect x="135" y="320" width="100" height="100" class="oak"/>
+  <text x="148" y="358" class="s">E-P01</text><text x="145" y="378" class="s">rift-oak post</text><text x="156" y="398" class="tiny">3 1/2 × 3 1/2 FV</text>
+  <!-- panel -->
+  <rect x="205" y="350" width="465" height="40" class="ply"/>
+  <rect x="205" y="350" width="465" height="8" class="bw"/>
+  <rect x="205" y="382" width="465" height="8" class="ap"/>
+  <!-- post groove -->
+  <path d="M205 338 V402 M235 338 V402" class="hidden"/>
+  <text x="252" y="342" class="tiny">stopped post groove, actual plywood caliper × 1/4–3/8 deep</text>
+  <!-- rear stile -->
+  <rect x="650" y="330" width="40" height="80" class="frame"/>
+  <path d="M642 350 H690 M642 390 H690" class="hidden"/>
+  <text x="610" y="438" class="tiny">E-F01 rear stile: 1 1/2 × 2 FV</text>
+  <!-- orientations -->
+  <text x="290" y="310" class="s">BW / MODULE A SIDE</text>
+  <text x="290" y="438" class="s">AP / TOKONOMA SIDE — FLUSH DATUM</text>
+  <path d="M315 320 V350" class="thin" marker-end="url(#arr)"/>
+  <path d="M315 428 V390" class="thin" marker-end="url(#arr)"/>
+  <!-- dimension depth -->
+  <line x1="235" y1="480" x2="690" y2="480" class="dim" marker-start="url(#dimarr)" marker-end="url(#dimarr)"/>
+  <line x1="235" y1="420" x2="235" y2="500" class="thin"/><line x1="690" y1="410" x2="690" y2="500" class="thin"/>
+  <text x="462" y="505" text-anchor="middle" class="dimtxt">DE ≈ 21 1/2 in FV — post rear/groove face to back-wall rear-stile zone</text>
+  <!-- panel capture -->
+  <line x1="745" y1="350" x2="745" y2="390" class="dim" marker-start="url(#dimarr)" marker-end="url(#dimarr)"/>
+  <text x="757" y="365" class="dimtxt">TP ≈ 3/4 in</text><text x="757" y="382" class="dimtxt">actual caliper</text>
+  <!-- leader notes -->
+  <rect x="90" y="540" width="740" height="66" class="note"/>
+  <text x="105" y="561" class="s">Panel is offset in the frame: AP-side rabbets keep its tokonoma face coplanar with the frame.</text>
+  <text x="105" y="580" class="s">At rear stile, direct-screw the panel from BW side; no continuous rear retaining strip.</text>
+  <text x="105" y="599" class="s">Wall toggles are anti-bow restraint only—not the primary shelf/racking support.</text>
+
+  <!-- B FRONT ELEVATION -->
+  <rect x="895" y="160" width="850" height="460" class="box"/>
+  <text x="920" y="195" class="h">B. FRONT ELEVATION — looking at the Antique Pewter/tokonoma face</text>
+  <text x="920" y="218" class="s">Full panel elevation. AP face and concealed frame share the same finished plane; shelf landing occurs on opposite BW face.</text>
+  <!-- elevation floor -->
+  <rect x="950" y="535" width="670" height="35" class="floor"/>
+  <text x="955" y="592" class="tiny">CURRENT SUBFLOOR — bottom shoe and post base bear here; floating floor is installed later with required clearance.</text>
+  <!-- full elevation panel first -->
+  <rect x="1010" y="265" width="525" height="270" class="ply"/>
+  <rect x="1010" y="265" width="8" height="270" class="ap"/>
+  <!-- frame -->
+  <rect x="965" y="240" width="63" height="295" class="oak"/>
+  <rect x="1518" y="240" width="38" height="295" class="frame"/>
+  <rect x="1020" y="240" width="498" height="30" class="frame"/>
+  <rect x="1020" y="505" width="498" height="30" class="frame"/>
+  <!-- capture indicators -->
+  <path d="M1010 270 H1028 M1508 270 H1518 M1010 505 H1028 M1508 505 H1518" class="hidden"/>
+  <!-- bottom anchors -->
+  <path d="M1110 498 H1135 V523 H1160 V535 H1123 V517 H1110Z" class="steel"/>
+  <path d="M1320 498 H1345 V523 H1370 V535 H1333 V517 H1320Z" class="steel"/>
+  <path d="M1135 517 V550 M1345 517 V550" class="thin"/>
+  <!-- shelf landing hidden -->
+  <rect x="1175" y="348" width="300" height="18" class="tag" opacity="0.85"/>
+  <circle cx="1220" cy="357" r="4" fill="#5a5149"/><circle cx="1285" cy="357" r="4" fill="#5a5149"/><circle cx="1350" cy="357" r="4" fill="#5a5149"/><circle cx="1415" cy="357" r="4" fill="#5a5149"/>
+  <text x="1185" y="330" class="tiny">HIDDEN ON BW FACE: B landing strip ≈59 in AFF</text>
+  <text x="1185" y="344" class="tiny">four through-divider fasteners + rear-stile housing/pin</text>
+  <!-- labels -->
+  <text x="977" y="390" transform="rotate(-90 977 390)" class="tiny">laminated rift-oak tokobashira</text>
+  <text x="1545" y="395" transform="rotate(-90 1545 395)" class="tiny">solid rear stile</text>
+  <text x="1175" y="258" class="tiny">E-F02 top rail: 1 1/2 square FV</text>
+  <text x="1160" y="526" class="tiny">E-F03 bottom shoe: 1 1/2 square FV</text>
+  <text x="1180" y="414" class="t">3/4 in void-free paint-grade plywood shear panel</text>
+  <text x="1194" y="436" class="s">seal all four edges; AP finished Antique Pewter</text>
+  <!-- vertical datum -->
+  <line x1="1645" y1="240" x2="1645" y2="535" class="dim" marker-start="url(#dimarr)" marker-end="url(#dimarr)"/>
+  <line x1="1556" y1="240" x2="1663" y2="240" class="thin"/><line x1="1556" y1="535" x2="1663" y2="535" class="thin"/>
+  <text x="1570" y="286" class="dimtxt">Hp = 80 in + F FV</text>
+  <line x1="935" y1="240" x2="1645" y2="240" class="datum"/>
+  <text x="1440" y="232" class="dimtxt">80 in AFF top datum</text>
+
+  <!-- C END ELEVATION -->
+  <rect x="55" y="650" width="810" height="470" class="box"/>
+  <text x="80" y="685" class="h">C. END ELEVATION — looking from the rear stile toward the tokobashira</text>
+  <text x="80" y="708" class="s">Shows four-edge panel capture and the bottom-shoe / top-rail relationship. AP face is to the viewer.</text>
+  <!-- end elevation -->
+  <rect x="155" y="1005" width="575" height="35" class="floor"/>
+  <rect x="250" y="820" width="310" height="185" class="ply"/>
+  <rect x="250" y="820" width="310" height="10" class="ap"/>
+  <rect x="560" y="820" width="48" height="185" class="frame"/>
+  <rect x="220" y="790" width="400" height="42" class="frame"/>
+  <rect x="220" y="975" width="400" height="30" class="frame"/>
+  <!-- bw retainers -->
+  <rect x="270" y="832" width="290" height="25" class="bw"/>
+  <rect x="270" y="948" width="290" height="27" class="bw"/>
+  <path d="M280 842 H530 M280 961 H530" class="hidden"/>
+  <!-- anchors -->
+  <path d="M305 968 H330 V993 H355 V1005 H318 V987 H305Z" class="steel"/>
+  <path d="M500 968 H525 V993 H550 V1005 H513 V987 H500Z" class="steel"/>
+  <!-- labels -->
+  <text x="260" y="785" class="tiny">top rail offset AP-side rabbet</text>
+  <text x="290" y="875" class="s">panel capture ≈1/4 in, FV</text>
+  <text x="290" y="900" class="s">BW retaining strip is screw-fixed + removable</text>
+  <text x="289" y="950" class="tiny">BW retainer at bottom</text>
+  <text x="300" y="994" class="tiny">shoe is separately anchored to subfloor</text>
+  <text x="625" y="900" class="tiny">rear stile projects toward</text><text x="625" y="917" class="tiny">Module A/BW side</text>
+  <!-- end dim -->
+  <line x1="220" y1="1070" x2="620" y2="1070" class="dim" marker-start="url(#dimarr)" marker-end="url(#dimarr)"/>
+  <text x="420" y="1093" text-anchor="middle" class="dimtxt">frame/panel cross-section — actual TP and groove/rabbet test fit required</text>
+  <rect x="110" y="735" width="660" height="35" class="note"/>
+  <text x="123" y="752" class="s">No adhesive is required in panel capture. Do not force a tight panel into a bowed frame;</text>
+  <text x="123" y="766" class="s">dry-square the frame and apply a representative shelf-load test before finish.</text>
+
+  <!-- D ISOMETRIC -->
+  <rect x="895" y="650" width="850" height="470" class="box"/>
+  <text x="920" y="685" class="h">D. ISOMETRIC PROJECTION — independent framed divider assembly</text>
+  <text x="920" y="708" class="s">Tokonoma/AP side is front-facing. Drawn as assembly logic, not a substitute for field templates or structural verification.</text>
+  <!-- iso floor -->
+  <polygon points="1010,1020 1465,1020 1625,935 1170,935" class="floor"/>
+  <!-- iso panel plane ap -->
+  <polygon points="1110,855 1450,855 1585,785 1245,785" class="ap"/>
+  <polygon points="1110,855 1450,855 1450,1005 1110,1005" class="ply"/>
+  <!-- iso top rail -->
+  <polygon points="1100,820 1440,820 1585,745 1245,745" class="frame"/>
+  <polygon points="1100,820 1440,820 1440,855 1100,855" class="frame"/>
+  <!-- iso bottom shoe -->
+  <polygon points="1100,975 1440,975 1585,905 1245,905" class="frame"/>
+  <polygon points="1100,975 1440,975 1440,1005 1100,1005" class="frame"/>
+  <!-- iso post vertical prism -->
+  <polygon points="1050,815 1110,855 1110,1005 1050,965" class="oak"/>
+  <polygon points="1050,815 1110,855 1245,785 1185,745" class="oak"/>
+  <polygon points="1050,815 1185,745 1185,895 1050,965" class="oak"/>
+  <!-- rear stile -->
+  <polygon points="1440,820 1480,800 1480,950 1440,975" class="frame"/>
+  <polygon points="1480,800 1585,745 1585,905 1480,950" class="frame" opacity="0.9"/>
+  <!-- anchors iso -->
+  <polygon points="1165,980 1190,980 1190,1005 1165,1005" class="steel"/>
+  <polygon points="1360,980 1385,980 1385,1005 1360,1005" class="steel"/>
+  <!-- landing iso opposite shown dashed -->
+  <path d="M1205 893 L1425 893 L1500 853" class="hidden"/>
+  <text x="1330" y="887" class="tiny">hidden B landing on BW face</text>
+  <!-- iso annotations -->
+  <path d="M1035 850 L970 800" class="thin" marker-end="url(#arr)"/><text x="925" y="792" class="s">E-P01 laminated</text><text x="925" y="810" class="s">rift-oak tokobashira</text>
+  <path d="M1280 758 L1300 725" class="thin" marker-end="url(#arr)"/><text x="1307" y="727" class="s">top rail</text>
+  <path d="M1472 865 L1600 820" class="thin" marker-end="url(#arr)"/><text x="1605" y="815" class="s">rear stile</text>
+  <path d="M1280 930 L1340 920" class="thin" marker-end="url(#arr)"/><text x="1347" y="920" class="s">AP finished panel face</text>
+  <path d="M1250 987 L1305 1045" class="thin" marker-end="url(#arr)"/><text x="1312" y="1055" class="s">bottom shoe + independent anchors</text>
+  <!-- load arrow -->
+  <path d="M1280 765 V810" class="load" marker-end="url(#loadarr)"/>
+  <text x="1288" y="784" class="tiny" fill="#a23d31">load path to shoe/subfloor</text>
+
+  <!-- footer -->
+  <line x1="55" y1="1145" x2="1745" y2="1145" class="line"/>
+  <text x="60" y="1170" class="tiny">DRAWING STATUS: derived from Module_E_Divider_Tokobashira_Shop_Spec_E1.md (E.1.3). Coordinate Module A 1/8 in shadow gap, rear-stile clearance, shoe/post anchors, head framing, utilities, and floating-floor F before cutting.</text>
+</svg>

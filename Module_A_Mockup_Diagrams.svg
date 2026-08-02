@@ -1,205 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2500" viewBox="0 0 1600 2500">
-  <defs>
-    <style>
-      .page { fill: #f7f4ee; }
-      .panel { fill: #fffdf8; stroke: #2d2a26; stroke-width: 2; }
-      .wood { fill: #b07a46; stroke: #2d2a26; stroke-width: 2; }
-      .ply { fill: #d6b16f; stroke: #2d2a26; stroke-width: 2; }
-      .endgrain { fill: #8e5f38; stroke: #2d2a26; stroke-width: 2; }
-      .wall { fill: #d8d8d8; stroke: #2d2a26; stroke-width: 2; }
-      .shim { fill: #f0ce79; stroke: #2d2a26; stroke-width: 2; }
-      .metal { fill: #8a98a8; stroke: #2d2a26; stroke-width: 2; }
-      .shadow { fill: #ebe5da; stroke: #2d2a26; stroke-width: 1.5; }
-      .label { font-family: Arial, Helvetica, sans-serif; font-size: 28px; fill: #2d2a26; }
-      .small { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #2d2a26; }
-      .tiny { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #2d2a26; }
-      .title { font-family: Arial, Helvetica, sans-serif; font-size: 44px; font-weight: 700; fill: #2d2a26; }
-      .section { font-family: Arial, Helvetica, sans-serif; font-size: 34px; font-weight: 700; fill: #2d2a26; }
-      .note { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #554f47; }
-      .dim { stroke: #2d2a26; stroke-width: 2; fill: none; marker-start: url(#arrow); marker-end: url(#arrow); }
-      .leader { stroke: #2d2a26; stroke-width: 2; fill: none; marker-end: url(#arrow); }
-      .dash { stroke: #2d2a26; stroke-width: 2; fill: none; stroke-dasharray: 8 8; }
-      .screw { stroke: #2d2a26; stroke-width: 4; marker-end: url(#arrow); }
-    </style>
-    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2d2a26"/>
-    </marker>
-    <pattern id="ply-lines" width="16" height="8" patternUnits="userSpaceOnUse">
-      <path d="M0 4 H16" stroke="#9d7b46" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Module A A.7 fabrication mockups</title><desc id="desc">Five corrected mockups for track lift-out, floating-panel movement, deck and racking back, printer service opening and anti-tip, and plinth/floor/pocket access.</desc>
+<defs><style>.page{fill:#f7f4ee}.box{fill:#fffdf8;stroke:#302b26;stroke-width:2}.walnut{fill:#a96f3d;stroke:#302b26;stroke-width:2}.ply{fill:#d9b875;stroke:#302b26;stroke-width:2}.shadow{fill:#ebe5da;stroke:#302b26;stroke-width:1.5}.metal{fill:#8a98a8;stroke:#302b26;stroke-width:2}.floor{fill:#c9c2b7;stroke:#302b26;stroke-width:2}.future{fill:#ead8aa;stroke:#302b26;stroke-width:1.5}.note{fill:#fff4d6;stroke:#a87d1f;stroke-width:2}.warn{fill:#fff0e6;stroke:#b44727;stroke-width:2}.title{font:700 31px Arial,sans-serif;fill:#302b26}.sub{font:15px Arial,sans-serif;fill:#514a42}.h{font:700 20px Arial,sans-serif;fill:#302b26}.t{font:16px Arial,sans-serif;fill:#302b26}.s{font:13px Arial,sans-serif;fill:#514a42}.tiny{font:11px Arial,sans-serif;fill:#514a42}.dim{stroke:#302b26;stroke-width:1.5;fill:none;marker-start:url(#a);marker-end:url(#a)}.leader{stroke:#302b26;stroke-width:1.5;fill:none;marker-end:url(#a)}.dash{stroke:#625b55;stroke-width:1.5;fill:none;stroke-dasharray:6 5}</style><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#302b26"/></marker></defs>
+<rect class="page" width="1200" height="1500"/><text x="42" y="48" class="title">Module A — Fabrication and Installation Mockups</text><text x="42" y="74" class="sub">Revision A.7 · record results in Module_A_Field_Verification_and_Installation_Record_A7.md before final cuts</text>
 
-  <rect class="page" x="0" y="0" width="1600" height="2500"/>
-  <title>Module A Jibukuro A.6 mockup diagrams</title>
-  <desc>Five fabrication mockups for the full-width cabinet with a north storage pocket open to the printer bay: sliding tracks, deck housing, plywood shear back, printer cradle, and optional laminated visible stock.</desc>
-  <text class="title" x="70" y="80">Module A Mockup Diagrams — coordinated A.6</text>
-  <text class="note" x="70" y="115">Use with the governing A.6 shop document. Every final cabinet, printer, slide, floor, and wall dimension remains field verified.</text>
+<!-- 1 track -->
+<rect x="35" y="98" width="1130" height="250" rx="6" class="box"/><text x="55" y="130" class="h">1. Sliding track, finished door caliper, and lift-out</text>
+<g transform="translate(75 170)"><rect x="0" y="0" width="520" height="70" class="walnut"/><rect x="42" y="0" width="190" height="70" class="shadow"/><rect x="288" y="0" width="190" height="70" class="shadow"/><text x="137" y="40" text-anchor="middle" class="s">front groove 13/16 planning</text><text x="383" y="40" text-anchor="middle" class="s">rear groove 13/16 planning</text><text x="260" y="40" text-anchor="middle" class="tiny">1/4</text><line x1="0" y1="90" x2="520" y2="90" class="dim"/><text x="260" y="108" text-anchor="middle" class="s">2 1/4 in total planning depth</text></g>
+<g transform="translate(690 155)"><rect x="0" y="0" width="340" height="45" class="walnut"/><rect x="55" y="0" width="80" height="28" class="shadow"/><rect x="205" y="0" width="80" height="28" class="shadow"/><rect x="75" y="28" width="40" height="115" class="ply"/><rect x="225" y="28" width="40" height="115" class="ply"/><rect x="0" y="143" width="340" height="45" class="walnut"/><rect x="55" y="143" width="80" height="10" class="shadow"/><rect x="205" y="143" width="80" height="10" class="shadow"/><line x1="38" y1="28" x2="38" y2="153" class="dim"/><text x="0" y="80" class="tiny">Dh FV</text><text x="350" y="30" class="tiny">kamoi 5/8 deep</text><text x="350" y="163" class="tiny">shikii 1/8 deep</text></g>
+<text x="75" y="315" class="tiny">PASS: ≥1/4 in resting upper engagement · ≥3/16 in lift · lower edge clears.</text><text x="75" y="335" class="tiny">No top bottoming · no bind/rattle · stops, pulls, and removal remain accessible.</text>
 
-  <!-- Panel 1 -->
-  <rect class="panel" x="60" y="150" width="1480" height="360" rx="8"/>
-  <text class="section" x="90" y="205">1. Sliding Track Mockup</text>
-  <text class="note" x="90" y="238">Make a 12&quot;-18&quot; long kamoi and shikii sample plus two short 3/4&quot; fake door slabs.</text>
+<!-- 2 floating panels -->
+<rect x="35" y="375" width="1130" height="255" rx="6" class="box"/><text x="55" y="407" class="h">2. Floating-panel coupon and seasonal movement</text>
+<g transform="translate(85 445)"><rect x="0" y="0" width="430" height="120" class="walnut"/><rect x="85" y="28" width="260" height="64" class="shadow"/><rect x="70" y="42" width="290" height="36" class="ply"/><line x1="70" y1="103" x2="360" y2="103" class="dim"/><text x="8" y="20" class="tiny">stile/groove</text><text x="178" y="64" class="s">vertical-grain solid panel</text></g>
+<rect x="565" y="440" width="550" height="150" rx="6" class="note"/><text x="590" y="470" class="t">Record for door and south-side panels</text><text x="590" y="497" class="s">• Species, moisture content, expected occupied RH, finished tongue T.</text><text x="590" y="523" class="s">• Across-grain allowance MW; along-grain/fit allowance MF.</text><text x="590" y="549" class="s">• Minimum tongue engagement at wet/dry extremes; panel centered.</text><text x="590" y="575" class="s">• No glue; tongues do not bottom; seal panel edges before assembly.</text>
+<text x="85" y="585" class="tiny">blank = shoulder opening + 2T − MW</text><text x="75" y="613" class="tiny">20 1/2 × 22 1/2 in is a maximum no-clearance door-panel envelope, not a released cut size.</text>
 
-  <g transform="translate(110,280)">
-    <text class="small" x="0" y="-18">Plan view of 2-1/4&quot; track</text>
-    <rect class="wood" x="0" y="0" width="760" height="110"/>
-    <rect class="shadow" x="64" y="0" width="276" height="110"/>
-    <rect class="shadow" x="424" y="0" width="276" height="110"/>
-    <line x1="64" y1="0" x2="64" y2="110" stroke="#2d2a26" stroke-width="2"/>
-    <line x1="340" y1="0" x2="340" y2="110" stroke="#2d2a26" stroke-width="2"/>
-    <line x1="424" y1="0" x2="424" y2="110" stroke="#2d2a26" stroke-width="2"/>
-    <line x1="700" y1="0" x2="700" y2="110" stroke="#2d2a26" stroke-width="2"/>
-    <text class="tiny" x="13" y="62">3/16&quot;</text>
-    <text class="tiny" x="155" y="62">13/16&quot; front groove</text>
-    <text class="tiny" x="358" y="62">1/4&quot;</text>
-    <text class="tiny" x="512" y="62">13/16&quot; rear groove</text>
-    <text class="tiny" x="712" y="62">3/16&quot;</text>
-    <line class="dim" x1="0" y1="145" x2="760" y2="145"/>
-    <text class="tiny" x="315" y="176">2-1/4&quot; total depth</text>
-  </g>
+<!-- 3 deck/back -->
+<rect x="35" y="655" width="1130" height="270" rx="6" class="box"/><text x="55" y="687" class="h">3. Deck housing and furniture racking-back attachment</text>
+<text x="75" y="714" class="tiny">Full-size deck template is L-shaped: remove front B × TD track zone; body depth DB = C − TD.</text>
+<g transform="translate(80 735)"><rect x="0" y="65" width="430" height="70" class="walnut"/><rect x="90" y="45" width="250" height="20" class="shadow"/><rect x="90" y="0" width="250" height="45" class="ply"/><line x1="365" y1="45" x2="365" y2="65" class="dim"/><text x="378" y="60" class="tiny">housing ≤1/4</text><text x="150" y="28" class="s">3/4 in deck</text><text x="120" y="108" class="s">solid rail / cleat</text></g>
+<g transform="translate(600 725)"><rect x="0" y="0" width="460" height="140" class="ply"/><rect x="120" y="35" width="210" height="70" rx="18" class="shadow"/><circle cx="25" cy="25" r="6" fill="#302b26"/><path d="M70 45L30 28" class="leader"/><text x="80" y="50" class="tiny">one representative screw</text><text x="225" y="70" class="s" text-anchor="middle">conditional vent · R ≥2</text><text x="225" y="92" class="tiny" text-anchor="middle">connected perimeter/ligaments ≥3</text><text x="0" y="165" class="tiny">Starting pattern ≈4 in perimeter / 6 in rails; final quantity/spacing follows mockup, not graphic.</text></g>
+<text x="75" y="902" class="tiny">PASS: concealed deck screws do not break through; back remains square; no split cleat, stripped screw, or opening-edge crack.</text>
 
-  <g transform="translate(980,275)">
-    <text class="small" x="0" y="-13">Section: lift and drop test</text>
-    <rect class="wood" x="0" y="0" width="360" height="70"/>
-    <rect class="shadow" x="60" y="0" width="100" height="48"/>
-    <rect class="shadow" x="210" y="0" width="100" height="48"/>
-    <text class="tiny" x="370" y="34">Kamoi: 5/8&quot; deep</text>
-    <rect class="wood" x="0" y="190" width="360" height="70"/>
-    <rect class="shadow" x="60" y="190" width="100" height="14"/>
-    <rect class="shadow" x="210" y="190" width="100" height="14"/>
-    <text class="tiny" x="370" y="224">Shikii: 1/8&quot; deep</text>
-    <rect class="ply" x="90" y="48" width="48" height="156"/>
-    <rect class="ply" x="240" y="48" width="48" height="156"/>
-    <line class="dim" x1="75" y1="48" x2="75" y2="204"/>
-    <text class="tiny" x="15" y="133">tune door height</text>
-  </g>
+<!-- 4 printer / BO -->
+<rect x="35" y="950" width="1130" height="270" rx="6" class="box"/><text x="55" y="982" class="h">4. Printer cradle, bypass opening BO, and full-extension stability</text>
+<text x="75" y="1182" class="tiny">Select printer/slides first; verify manufacturer clearances and passage through BO.</text><g transform="translate(75 1010)"><rect x="0" y="0" width="440" height="28" class="walnut"/><rect x="0" y="135" width="440" height="24" class="walnut"/><rect x="55" y="40" width="45" height="80" class="metal"/><rect x="340" y="40" width="45" height="80" class="metal"/><rect x="110" y="38" width="220" height="84" class="ply"/><text x="220" y="84" class="s" text-anchor="middle">printer tray FV</text><line x1="55" y1="180" x2="385" y2="180" class="dim"/><text x="220" y="198" class="tiny" text-anchor="middle">slide-mounting faces FV</text></g>
+<g transform="translate(590 1020)"><line x1="0" y1="0" x2="0" y2="180" class="dash"/><line x1="330" y1="0" x2="330" y2="180" class="dash"/><line x1="0" y1="20" x2="330" y2="20" class="dim"/><text x="165" y="10" class="s" text-anchor="middle">BO = B − Dw ≈21 1/2 in FV</text><rect x="70" y="55" width="190" height="80" class="ply"/><path d="M165 140V175" class="leader"/><text x="165" y="95" class="s" text-anchor="middle">complete moving printer/tray envelope</text></g>
+<rect x="940" y="1030" width="190" height="140" rx="5" class="warn"/><text x="955" y="1055" class="s">FULL-EXTENSION PASS</text><text x="955" y="1080" class="tiny">No rocking, wall separation,</text><text x="955" y="1100" class="tiny">plinth lift, loosening, joint</text><text x="955" y="1120" class="tiny">opening, cable pull, or door/</text><text x="955" y="1140" class="tiny">track/curb interference.</text>
 
-  <!-- Panel 2 -->
-  <rect class="panel" x="60" y="550" width="1480" height="390" rx="8"/>
-  <text class="section" x="90" y="605">2. Deck Housing and Hidden Screw Mockup</text>
-  <text class="note" x="90" y="638">Prove 3/4&quot; deck registration, 1/4&quot; max housing depth, screw length, and no visible top-face screws.</text>
 
-  <g transform="translate(115,700)">
-    <text class="small" x="0" y="-18">Deck captured by shallow housing</text>
-    <rect class="wood" x="0" y="92" width="600" height="90"/>
-    <rect class="shadow" x="120" y="68" width="360" height="24"/>
-    <rect class="ply" x="120" y="8" width="360" height="60"/>
-    <rect x="120" y="8" width="360" height="60" fill="url(#ply-lines)" opacity="0.35"/>
-    <line class="dim" x1="500" y1="68" x2="500" y2="92"/>
-    <text class="tiny" x="515" y="86">1/4&quot; max</text>
-    <text class="tiny" x="183" y="44">3/4&quot; walnut plywood deck</text>
-    <text class="tiny" x="185" y="145">solid rail or cleat</text>
-  </g>
-
-  <g transform="translate(870,705)">
-    <text class="small" x="0" y="-23">Top deck fastened from below</text>
-    <rect class="ply" x="95" y="0" width="420" height="60"/>
-    <rect x="95" y="0" width="420" height="60" fill="url(#ply-lines)" opacity="0.35"/>
-    <rect class="wood" x="155" y="165" width="300" height="70"/>
-    <line class="screw" x1="260" y1="165" x2="330" y2="64"/>
-    <line class="screw" x1="390" y1="165" x2="430" y2="64"/>
-    <text class="tiny" x="150" y="35">visible top face stays clean</text>
-    <text class="tiny" x="0" y="270">Predrill. Keep screws at least 3/4&quot; from plywood edges where possible.</text>
-  </g>
-
-  <!-- Panel 3 -->
-  <rect class="panel" x="60" y="980" width="1480" height="360" rx="8"/>
-  <text class="section" x="90" y="1035">3. Shear-Back / Fastener Mockup</text>
-  <text class="note" x="90" y="1068">Intact back preferred. Mock an opening only for a verified rear air path; prove radius, fasteners, anchor rail, and racking.</text>
-
-  <g transform="translate(115,1110)">
-    <text class="small" x="0" y="-10">Back-face sample</text>
-    <rect class="ply" x="0" y="0" width="550" height="185"/>
-    <rect x="105" y="48" width="260" height="90" rx="24" fill="#f7f4ee" stroke="#2d2a26" stroke-width="2"/>
-    <line class="dash" x1="60" y1="0" x2="60" y2="185"/>
-    <line class="dash" x1="425" y1="0" x2="425" y2="185"/>
-    <g fill="#2d2a26">
-      <circle cx="22" cy="22" r="5"/><circle cx="22" cy="72" r="5"/><circle cx="22" cy="122" r="5"/><circle cx="22" cy="163" r="5"/>
-      <circle cx="528" cy="22" r="5"/><circle cx="528" cy="72" r="5"/><circle cx="528" cy="122" r="5"/><circle cx="528" cy="163" r="5"/>
-      <circle cx="78" cy="22" r="5"/><circle cx="148" cy="22" r="5"/><circle cx="218" cy="22" r="5"/><circle cx="288" cy="22" r="5"/><circle cx="358" cy="22" r="5"/><circle cx="428" cy="22" r="5"/><circle cx="498" cy="22" r="5"/>
-    </g>
-    <text class="tiny" x="125" y="82">conditional rear vent</text>
-    <text class="tiny" x="125" y="108">open air path only · R ≥2&quot;</text>
-    <text class="tiny" x="0" y="220">3&quot; min perimeter / ligaments · screws ≈ 4&quot; perimeter, 6&quot; rails</text>
-  </g>
-
-  <g transform="translate(790,1105)">
-    <text class="small" x="0" y="-5">Section at reinforced wall anchor</text>
-    <rect class="ply" x="0" y="50" width="45" height="150"/>
-    <rect class="wood" x="45" y="70" width="220" height="110"/>
-    <rect class="shim" x="265" y="82" width="55" height="76"/>
-    <rect class="wall" x="320" y="40" width="60" height="170"/>
-    <rect class="endgrain" x="380" y="40" width="90" height="170"/>
-    <line class="screw" x1="15" y1="120" x2="425" y2="120"/>
-    <text class="tiny" x="58" y="98">2-1/2&quot; anchor rail</text>
-    <text class="tiny" x="205" y="48">solid RA spacer</text>
-    <line class="leader" x1="284" y1="53" x2="288" y2="82"/>
-    <text class="tiny" x="490" y="100">listed cabinet screw;</text>
-    <text class="tiny" x="490" y="126">≥1-1/2&quot; stud embedment</text>
-    <text class="tiny" x="490" y="165">no stacked shims · locate utilities first</text>
-    <text class="tiny" x="490" y="192">wall finish + verified stud</text>
-  </g>
-
-  <!-- Panel 4 -->
-  <rect class="panel" x="60" y="1380" width="1480" height="550" rx="8"/>
-  <text class="section" x="90" y="1435">4. Printer Slide Cradle Mockup</text>
-  <text class="note" x="90" y="1468">Confirm slide model, tray width, pullout, cable path, and vent clearance before building the nice tray.</text>
-
-  <g transform="translate(115,1530)">
-    <text class="small" x="0" y="-18">Top view</text>
-    <rect class="wood" x="0" y="0" width="820" height="70"/>
-    <rect class="wood" x="0" y="250" width="820" height="70"/>
-    <rect class="metal" x="90" y="90" width="80" height="140"/>
-    <rect class="metal" x="650" y="90" width="80" height="140"/>
-    <rect class="ply" x="190" y="88" width="440" height="144"/>
-    <text class="tiny" x="332" y="165">printer tray</text>
-    <line class="dim" x1="90" y1="345" x2="730" y2="345"/>
-    <text class="tiny" x="275" y="378">20-1/2&quot; between slide-mounting faces</text>
-    <line class="dim" x1="190" y1="70" x2="630" y2="70"/>
-    <text class="tiny" x="330" y="60">nominal 19-1/2&quot; tray</text>
-    <text class="tiny" x="15" y="44">3/4&quot; ply cheek</text>
-    <text class="tiny" x="15" y="294">3/4&quot; ply cheek</text>
-  </g>
-
-  <g transform="translate(900,1522)">
-    <text class="small" x="0" y="-10">Side view</text>
-    <rect class="ply" x="0" y="92" width="360" height="40"/>
-    <rect class="shadow" x="30" y="20" width="270" height="72"/>
-    <rect class="metal" x="5" y="132" width="340" height="28"/>
-    <line class="dim" x1="0" y1="205" x2="360" y2="205"/>
-    <text class="tiny" x="78" y="238">test slide travel and stop</text>
-    <path class="dash" d="M315 20 L420 20 L420 160"/>
-    <text class="tiny" x="435" y="70">keep cable and plug</text>
-    <text class="tiny" x="435" y="94">clear of slide travel</text>
-  </g>
-
-  <!-- Panel 5 -->
-  <rect class="panel" x="60" y="1970" width="1480" height="300" rx="8"/>
-  <text class="section" x="90" y="2025">5. Optional Laminated 4/4 Blank Mockup</text>
-  <text class="note" x="90" y="2058">Use this if laminated stock will appear on jambs, tracks, or other visible members.</text>
-
-  <g transform="translate(130,2100)">
-    <text class="small" x="0" y="-15">End view after glue-up</text>
-    <rect class="wood" x="0" y="0" width="340" height="80"/>
-    <rect class="wood" x="0" y="84" width="340" height="80"/>
-    <line x1="0" y1="82" x2="340" y2="82" stroke="#2d2a26" stroke-width="4"/>
-    <text class="tiny" x="105" y="48">4/4 piece</text>
-    <text class="tiny" x="105" y="132">4/4 piece</text>
-    <text class="tiny" x="365" y="90">glue line</text>
-    <line class="leader" x1="350" y1="84" x2="340" y2="84"/>
-  </g>
-
-  <g transform="translate(690,2100)">
-    <text class="small" x="0" y="-15">What to check</text>
-    <circle cx="10" cy="18" r="5" fill="#2d2a26"/>
-    <text class="tiny" x="30" y="25">Glue-line appearance on visible faces</text>
-    <circle cx="10" cy="58" r="5" fill="#2d2a26"/>
-    <text class="tiny" x="30" y="65">Color and grain match</text>
-    <circle cx="10" cy="98" r="5" fill="#2d2a26"/>
-    <text class="tiny" x="30" y="105">Rest period before final milling</text>
-    <circle cx="10" cy="138" r="5" fill="#2d2a26"/>
-    <text class="tiny" x="30" y="145">Final 1-1/2&quot; section stays straight and square</text>
-  </g>
-
-  <text class="note" x="70" y="2460">Priority: approve the sliding-track, datum-stick, and shear-back fastener/opening mockups before final cabinet cuts.</text>
+<!-- 5 plinth/pocket/thermal -->
+<rect x="35" y="1245" width="1130" height="190" rx="6" class="box"/><text x="55" y="1277" class="h">5. Plinth/floor datum, pocket access, and thermal record</text>
+<g transform="translate(75 1320)"><rect x="0" y="70" width="350" height="25" class="floor"/><rect x="0" y="55" width="75" height="15" class="future"/><rect x="275" y="55" width="75" height="15" class="future"/><rect x="100" y="20" width="150" height="50" class="walnut"/><rect x="115" y="70" width="18" height="25" class="walnut"/><rect x="220" y="70" width="18" height="25" class="walnut"/><text x="110" y="50" class="s">fixed plinth Z</text><text x="55" y="110" class="tiny">future floor stops clear; supports bear on subfloor</text></g>
+<text x="480" y="1325" class="s">Plinth formulas</text><text x="480" y="1350" class="tiny">rails = W FV · LPC = C − PF − 1 1/2 in</text><text x="480" y="1372" class="tiny">notch ≥1/8 clear of Module E keep-outs</text><text x="760" y="1325" class="s">Pocket + thermal</text><text x="760" y="1350" class="tiny">NO = C − 3 3/4 in; prove bin retrieval at 20 lb.</text><text x="760" y="1372" class="tiny">Log intake, exhaust clearance, service board, top outlet.</text><text x="760" y="1394" class="tiny">Pass manufacturer limits with stable/declining end temperature.</text>
+<text x="42" y="1475" class="sub">NOT TO SCALE · internal Revision A.7 · coordinated 2026-08-01</text>
 </svg>

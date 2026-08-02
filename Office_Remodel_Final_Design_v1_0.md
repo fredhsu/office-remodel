@@ -10,7 +10,7 @@ Room drawing set:
 Closet overview:
 `Closet_Simplified_Design_v1_0.svg`
 
-The closet room view is no longer represented by the missing `02_west_closet_elevation.png`. For closet dimensions, structure, fabrication, and finish boundaries, `Closet_Build_Spec_v1_22.md` and `Closet_Cut_List_v1_26.md` govern over this room-level design document.
+The closet room view is no longer represented by the missing 02_west_closet_elevation.png. For closet dimensions, structure, fabrication, and finish boundaries, `Closet_Build_Spec_v1_22.md` and `Closet_Cut_List_v1_26.md` govern over this room-level design document.
 
 ---
 
@@ -33,7 +33,7 @@ The closet room view is no longer represented by the missing `02_west_closet_ele
 - Module A: 28 in-high jibukuro with a 44 1/2 in door bay, continuous decks/back to the north wall, a printer pull-out, and an open low-load north storage pocket behind the north jamb.
 - Module B: two shallow rift/quarter-white-oak display shelves between 28 and 80 in, not a six-shelf niche array or bookcase.
 - Module C: omitted. The area above the 80 in head is framed/closed and painted Ballet White.
-- Module D: 24 in tokonoma with a 4 in walnut platform, separate concealed south wing, walnut tokogamachi, Antique Pewter back/returns, and one concealed 2700 K light.
+- Module D: 24 in tokonoma with a 4 in walnut display-only platform, separate concealed south wing, removable last-closing walnut tokogamachi, Antique Pewter back/returns, and one concealed 2700 K light; no sitting or stepping.
 - Module E: independent framed divider and approximately 3 1/2 in laminated rift-oak tokobashira; divider is Antique Pewter toward the tokonoma and Ballet White toward the toko-waki.
 - Module F: casing-free Ballet White plywood/poplar portal with a lightweight decorative oak post extension above 80 in where used.
 
@@ -43,7 +43,7 @@ The 24 + 3 1/2 + 44 1/2 = 72 in opening arithmetic remains valid. The structural
 
 **F9 — Room geometry and platform alignment (revised).** The 80 in window head, door head, and closet head form a continuous datum. The tatami platform is reduced to 60 × 60 in, Y 42–102, so its south edge deliberately aligns with the window’s south edge at Y 102 while its narrower width avoids the previous 72 in equal-width-but-offset near miss. The closest desk/platform corners remain offset 13 in east–west and 12 in north–south, approximately 18 in diagonally. The shorter platform also increases the clear zone to the south wall from 18 to 30 in.
 
-**F10 — Document control (open housekeeping).** The governing closet filenames retain older suffixes even though their internal revisions are newer: `Closet_Build_Spec_v1_22.md` identifies itself as v1.28, and `Closet_Cut_List_v1_26.md` carries the coordinated v1.32 revision. The filenames remain unchanged in this update so existing cross-references do not break. If they are renamed later, update every module reference and `DRAWING_STATUS.md` in the same pass.
+**F10 — Document control (updated).** The governing closet filenames retain older suffixes even though their internal revisions are newer: `Closet_Build_Spec_v1_22.md` identifies itself as v1.32, and `Closet_Cut_List_v1_26.md` carries coordinated v1.36. Module E is E.1.5 and is explicitly non-load-bearing. Filenames remain unchanged so existing cross-references do not break.
 
 ## 2. Material evaluation — keep the hierarchy
 
@@ -122,7 +122,7 @@ Room overhead: one dimmable flush-mount at the existing box, matte-black/opal-gl
 
 **Phase 2 — Paint and concealed finish (1 weekend).** Paint the ceiling and all room-wall fields Ballet White; paint the closet recesses, upper closure, Module A back, divider faces, and portal components according to the finish schedule. Seal concealed faces and plywood edges before assembly. Approve Antique Pewter under the actual tokonoma light.
 
-**Phase 3 — Fixed closet fabrication and installation (3–4 weekends).** Shop-build and test Modules A, B, D, and E. Install the independent Module E frame first, then field-template and independently anchor Module A. Install Module D without loading Module E; install Module B supports/shelves; complete Module F nosing and optional upper oak extension. Mount the tokonoma LED driver, power strip, and printer cradle. Preserve all floating-floor expansion zones.
+**Phase 3 — Fixed closet fabrication and installation (3–4 weekends).** Shop-build and test Modules A, B, and D. Field-verify and install non-load-bearing Module E first, then field-template and independently anchor Module A. Complete Module D’s D.2.1 pre-cut record, insertion/volumetric mockup, movement gaps, and independent support heights; install it without loading Module E and close the front with the removable tokogamachi last. Install Module B’s upper south concealed bracket into verified back-wall framing/blocking and keep all shelf load off Module E; complete Module F nosing and optional upper oak extension. Mount the accessible tokonoma LED driver on the Module A service board with protected low-voltage cable to the removable valance; mount the power strip and printer cradle. Preserve all floating-floor expansion zones.
 
 **Phase 4 — Floating flooring and overhead fixture (1–2 weekends).** Install flooring beneath the future tatami platform and through exposed closet areas, stopping at fixed closet work with the manufacturer-required expansion gap. Terminate baseboard with closed returns at the closet portal. Complete the door threshold, overhead fixture, and dimmer.
 

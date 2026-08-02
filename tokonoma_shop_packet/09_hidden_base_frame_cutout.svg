@@ -25,6 +25,7 @@
   </defs>
   <rect class="bg" width="1040" height="760"/>
   <text class="txt" x="42" y="46">Hidden Level Base Frame - South Recess + Tokobashira Steps (D.2)</text>
+
   <text class="small" x="42" y="74">Plan of the subframe under the floating walnut top. Room/front at bottom, back wall at top. Frame mirrors the stepped top footprint.</text>
   <text class="small" x="42" y="98">Scale 9 px/in (matches diagram 10). Rails drawn slightly thick for clarity; build to the field-templated footprint.</text>
 
@@ -149,4 +150,6 @@
     <text class="label" x="166" y="86">tall leg into the rail -</text>
     <text class="label" x="166" y="104">no long vertical screws.</text>
   </g>
+  <rect x="24" y="720" width="992" height="28" fill="#fff" stroke="#8d857d"/>
+  <text class="small" x="36" y="739">SUPERSEDED / HISTORICAL — use D.2.1 HM/HW support planes, PR reliefs, and separate wing/main bases.</text>
 </svg>

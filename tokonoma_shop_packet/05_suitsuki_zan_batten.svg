@@ -16,6 +16,7 @@
   <rect class="bg" width="1000" height="700"/>
   <text class="txt" x="48" y="48">J-D1 - Suitsuki-zan Sliding Dovetail Batten</text>
   <text class="small" x="48" y="76">Underside batten keeps the solid platform top flat while allowing seasonal movement.</text>
+  <text class="small" x="48" y="102">CONCEPT ONLY — D.2.1 governs actual length, PR projection, base relief, bearing lands, and movement release.</text>
 
   <g transform="translate(95 150)">
     <text class="small" x="0" y="-30">Section through platform top and batten</text>

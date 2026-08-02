@@ -7,22 +7,22 @@
   </defs>
   <rect width="1200" height="900" fill="#fff"/>
   <text x="45" y="42" class="title">Module B B.3 — support joint details</text>
-  <text x="45" y="68" class="s">Upper landing · concealed north-return knife bracket · lower north ledger/recess cleat · ebizuka</text>
+  <text x="45" y="68" class="s" fill="#9a3b2f">B.3 PARTIAL CONCEPT ONLY — upper landing superseded by B.4. Lower supports/ebizuka remain concept references.</text>
 
   <!-- Panel 1 -->
   <rect x="45" y="100" width="540" height="340" fill="#faf9f6" stroke="#b5afa8"/>
-  <text x="65" y="130" class="h">1. Upper south shelf at landing — plan</text>
+  <text x="65" y="130" class="h">1. SUPERSEDED upper-landing concept — do not build</text>
   <rect x="90" y="175" width="70" height="190" class="wall"/>
   <rect x="160" y="225" width="85" height="90" class="oakdark"/>
   <path d="M245 205 H510 V335 H245 V303 H212 V237 H245 Z" class="oak"/>
   <circle cx="230" cy="270" r="7" class="pin"/>
   <line x1="230" y1="210" x2="230" y2="330" class="dash"/>
-  <text x="178" y="384" class="s">dadoed/through-fastened oak landing strip</text>
+  <text x="178" y="384" class="s">SUPERSEDED: no load-bearing divider landing strip</text>
   <line x1="300" y1="370" x2="205" y2="315" class="thin" marker-end="url(#arrow)"/>
   <text x="315" y="372" class="s">housed tongue or tapered dovetail</text>
   <text x="177" y="200" class="s">front draw-pin</text>
   <line x1="225" y1="204" x2="230" y2="258" class="thin" marker-end="url(#arrow)"/>
-  <text x="80" y="416" class="s">The ebizuka supports the other end. No rear cleat is used behind this shelf.</text>
+  <text x="80" y="416" class="s">Use B.4 independent rated back-wall bracket + ebizuka; no rear cleat.</text>
 
   <!-- Panel 2 knife bracket -->
   <rect x="615" y="100" width="540" height="340" fill="#faf9f6" stroke="#b5afa8"/>
@@ -58,21 +58,22 @@
 
   <!-- Panel 4 -->
   <rect x="615" y="470" width="540" height="360" fill="#faf9f6" stroke="#b5afa8"/>
-  <text x="635" y="500" class="h">4. Ebizuka — upper shelf carried from lower shelf</text>
+  <text x="635" y="500" class="h">4. Ebizuka — movement-tolerant upper support</text>
   <rect x="690" y="560" width="390" height="38" class="oak"/>
   <rect x="690" y="735" width="390" height="38" class="oak"/>
   <rect x="840" y="598" width="38" height="137" class="oakdark"/>
   <path d="M835 735 L859 772 L883 735" class="oakdark"/>
   <circle cx="859" cy="618" r="7" class="pin"/>
   <line x1="825" y1="618" x2="893" y2="618" class="dash"/>
-  <text x="900" y="620" class="s">draw-pin pulls upper tenon home</text>
+  <text x="900" y="620" class="s">slotted peg retains without depth lock</text>
   <line x1="1010" y1="625" x2="870" y2="618" class="thin" marker-end="url(#arrow)"/>
-  <text x="900" y="706" class="s">integral tenon</text>
+  <text x="900" y="706" class="s">front-bearing tenon; rear relief</text>
   <line x1="950" y1="696" x2="875" y2="680" class="thin" marker-end="url(#arrow)"/>
   <text x="675" y="810" class="s">wedge below lower shelf</text>
   <line x1="785" y1="800" x2="850" y2="762" class="thin" marker-end="url(#arrow)"/>
-  <text x="650" y="843" class="s">Upper extends 4–6 in past the ebizuka; lower cantilevers from the return support toward this joint.</text>
+  <text x="650" y="842" class="s">Upper extends 4–6 in past the ebizuka; tenon/mortise allows front-to-back movement.</text>
+  <text x="650" y="860" class="s">Lower cantilevers from the return support toward this joint.</text>
 
-  <text x="45" y="877" class="s">Prove bracket, fastener, mortise, wedge, and pin dimensions in scrap. These are display shelves, not dense-storage shelving.</text>
+  <text x="45" y="890" class="s">Prove bracket, fastener, mortise, wedge, and pin dimensions in scrap. These are display shelves, not dense-storage shelving.</text>
 </svg>
 
