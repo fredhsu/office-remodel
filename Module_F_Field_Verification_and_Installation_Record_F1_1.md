@@ -124,8 +124,8 @@ Backing/service coordinate map:
 
 ## 7. Finish and color control
 
-- ☐ Ballet White OC-9 system approved on liner, poplar, and the existing exposed upper closet wall/ceiling surfaces.
-- ☐ Antique Pewter 1560 begins only at the coordinated inner tokonoma return.
+- ☐ Shoji White SW 7023 system approved on liner, poplar, portal, and the existing exposed upper closet wall/ceiling surfaces; tokonoma unified with toko-waki.
+- ☐ Shoji White SW 7023 begins at the coordinated inner tokonoma return; unified with toko-waki, no separate Antique Pewter application.
 - ☐ Poplar end grain, plywood edges, and concealed faces are sealed/primed.
 - ☐ Raw nosing-to-liner glue lands were masked before prefinish; newly exposed cuts were resealed after bonding.
 - ☐ Coating build is included in the `P` and `J` mockups.

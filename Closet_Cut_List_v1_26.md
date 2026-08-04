@@ -13,7 +13,7 @@ Coordinated shop list for `Closet_Build_Spec_v1_22.md` v1.34. Detailed packets: 
 - **PP** — void-free paint-grade plywood at the scheduled 1/2 or 3/4 in thickness.
 - **FS** — concealed divider frame stock: clear kiln-dried Douglas fir or poplar preferred; selected/milled kiln-dried construction lumber accepted; laminated cabinet plywood accepted where noted.
 - **HWO** — matte hardwax oil.
-- **BW** — Ballet White OC-9 matte.
+- **BW** — Sherwin-Williams Shoji White SW 7023 matte.
 - **AP** — Antique Pewter 1560 matte.
 - Solid dimensions are finished sizes. Add at least 1/8 in thickness, 1/4 in width, and 1 in length for rough stock.
 - Plywood caliper must be measured before cutting rabbets/dados.

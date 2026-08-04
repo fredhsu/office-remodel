@@ -89,7 +89,7 @@ Module C remains omitted, but the area above the finished head is **not** replac
 - **Module E:** preserve J about 1/8 in between painted portal and solid post. Module F does not brace, trap, or carry Module E.
 - **Module A:** retain the shared front datum and A/E gap; do not reduce door-removal or service clearances.
 - **Module B:** verify north-return bracket anchorage before covering the return. Released support fasteners enter verified framing/backing, never only the liner.
-- **Module D:** start Antique Pewter on the inner tokonoma return; preserve platform movement gaps and the south-wing insertion path.
+- **Module D:** start Shoji White SW 7023 on the inner tokonoma return; preserve platform movement gaps and the south-wing insertion path.
 - **Electrical/lighting:** install and photograph independent Module D valance backing plus a protected, grommeted low-voltage cable path before closing the upper recess. The listed driver/disconnect remains accessible on the Module A service board; no driver, splice, receptacle, or loose cable is buried in Module F.
 
 ## 7. Installation sequence

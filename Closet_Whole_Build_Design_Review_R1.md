@@ -60,7 +60,7 @@ No engineering gate is required for the stated conventional non-load-bearing E/F
 - **Asymmetrical hierarchy:** the 24 in dark tokonoma and longer light toko-waki/chigaidana create a clear unequal balance rather than mirror symmetry.
 - **Ma and restraint:** concealed storage allows the recesses, north wall, former getabako zone, and credenza surroundings to remain open.
 - **Single focal light:** the 2700 K tokonoma wash establishes one evening focus; B remains unlit.
-- **Material hierarchy:** walnut anchors low horizontal planes; rift oak identifies the post, shelves, and small joinery; Ballet White recedes; Antique Pewter is concentrated in the tokonoma.
+- **Material hierarchy:** walnut anchors low horizontal planes; rift oak identifies the post, shelves, and small joinery; Shoji White SW 7023 recedes (unified tokonoma/tokowaki).
 - **Boundary detail:** flat painted portal, slight proud nosing, compact baseboard return, open shadow joints, and concealed hardware are compatible with the project’s quiet Japanese direction.
 - **Useful typologies:** tokonoma, tokobashira, chigaidana, jibukuro, kamoi/shikii, and tokogamachi organize real functions rather than serving as pasted-on decoration.
 
@@ -97,7 +97,7 @@ No engineering gate is required for the stated conventional non-load-bearing E/F
 - Selected potted plant/bonsai, combined wet plant/pot/tray mass, waterproof removable tray, stock moisture/RH movement calculation, platform insertion, support heights, batten reliefs, and seam gaps.
 - E finished-panel coupon, positional hardware/access, and installed keep-outs.
 - F liner thickness/depth, backing/service coordinates, floor/base interface, and `EX` selection.
-- Flooring Ivory/Brushed sample choice is deferred until after fixed closet completion. Walnut, rift/quarter white oak, and matte hardwax-oil direction are owner-accepted; production samples and the Ballet White/Antique Pewter brush-outs remain to be approved.
+- Flooring Ivory/Brushed sample choice is deferred until after fixed closet completion. Walnut, rift/quarter white oak, and matte hardwax-oil direction are owner-accepted; production samples and the Shoji White SW 7023 brush-outs remain to be approved.
 - HVAC/register condition beneath the room’s tatami-platform footprint.
 
 ## 8. Overall verdict

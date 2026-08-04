@@ -12,12 +12,12 @@ Module E is an architectural closet divider. It does not support the house, open
 
 ## 1. Design intent
 
-Module E separates the Antique Pewter tokonoma side from the Ballet White storage/shelf side and provides the visible western red cedar tokobashira. The assembly consists of:
+Module E provides the western red cedar tokobashira and one fully finished, field-sized void-free paint-grade plywood panel, Shoji White SW 7023 on both faces. The assembly consists of:
 
 - A laminated western red cedar tokobashira at the room/front edge.
 - A straight concealed rear stile at the back wall.
 - Top and bottom frame members connecting the post and rear stile.
-- A two-color 3/4 in plywood divider panel captured within the frame.
+- A 3/4 in plywood divider panel captured within the frame, Shoji White SW 7023 on both faces.
 - Conventional concealed fasteners that keep the divider plumb, straight, and resistant to normal bumps; they are not part of a shelf or building load path.
 
 ### 1.1 Explicit nonstructural limits
@@ -52,7 +52,7 @@ Module B’s upper south shelf uses its own concealed, manufacturer-rated suppor
 
 Height rule: post and bottom shoe bear on current subfloor and the physical architectural top is `Hp = 80 in` above that fixed datum. Future finished-floor clear height is `Hf = Hp - F`, 79 1/4–80 in for the accepted floor range.
 
-Finish datum: the AP/tokonoma panel face and concealed frame are flush. The top retainer and additional frame thickness project toward BW/Module A.
+Finish datum: the Shoji White panel face and concealed frame are flush. The top retainer and additional frame thickness project toward Module A.
 
 ## 3. Ordinary field-verification gate
 
@@ -106,7 +106,7 @@ A competent carpenter may select normal cabinet/partition fasteners appropriate 
 ### 4.5 Divider panel / E-D01
 
 - Flat, void-free 3/4 in paint-grade plywood; structural panel grade is not required.
-- Finish AP on the tokonoma face and BW on the storage/shelf face; seal every edge.
+- Finish Shoji White SW 7023 on both faces; seal every edge.
 - Size capture from a fully finished coupon. Practical starting point: groove/throat = finished `TP` + about 1/32 in; about 1/16 in total width/height fit clearance; maintain at least `G` engagement.
 - Front: stopped post groove or concealed BW-side cleat.
 - Top: offset rabbet plus removable BW retainer. Bottom: AP-open shoe rabbet with no retainer; see `Module_E_Bottom_Shoe_Panel_Detail_E1_5.svg`.

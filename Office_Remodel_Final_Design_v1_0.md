@@ -34,8 +34,8 @@ The closet room view is no longer represented by the missing 02_west_closet_elev
 - Module A: 28 in-high jibukuro measured from current subfloor, with a 44 1/2 in door bay, continuous decks/back to the north wall, a printer pull-out, and an open low-load north storage pocket behind the north jamb.
 - Module B: two shallow rift/quarter-white-oak display shelves between 28 and 80 in current-subfloor datums, not a six-shelf niche array or bookcase.
 - Module C: omitted. The area above the 80 in head remains open to the existing closet interior; exposed wall and ceiling surfaces are painted Ballet White.
-- Module D: 24 in tokonoma with a 4 in walnut display-only platform, separate concealed south wing, removable last-closing walnut tokogamachi, Antique Pewter back/returns, and one concealed 2700 K light; no sitting or stepping.
-- Module E: independent non-load-bearing framed divider and approximately 3 1/2 in laminated western red cedar tokobashira; divider is Antique Pewter toward the tokonoma and Ballet White toward the toko-waki.
+- Module D: 24 in tokonoma with a 4 in walnut display-only platform, separate concealed south wing, removable last-closing walnut tokogamachi, Shoji White back/returns, and one concealed 2700 K light; no sitting or stepping.
+- Module E: independent non-load-bearing framed divider and approximately 3 1/2 in laminated western red cedar tokobashira; divider uses Shoji White SW 7023 on both faces, unified with toko-waki.
 - Module F: casing-free Ballet White plywood/poplar portal with split head segments around Module E; it ends at the head and creates no upper closure or post extension (`EX = none`).
 
 The nominal 24 + 3 1/2 + 44 1/2 = 72 in composition remains the planning proportion, not an automatic finished cut stack. Module F’s field record must prove `WO = RW - BS - BN`, identify whether movement/reveal gaps are included within the D/A zones, and close the split-head equation around Module E. Ordinary framing/substrate and utility verification gates Module E positional attachment and Module F backing; no overhead cabinet or building load is introduced.
@@ -75,13 +75,11 @@ Recommended aesthetic defaults:
 
 The room now uses the two Benjamin Moore colors already locked for the closet:
 
-**Ballet White OC-9** is the quiet room field color. Use it on all four room-wall fields, the ceiling, room door, baseboards, toko-waki surfaces, existing open upper-closet wall/ceiling surfaces, and room-facing portal. Using it behind the desk restores contrast with the walnut top and blackened-steel frame and prevents the north wall from competing with the closet.
+**Sherwin-Williams Shoji White SW 7023** is the quiet room field color. Use it on all four room-wall fields, the ceiling, room door, baseboards, toko-waki surfaces, existing open upper-closet wall/ceiling surfaces, and room-facing portal. Using it behind the desk restores contrast with the walnut top and blackened-steel frame and prevents the north wall from competing with the closet.
 
-**Antique Pewter 1560** is reserved for the tokonoma back, south recess/returns, divider tokonoma face, and tokonoma valance. Concentrating the darker color in one architectural alcove gives the room a clear focal hierarchy.
+**Unified tokonoma/tokowaki approach:** The tokonoma back and south return use Shoji White SW 7023 (same as toko-waki), consistent with traditional Japanese design where the alcove and neighboring wall share a unified field color. Contrast is provided by the walnut platform, western red cedar tokobashira, focused 2700 K valance lighting, and the principal display object. Concentrating a single dark wall color in the alcove is a modern Western interpretation; the traditional approach relies on material hierarchy and lighting to differentiate the tokonoma.
 
-**Design recommendation:** retain this two-color palette as the first-choice scheme rather than opening a broad color search. Benjamin Moore publishes LRV 71.97 for Ballet White and LRV 25.4 for Antique Pewter. Ballet White's warm, lower-value off-white should recede behind walnut and rift oak without reading as a stark gallery white; Antique Pewter's gray-grounded green should give the tokonoma sufficient depth and a natural field for one plant or bonsai. The principal risks are Ballet White turning too cream/yellow beside the actual oak under warm light, or Antique Pewter becoming muddy/dark enough that the plant and walnut platform lose separation.
-
-Approve two-coat brush-outs at least 24 × 36 in in the specified products and sheens, not small chips. Place Ballet White vertically at the north wall and portal and horizontally at the ceiling; place Antique Pewter in the actual tokonoma back/return corner. Review them beside the accepted walnut/oak/oil samples, intended pot and foliage, and under morning east daylight, 3000 K general light, 2700 K tokonoma light, and dimmed evening conditions. Accept Ballet White only if it stays quiet rather than yellow or dirty; accept Antique Pewter only if the alcove retains depth while foliage, pot, and walnut edges remain legible. If Ballet White fails, compare only White Dove OC-17 (cleaner/brighter; LRV 83.16) and Seapearl OC-19 (slightly cooler; LRV 76.43). If Antique Pewter fails for darkness, compare Saybrook Sage HC-114 (lighter; LRV 45.46); if it lacks depth, compare Gloucester Sage HC-100 (darker; LRV 19.25). Do not substitute either accent merely from a screen image. Digital drawing fills are diagrammatic and are not color standards.
+**Design recommendation:** adopt this unified-color palette. Sherwin-Williams publishes LRV 58 for Shoji White, a warmer, softer off-white that recedes behind walnut and rift oak without reading as a stark gallery white. Shoji White's subtle warmth complements the western red cedar post and walnut platform better than a brighter white would. The principal risks are Shoji White turning too yellow beside actual rift oak under warm light, or the tokonoma feeling flat without sufficient material differentiation. If Shoji White fails, compare Extra White SW 7006 (cleaner/brighter; LRV 83) or Alabaster SW 7008 (slightly warmer; LRV 82). Do not substitute merely from a screen image. Digital drawing fills are diagrammatic and are not color standards.
 
 ## 5. Locked room specifications
 
@@ -127,16 +125,16 @@ Room overhead: one dimmable flush-mount at the existing box, matte-black/opal-gl
 
 | Surface | Benjamin Moore color | Sheen / system |
 |---|---|---|
-| Field walls, east and south walls | Ballet White OC-9 | Matte |
-| North desk wall | Ballet White OC-9 | Matte |
-| Toko-waki back, north recess, high closure | Ballet White OC-9 | Matte |
-| Tokonoma back and south recess/returns | Antique Pewter 1560 | Matte |
-| Divider north face / tokonoma face | Ballet White OC-9 / Antique Pewter 1560 | Matte; seal every edge |
-| Portal liners and poplar nosing | Ballet White OC-9 | Durable matte or low-sheen trim enamel |
-| Module A painted back | Ballet White OC-9 | Durable matte |
-| Tokonoma valance | Antique Pewter 1560 | Durable matte |
-| Room door and baseboards | Ballet White OC-9 | Low-sheen trim enamel; baseboards match adjacent wall color |
-| Ceiling | Ballet White OC-9 | Flat |
+| Field walls, east and south walls | Shoji White SW 7023 | Matte |
+| North desk wall | Shoji White SW 7023 | Matte |
+| Toko-waki back, north recess, high closure | Shoji White SW 7023 | Matte |
+| Tokonoma back and south recess/returns | Shoji White SW 7023 | Matte |
+| Divider face (both sides) | Shoji White SW 7023 | Matte; seal every edge (unified tokonoma/tokowaki) |
+| Portal liners and poplar nosing | Shoji White SW 7023 | Durable matte or low-sheen trim enamel |
+| Module A painted back | Shoji White SW 7023 | Durable matte |
+| Tokonoma valance | Shoji White SW 7023 | Durable matte |
+| Room door and baseboards | Shoji White SW 7023 | Low-sheen trim enamel; baseboards match adjacent wall color |
+| Ceiling | Shoji White SW 7023 | Flat |
 
 ## 6. Coordinated execution plan
 

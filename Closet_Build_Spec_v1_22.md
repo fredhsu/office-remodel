@@ -11,7 +11,7 @@ This file governs the closet build. Dimensions marked **FV** must be field verif
 | **B** | Chigaidana | 28–80 in from current subfloor | Two shallow solid-oak display shelves | Layout coordinated; HOLD supports/mortises under named B.4 record |
 | **C** | Tenbukuro | Above 80 in | **Omitted** | Do not build |
 | **D** | Tokonoma | South 24 in, 0–80 in from current subfloor | Walnut platform with separate concealed south wing | Coordinated; HOLD final cuts under D.2.1 record |
-| **E** | Tokobashira and framed divider | 0–80 in from current subfloor | Laminated rift-oak post and two-color non-load-bearing panel | Release after E.1.5 ordinary field record |
+| **E** | Tokobashira and framed divider | 0–80 in from current subfloor | Laminated western red cedar post and Shoji White non-load-bearing panel | Release after E.1.5 ordinary field record |
 | **F** | Painted portal | Opening perimeter at 80 in head | Paint-grade liner/nosing only; upper closet area left open and painted | Coordinated; HOLD final portal cuts under F.1.1 record |
 
 The composition remains a nominal 24 in tokonoma + 3 1/2 in tokobashira zone + 44 1/2 in toko-waki. This is a proportional planning stack, not an automatic finished cut equation: Module F’s completed field record governs liner build-in, datum faces, and whether noncontact/movement reveals are included within the D/A zones.
@@ -22,13 +22,13 @@ Module C is deleted. The area above the 80 in head remains open to the existing 
 
 The closet is a contemporary built-in using Japanese spatial and furniture typologies, not a historical reconstruction or a generic “Japandi” motif package.
 
-- **D / tokonoma is the single focal alcove:** Antique Pewter, walnut platform/tokogamachi, one concealed 2700 K wash, and one principal object.
+- **D / tokonoma is the single focal alcove:** Shoji White SW 7023, walnut platform/tokogamachi, one concealed 2700 K wash, and one principal object.
 - **E / tokobashira is the primary vertical boundary:** western red cedar, non-load-bearing, visually independent of all shelf/platform/portal reactions.
 - **B / chigaidana is the asymmetrical secondary composition:** two shallow stepped shelves, sparse display, no visible back-wall cleat, and no competing lighting.
 - **A / jibukuro is the quiet low storage datum:** walnut frame and sequence-matched vertical-grain door panels conceal printer/service functions.
-- **F / portal and closure are background architecture:** casing-free Ballet White planes, compact trim termination, controlled shadow joints, and no false load-bearing expression.
+- **F / portal and closure are background architecture:** casing-free Shoji White planes, compact trim termination, controlled shadow joints, and no false load-bearing expression.
 
-Maintain material hierarchy: walnut at low horizontal storage/platform planes; rift/quarter oak at the post, shelves, and small joinery; Ballet White as the room/toko-waki field; Antique Pewter only in the tokonoma. Do not add shoji-like grids, decorative slat walls, extra lanterns, additional shelf arrays, ornamental pegs, or faux traditional joints. Modern brackets, slides, cables, drivers, and access provisions remain concealed, serviceable, and honestly documented.
+Maintain material hierarchy: walnut at low horizontal storage/platform planes; rift/quarter oak at the post, shelves, and small joinery; Shoji White SW 7023 as the unified room/toko-waki/tokonoma field; modern concealed hardware. Do not add shoji-like grids, decorative slat walls, extra lanterns, additional shelf arrays, ornamental pegs, or faux traditional joints.
 
 Aesthetic defaults: start Module B at 14 in depth; omit B-DR01 unless a physical mockup proves it improves the termination without implying support; keep the fude-gaeshi and ebizuka slender; keep one display object/group per shelf plane. Module F `EX = none` is owner-selected: the upper closet area stays open and painted, with no continuation above the head.
 
@@ -62,8 +62,7 @@ Do not cut a post tenon, drill the head, or fasten into the subfloor until frami
 - **Walnut veneer plywood:** Module A top and bottom one-piece L-shaped decks; optional visible edging.
 - **Birch/maple cabinet plywood:** vented Module A back and concealed structural parts.
 - **Paint-grade plywood:** plinths, divider, platform base, valances, and concealed south platform wing substrate.
-- **Ballet White OC-9 matte:** toko-waki wall/back, Module A back, north recess, divider north face, and high recess above the lintel.
-- **Antique Pewter 1560 matte:** tokonoma back, south recess/return faces, divider tokonoma face, and tokonoma valance.
+- **Shoji White SW 7023 matte:** toko-waki wall/back, Module A back, north recess, divider north face, and high recess above the lintel; tokonoma back, south return, and valance fascia (unified with toko-waki).
 - **Wood finish:** matte hardwax oil on visible walnut and oak.
 
 Joinery rule:
@@ -154,7 +153,7 @@ Before final B mortises, approve one full-size combined bracket/ebizuka movement
 
 The prior visible-bay rear cleats, 25 in shelf depth, full-span book loading, and continuous steel book stiffener are deleted. The only rear cleat is inside the north recess; the return-line knife bracket is a localized structural support.
 
-Module B lighting is omitted by default. The tokonoma remains the primary lit display. A removable Ballet White valance may be added later if a lighting mockup proves beneficial.
+Module B lighting is omitted by default. The tokonoma remains the primary lit display, unified Shoji White SW 7023 for both wall colors.
 
 ## 7. Module D — tokonoma
 
@@ -190,7 +189,7 @@ Detailed shop document: `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5. Fi
 
 - Tokobashira: approximately 3 1/2 in square; physical top datum `Hp = 80 in` above current subfloor, laminated from matched 8/4 rift-oak blanks. After future flooring the clear height is `Hf = Hp - F`, 79 1/4–80 in for the accepted floor range.
 - Record the lamination glue plane on an end-section sketch; keep the stopped groove and fasteners clear of thin unsupported lamellae. Do not use the ambiguous former instruction “glue line toward the corner.”
-- Divider: one fully finished, field-sized void-free paint-grade plywood panel, Antique Pewter toward the tokonoma and Ballet White toward the toko-waki. It is not a shear panel or shelf support.
+- Divider: one fully finished, field-sized void-free paint-grade plywood panel, Shoji White SW 7023 on both faces.
 - Build the divider as an independent architectural frame: tokobashira at the front, concealed rear stile, top rail, and rabbeted bottom shoe. Connections provide alignment, anti-tip, anti-slide, and anti-rattle stability only.
 - The concealed rear stile/top rail/bottom shoe do **not** require hardwood. Preferred stock is clear kiln-dried Douglas fir or poplar. Carefully selected kiln-dried construction lumber is acceptable after indoor acclimation, jointing, ripping, planing, and a second movement check. Laminated cabinet-plywood strips are also acceptable for the top rail and bottom shoe.
 - Construction stock must be straight, free of pith, large knots, checks, wane, and defects in groove/anchor zones. Target approximately 8–12% moisture content before final milling; do not use wet or pressure-treated lumber. Cut panel grooves only after the parts have acclimated and reached final dimensions.
@@ -209,13 +208,13 @@ Detailed shop document: `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5. Fi
 
 Detailed shop document: `Module_F_Painted_Opening_Portal_Spec_F1.md` F.1.2. Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through portal pre-cut release before final liner or nosing cuts.
 
-- Finish the room-side opening with paint-grade plywood side/head liners and solid-poplar front nosing, painted Ballet White. Do not use conventional profiled casing or exposed drywall outside corner bead.
+- Finish the room-side opening with paint-grade plywood side/head liners and solid-poplar front nosing, painted Shoji White SW 7023. Do not use conventional profiled casing or exposed drywall outside corner bead.
 - Set the poplar nosing approximately 1/8 in proud of the room drywall so it intentionally covers the drywall termination; use only a narrow flexible painted perimeter joint.
 - Prove `WO = RW - BS - BN` after packer/liner build-in. Record `ZD/ZE/ZA` and whether movement/reveals are included within the nominal 24 / 3 1/2 / 44 1/2 in D/E/A allocations; do not double-count gaps in a 72 in total. Maintain physical head underside `H0 = 80 in` above current subfloor; future finished clear height is `HO = H0 - F`, 79 1/4–80 in. Split head liner/nosing around E and prove `WO = LHS + JHS + ZE + JHN + LHN`; no F head band crosses between post and extension. Derive `HS = H0 + TL` and record `LRD` independently from gross depth.
-- Keep the inner tokonoma return Antique Pewter while the room-facing nosing remains Ballet White.
+- Keep the inner tokonoma return Shoji White SW 7023 (same as room-facing nosing), unified with the rest of the tokonoma/tokowaki field.
 - Support each head-liner segment continuously with solid packers/backing and substrate-appropriate finish-carpentry fasteners selected after survey; drawing screws are representative only. Module F carries no adjacent-module reaction.
 - Use a fixed-subfloor support under side liners/nosing. Stop floating floor on both room and closet sides with manufacturer-required gaps. End room baseboard immediately before the portal with a compact closed return to the wall plane—no closet wrap or long triangular point.
-- **Open upper area:** prepare and paint existing exposed closet wall/ceiling surfaces Ballet White. Do not frame, back, face, enclose, or create a Module F access/storage cavity. `EX = none`; no oak post extension is installed.
+- **Open upper area:** prepare and paint existing exposed closet wall/ceiling surfaces Shoji White SW 7023. Do not frame, back, face, enclose, or create a Module F access/storage cavity. `EX = none`; no oak post extension is installed.
 - Module D valance backing/low-voltage and Module B support work attach independently to verified building framing/backing and remain accessible; their verification is not a Module F closure prerequisite.
 
 Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Details.svg`. `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` is superseded by the open-upper-area decision.
@@ -280,8 +279,8 @@ Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Det
 - Module B’s upper south support anchors independently to verified back-wall framing/blocking and transfers no shelf load into Module E.
 - Module A aligns with the post room face, maintains its shadow gap, clears the bottom-shoe/post anchors and rear-stile zone, and has no cross-fastener or bearing contact with Module E.
 - The future floating floor retains its manufacturer-required expansion gap.
-- Module C is absent. The area above the opening remains open to the existing closet interior; exposed wall/ceiling surfaces are painted Ballet White. No Module F closure, storage cavity, access panel, or upper oak extension is installed.
-- Module F liners and poplar nosing are straight, supported by framing, and remain finish-only; every adjacent-module reaction/connection bypasses them.
+- Module C is absent. The area above the opening remains open to the existing closet interior; exposed wall/ceiling surfaces are painted Shoji White SW 7023. No Module F closure, storage cavity, access panel, or upper oak extension is installed.
+- Module F liners and poplar nosing are straight, supported by framing, and remain finish-only; every adjacent-module reaction/connection bypasses them, painted Shoji White SW 7023.
 - Module F `WO = RW - BS - BN`; its D/E/A zone/reveal convention is explicit, and its split-head equation closes exactly. `HS/LHS/LHN/JHS/JHN/LRD` derive from the released record; segments stop clear of E without reducing `HO`, and floor gaps remain clear on both sides.
 - The room baseboard closes compactly at the portal, oak shadow joints remain uncaulked, and `EX = none` leaves the upper closet surfaces open and painted.
 
