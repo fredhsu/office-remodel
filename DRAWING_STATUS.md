@@ -48,41 +48,20 @@ A record may not silently revise design intent, load path, or part identity. Res
 - `Module_A_Shear_Back_Service_Detail.svg` — governing A.7 furniture racking-back, north perimeter screw land, representative fastener, solid fitted `RAi` spacer, accessible service, airflow, anti-tip, and thermal criteria. It is not a building shear-wall drawing.
 - `Module_A_E_Cabinet_Divider_Interface.svg` — governing A.7/E.1.5 coordination: `J`, per-anchor `RAi`, independent subfloor bearing, floating-floor gaps, Module E keep-outs, and no cross-fastening or shared load.
 - `Module_A_Mockup_Diagrams.svg` — governing A.7 five-panel mockup sheet: track/lift-out, floating-panel movement, deck/racking back, `BO`/printer/full-extension stability, and plinth/pocket/thermal gates.
-- `Module_A_Jibukuro_Design_Review_A7.md` — current issue log, corrections, and remaining field holds. `Module_A_Jibukuro_Design_Review_A6.md` is superseded.
+- `Module_A_Jibukuro_Design_Review_A7.md` — current issue log, corrections, and remaining field holds.
 
 ## Module B
 
 - `Module_B_Chigaidana_Build_Doc_B3.md` — governing internal revision B.4; upper-south/lower-north layout with independent upper-shelf support.
 - `Module_B_Support_Release_and_Mockup_Record_B4.md` — controlled B.4 pre-fabrication support/product/backing/load/movement record and installation acceptance.
 - `Module_B_South_Landing_Attachment.svg` — governing B.4 upper-south support concept: rated concealed back-wall bracket, ebizuka, and optional non-load-bearing divider reveal.
-- `Module_B_Shelf_Support_Overview.svg` — B.3 layout reference only; its former south-landing load path is superseded by B.4.
-- `Module_B_Shelf_Support_Joints.svg` — lower knife-bracket/recess/ledger/ebizuka concepts only; its upper landing detail is superseded by B.4.
 
 ## Module D
 
 - `tokonoma_shop_packet/Module_D_Tokonoma_Shop_Spec_D2.md` — governing stable filename; internal revision D.2.1.
 - `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` — required field geometry, use, moisture/movement, height-stack, batten/base, insertion, lighting, pre-cut release, and installation record.
-- `tokonoma_shop_packet/Module_D_Split_Platform_Plan.svg` — governing footprint/split and movement-gap plan.
 - `tokonoma_shop_packet/Module_D_Split_Base_Plan_D2_1.svg` — governing current hidden-base footprints, bearing lands, batten-relief lanes, anchor/Module E keep-outs, and open-front access.
 - `tokonoma_shop_packet/Module_D_Platform_Section_D2_1.svg` — governing height stack, batten/base clearance, hidden seam, floor gap, and last-closing sequence.
-
-### Historical/concept diagrams
-
-The following files predate the split-platform revision and do not govern platform footprint, batten length, movement allowance, or base layout:
-
-- `tokonoma_shop_packet/01_tokonoma_overall_elevation.svg`
-- `tokonoma_shop_packet/02_tokonoma_plan_view.svg`
-- `tokonoma_shop_packet/03_platform_exploded.svg`
-- `tokonoma_shop_packet/07_platform_partition_relationship.svg`
-- `tokonoma_shop_packet/08_divider_offset_platform_detail.svg`
-- `tokonoma_shop_packet/09_hidden_base_frame_cutout.svg`
-- `tokonoma_shop_packet/10_south_recess_platform_extension.svg`
-
-The following remain useful only as joint/interface concepts; dimensions and release requirements must come from D.2.1:
-
-- `tokonoma_shop_packet/04_tokogamachi_kakushi_arigata.svg`
-- `tokonoma_shop_packet/05_suitsuki_zan_batten.svg`
-- `tokonoma_shop_packet/06_tokobashira_interface.svg`
 
 ## Module E
 
@@ -95,14 +74,6 @@ The following remain useful only as joint/interface concepts; dimensions and rel
 - `Module_A_E_Cabinet_Divider_Interface.svg` — governing A/E interface: front datum, J, rear clearance, and independent assemblies.
 - `Module_B_South_Landing_Attachment.svg` — governing B.4 concept: independent rated back-wall bracket plus optional non-load-bearing divider reveal; no upper rear cleat.
 
-Superseded/non-governing Module E drawings:
-
-- `Module_E_Divider_Support_Overview.svg` — E.1.3 structural/load-path language superseded by non-load-bearing E.1.5.
-- `Module_E_Divider_Frame_Joints.svg` — E.1.3 structural concepts superseded; use E.1.5 simple positional frame connections.
-- `Module_E_Full_Three_View_Isometric_E1.svg` and PNG — superseded; prior end/section view was misleading.
-- Rev A and Rev B Module E GA/isometric sheets — superseded by Rev C.
-- `Module_E_Field_Verification_and_Release_E1_4.md` and `Module_E_Design_Review_E1_4.md` — superseded structural-hold records.
-
 ## Module F
 
 - `Module_F_Painted_Opening_Portal_Spec_F1.md` — governing stable filename; internal revision F.1.2 for the paint-grade liner, solid-poplar nosing, open painted upper closet decision, and floor/baseboard termination.
@@ -110,7 +81,6 @@ Superseded/non-governing Module E drawings:
 - `Module_F_Design_Review_F1_1.md` — historical F.1.1 review; F.1.2 owner decision supersedes its closure/extension conclusions.
 - `Module_F_Portal_Overview.svg` — governing F.1.2 room-side elevation and portal-depth concept; establishes the casing-free painted frame and open painted upper closet area.
 - `Module_F_Portal_Edge_Details.svg` — governing F.1.2 finish details for the outer edge, head-liner datum, and fixed-subfloor/floating-floor/baseboard termination. Final dimensions remain FV.
-- `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` — **SUPERSEDED / DO NOT BUILD**; replaced by the open-upper-area decision. Independent D/B backing and services remain separately verified.
 
 ## Room-level coordination references
 
