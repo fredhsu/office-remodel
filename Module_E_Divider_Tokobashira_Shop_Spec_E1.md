@@ -12,9 +12,9 @@ Module E is an architectural closet divider. It does not support the house, open
 
 ## 1. Design intent
 
-Module E separates the Antique Pewter tokonoma side from the Ballet White storage/shelf side and provides the visible rift-oak tokobashira. The assembly consists of:
+Module E separates the Antique Pewter tokonoma side from the Ballet White storage/shelf side and provides the visible western red cedar tokobashira. The assembly consists of:
 
-- A laminated rift-oak tokobashira at the room/front edge.
+- A laminated western red cedar tokobashira at the room/front edge.
 - A straight concealed rear stile at the back wall.
 - Top and bottom frame members connecting the post and rear stile.
 - A two-color 3/4 in plywood divider panel captured within the frame.
@@ -135,8 +135,8 @@ The previous structural landing-through-divider detail is deleted.
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| E-PB01 | Tokobashira lamination blanks | Rift-oak 8/4 | Oversize for E-P01 × `Hp` FV | 2 | Match grain; record glue plane |
-| E-P01 | Completed tokobashira | Laminated rift oak | About 3 1/2 square × `Hp` FV | 1 | Non-load-bearing architectural post |
+| E-PB01 | Tokobashira lamination blanks | Western red cedar 8/4 | Oversize for E-P01 × `Hp` FV | 2 | Match grain; record glue plane |
+| E-P01 | Completed tokobashira | Laminated western red cedar | About 3 1/2 square × `Hp` FV | 1 | Non-load-bearing architectural post |
 | E-D01 | Divider panel | Void-free paint-grade plywood | `TP` × depth/height FV | 1 | Nonstructural; size from finished coupon and dry frame |
 | E-F01 | Rear stile | Solid FS | Planning min. 1 1/2 × 2 × `Hp` FV | 1 | Position/anti-bow only; no shelf reaction |
 | E-F02 | Top rail | FS | 1 1/2 square × `LTR` FV | 1 | Installable end joints; anti-tip head attachment as needed |

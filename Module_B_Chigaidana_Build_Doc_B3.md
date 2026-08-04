@@ -116,7 +116,7 @@ Select a manufacturer-rated lower shelf bracket or issue a project-specific rele
 - Paint any potentially visible metal Ballet White or dark bronze-black before installation.
 - Do not use toggles as the primary bracket connection.
 
-- If verified return framing is absent, open/reinforce the hidden return zone or substitute a short vertical support concealed behind the return. Do not install the knife bracket into drywall alone. Photograph the framing/blocking and installed concealed connection before Module F closes the return.
+- If verified return framing is absent, open/reinforce the hidden return zone or substitute a short vertical support concealed behind the return. Do not install the knife bracket into drywall alone. Photograph the framing/blocking and installed concealed connection before final Module F liner/nosing finish restricts access.
 
 ### 5.2 Recess cleat and north ledger
 
@@ -175,7 +175,7 @@ Use the upper shelf only within the selected bracket manufacturer’s rating and
 
 ## 10. Installation sequence
 
-1. Pre-install gate: Module E is installed/accepted; B-SB01/B-KB01 framing or blocking and utilities are recorded; driver access is physically proven; if B-DR01 is selected, its 1/8 in minimum finished clearance is mocked up; and Module F closure is held until the concealed bracket/return connections are photographed.
+1. Pre-install gate: Module E is installed/accepted; B-SB01/B-KB01 framing or blocking and utilities are recorded; driver access is physically proven; if B-DR01 is selected, its 1/8 in minimum finished clearance is mocked up; and concealed bracket/return connections are photographed before final Module F liner/nosing finish.
 2. Confirm Module A is level/fixed at the 28 in datum.
 3. Mark upper/lower shelf lines plus S, E, R, and N.
 4. Verify south-bracket, return, and north framing; install blocking in hidden zones if required.

@@ -11,10 +11,10 @@
   <text x="50" y="112" class="h">Front elevation</text>
   <rect x="80" y="135" width="720" height="480" class="void"/>
   <rect x="80" y="135" width="720" height="96" class="bw"/>
-  <text x="575" y="170" text-anchor="middle" class="h">Framed flush upper closure — no Module C</text>
-  <text x="575" y="194" text-anchor="middle" class="s">Ballet White · no storage · coordinated backing/service map · Module F F.1.1</text>
-  <rect x="320" y="139" width="35" height="86" class="oakopt"/>
-  <text x="305" y="158" text-anchor="end" class="s">optional removable EX</text><line x1="310" y1="154" x2="318" y2="154" class="thin"/>
+  <text x="575" y="170" text-anchor="middle" class="h">Open painted upper closet area — no Module C / no Module F closure</text>
+  <text x="575" y="194" text-anchor="middle" class="s">Ballet White existing wall/ceiling paint · no storage · no upper closure · Module F F.1.2</text>
+  <!-- EX = none: no upper oak extension -->
+  <text x="305" y="158" text-anchor="end" class="s">EX = none</text><line x1="310" y1="154" x2="318" y2="154" class="thin"/>
 
   <rect x="80" y="231" width="240" height="384" class="ap"/>
   <rect x="320" y="231" width="35" height="384" class="oak"/>

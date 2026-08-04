@@ -87,4 +87,11 @@
 
   <text x="45" y="705" class="sub">NOT TO SCALE · split head/nosing segments stop clear of E · route shown is diagrammatic and must be redrawn from actual exposed conditions.</text>
   <text x="45" y="735" class="hold">HOLD CLOSURE FACE + FINAL CUTS — complete the F.1.1 coordinate map and pre-cut release.</text>
+  <rect x="0" y="0" width="1200" height="820" fill="#ffffff"/>
+  <rect x="35" y="35" width="1130" height="750" fill="#fff7f5" stroke="#8f2f20" stroke-width="4"/>
+  <text x="600" y="255" text-anchor="middle" class="title" fill="#8f2f20">SUPERSEDED — DO NOT BUILD</text>
+  <text x="600" y="320" text-anchor="middle" class="h">Owner decision, 2026-08-03: leave the upper closet area open.</text>
+  <text x="600" y="360" text-anchor="middle" class="t">Prepare and paint existing wall/ceiling surfaces; do not frame, back, or install a Module F closure face.</text>
+  <text x="600" y="400" text-anchor="middle" class="t">No oak extension, closure backing, or hidden service cavity applies. EX = none.</text>
+  <text x="600" y="470" text-anchor="middle" class="s">Use Module_F_Painted_Opening_Portal_Spec_F1.md F.1.2 and Module_F_Portal_Overview.svg for current scope.</text>
 </svg>

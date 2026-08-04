@@ -12,25 +12,25 @@ This file governs the closet build. Dimensions marked **FV** must be field verif
 | **C** | Tenbukuro | Above 80 in | **Omitted** | Do not build |
 | **D** | Tokonoma | South 24 in, 0–80 in from current subfloor | Walnut platform with separate concealed south wing | Coordinated; HOLD final cuts under D.2.1 record |
 | **E** | Tokobashira and framed divider | 0–80 in from current subfloor | Laminated rift-oak post and two-color non-load-bearing panel | Release after E.1.5 ordinary field record |
-| **F** | Painted portal and upper closure | Opening perimeter and above 80 in | Paint-grade liner/nosing, framed flush closure, optional removable extension | Coordinated; HOLD final cuts under F.1.1 record |
+| **F** | Painted portal | Opening perimeter at 80 in head | Paint-grade liner/nosing only; upper closet area left open and painted | Coordinated; HOLD final portal cuts under F.1.1 record |
 
 The composition remains a nominal 24 in tokonoma + 3 1/2 in tokobashira zone + 44 1/2 in toko-waki. This is a proportional planning stack, not an automatic finished cut equation: Module F’s completed field record governs liner build-in, datum faces, and whether noncontact/movement reveals are included within the D/A zones.
 
-Module C is deleted. The full-width zone above the 80 in head is framed, flush closed, and painted Ballet White as specified in Module F; it is not patched as an open recess and it contains no storage. This avoids a difficult lift-in cabinet, inaccessible pulls, uncertain header loading, and a third set of sliding doors.
+Module C is deleted. The area above the 80 in head remains open to the existing closet interior; prepare and paint the exposed wall/ceiling Ballet White. Module F does not seal it off, create storage, bury services, or add an oak extension.
 
 ### 1.1 Whole-build architectural and aesthetic hierarchy
 
 The closet is a contemporary built-in using Japanese spatial and furniture typologies, not a historical reconstruction or a generic “Japandi” motif package.
 
 - **D / tokonoma is the single focal alcove:** Antique Pewter, walnut platform/tokogamachi, one concealed 2700 K wash, and one principal object.
-- **E / tokobashira is the primary vertical boundary:** rift oak, non-load-bearing, visually independent of all shelf/platform/portal reactions.
+- **E / tokobashira is the primary vertical boundary:** western red cedar, non-load-bearing, visually independent of all shelf/platform/portal reactions.
 - **B / chigaidana is the asymmetrical secondary composition:** two shallow stepped shelves, sparse display, no visible back-wall cleat, and no competing lighting.
 - **A / jibukuro is the quiet low storage datum:** walnut frame and sequence-matched vertical-grain door panels conceal printer/service functions.
 - **F / portal and closure are background architecture:** casing-free Ballet White planes, compact trim termination, controlled shadow joints, and no false load-bearing expression.
 
 Maintain material hierarchy: walnut at low horizontal storage/platform planes; rift/quarter oak at the post, shelves, and small joinery; Ballet White as the room/toko-waki field; Antique Pewter only in the tokonoma. Do not add shoji-like grids, decorative slat walls, extra lanterns, additional shelf arrays, ornamental pegs, or faux traditional joints. Modern brackets, slides, cables, drivers, and access provisions remain concealed, serviceable, and honestly documented.
 
-Aesthetic defaults: start Module B at 14 in depth; omit B-DR01 unless a physical mockup proves it improves the termination without implying support; keep the fude-gaeshi and ebizuka slender; keep one display object/group per shelf plane. Default Module F to `EX = none`; select a grain-matched removable hollow continuation only if the full-size room/corner/reveal/removal mockup proves it necessary. The flat appliqué is least preferred.
+Aesthetic defaults: start Module B at 14 in depth; omit B-DR01 unless a physical mockup proves it improves the termination without implying support; keep the fude-gaeshi and ebizuka slender; keep one display object/group per shelf plane. Module F `EX = none` is owner-selected: the upper closet area stays open and painted, with no continuation above the head.
 
 ## 2. Governing geometry and field gates
 
@@ -57,7 +57,7 @@ Do not cut a post tenon, drill the head, or fasten into the subfloor until frami
 ## 3. Materials, finish, and joinery policy
 
 - **Walnut:** visible Module A framing and doors, kamoi/shikii, tokonoma main top, tokogamachi.
-- **Rift/quarter white oak:** chigaidana shelves, ebizuka, fude-gaeshi, tokobashira.
+- **Rift white oak:** chigaidana shelves, ebizuka, fude-gaeshi. **Western red cedar:** tokobashira.
 - **Kiri/paulownia:** printer tray.
 - **Walnut veneer plywood:** Module A top and bottom one-piece L-shaped decks; optional visible edging.
 - **Birch/maple cabinet plywood:** vented Module A back and concealed structural parts.
@@ -207,7 +207,7 @@ Detailed shop document: `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` E.1.5. Fi
 
 ## 8.5 Module F - painted opening portal
 
-Detailed shop document: `Module_F_Painted_Opening_Portal_Spec_F1.md` F.1.1. Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through pre-cut release before final liner, nosing, upper-closure-face, or optional extension cuts.
+Detailed shop document: `Module_F_Painted_Opening_Portal_Spec_F1.md` F.1.2. Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through portal pre-cut release before final liner or nosing cuts.
 
 - Finish the room-side opening with paint-grade plywood side/head liners and solid-poplar front nosing, painted Ballet White. Do not use conventional profiled casing or exposed drywall outside corner bead.
 - Set the poplar nosing approximately 1/8 in proud of the room drywall so it intentionally covers the drywall termination; use only a narrow flexible painted perimeter joint.
@@ -215,10 +215,10 @@ Detailed shop document: `Module_F_Painted_Opening_Portal_Spec_F1.md` F.1.1. Comp
 - Keep the inner tokonoma return Antique Pewter while the room-facing nosing remains Ballet White.
 - Support each head-liner segment continuously with solid packers/backing and substrate-appropriate finish-carpentry fasteners selected after survey; drawing screws are representative only. Module F carries no adjacent-module reaction.
 - Use a fixed-subfloor support under side liners/nosing. Stop floating floor on both room and closet sides with manufacturer-required gaps. End room baseboard immediately before the portal with a compact closed return to the wall plane—no closet wrap or long triangular point.
-- Frame the full-width upper closure with dry 1x3-or-wider stock and 3/4 in backing; use a sealed 1/2 in paint-grade plywood face. Keep it free of storage and buried drivers, splices, receptacles, or loose wiring. Release and record the backing/no-drill/cable coordinates on `Module_F_Closure_Backing_and_Service_Map_F1_1.svg`; photograph independent Module D valance backing/cable routing before closure.
-- Record optional upper-post treatment `EX` as none, hollow U shell, or flat face. If used, fasten it removably to dedicated upper-closure backing, maintain noncontact shadow joints at Module E and the ceiling, and keep its cleat independent of the Module D valance.
+- **Open upper area:** prepare and paint existing exposed closet wall/ceiling surfaces Ballet White. Do not frame, back, face, enclose, or create a Module F access/storage cavity. `EX = none`; no oak post extension is installed.
+- Module D valance backing/low-voltage and Module B support work attach independently to verified building framing/backing and remain accessible; their verification is not a Module F closure prerequisite.
 
-Governing diagrams: `Module_F_Portal_Overview.svg`, `Module_F_Portal_Edge_Details.svg`, and `Module_F_Closure_Backing_and_Service_Map_F1_1.svg`.
+Governing diagrams: `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Details.svg`. `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` is superseded by the open-upper-area decision.
 
 ## 9. Electrical, ventilation, and serviceability
 
@@ -236,7 +236,7 @@ Governing diagrams: `Module_F_Portal_Overview.svg`, `Module_F_Portal_Edge_Detail
 1. Demolish and expose the subfloor.
 2. Record all field dimensions and floor build-up.
 3. Verify framing and utilities.
-4. Mock up Module A tracks/doors, printer/storage access, the Module A/E shadow-gap/plinth/rear-clearance interface, Module F liner/nosing/head/baseboard/floor interfaces and optional extension if selected, Module B shelf depth/elevation, combined upper-bracket/ebizuka movement, north-return knife bracket, and Module D platform insertion.
+4. Mock up Module A tracks/doors, printer/storage access, the Module A/E shadow-gap/plinth/rear-clearance interface, Module F liner/nosing/head/baseboard/floor interfaces, Module B shelf depth/elevation, combined upper-bracket/ebizuka movement, north-return knife bracket, and Module D platform insertion.
 5. Approve paint samples under the actual tokonoma LED.
 
 ### Phase B — shop fabrication
@@ -254,7 +254,7 @@ Governing diagrams: `Module_F_Portal_Overview.svg`, `Module_F_Portal_Edge_Detail
 2. Dry-fit Module F liners; complete and accept the divider/tokobashira under E.1.5 while F remains open.
 3. Record the installed E projection/keep-outs; prove Module A’s full-envelope insertion through the dry-fit E/F geometry, then field-template, install, and independently anchor A. Verify level/racking, A/E clearance, door lift-out, printer travel, and service-board access.
 4. Using installed A/E datums, install the released Module B concealed bracket/return supports plus independent Module D valance backing and protected low-voltage route. Photograph every concealed fastener, backing land, cable path, and no-drill zone.
-5. After the Step 4 inspection, install the sealed 1/2 in F closure face and final liners/nosing; verify that F does not trap A access.
+5. After the Step 4 inspection, paint the exposed upper closet walls/ceiling and install final F liners/nosing; no F closure face or extension is installed. Verify that F does not trap A access.
 6. Install the tokonoma bases and concealed wing; install the main top and movement-safe retainers through the open front; photograph concealed work; install the removable tokogamachi last.
 7. Install the remaining Module B shelf/ebizuka/fude-gaeshi components; its concealed supports were accepted in Step 4.
 8. Install lighting, mounted driver, printer cradle, and doors.
@@ -280,10 +280,10 @@ Governing diagrams: `Module_F_Portal_Overview.svg`, `Module_F_Portal_Edge_Detail
 - Module B’s upper south support anchors independently to verified back-wall framing/blocking and transfers no shelf load into Module E.
 - Module A aligns with the post room face, maintains its shadow gap, clears the bottom-shoe/post anchors and rear-stile zone, and has no cross-fastener or bearing contact with Module E.
 - The future floating floor retains its manufacturer-required expansion gap.
-- Module C is absent. The upper recess is framed, flush closed, and painted Ballet White in accordance with Module F; it contains no storage shelf. Any service access is deliberate, backed, and concealed—not an incidental dust panel.
+- Module C is absent. The area above the opening remains open to the existing closet interior; exposed wall/ceiling surfaces are painted Ballet White. No Module F closure, storage cavity, access panel, or upper oak extension is installed.
 - Module F liners and poplar nosing are straight, supported by framing, and remain finish-only; every adjacent-module reaction/connection bypasses them.
 - Module F `WO = RW - BS - BN`; its D/E/A zone/reveal convention is explicit, and its split-head equation closes exactly. `HS/LHS/LHN/JHS/JHN/LRD` derive from the released record; segments stop clear of E without reducing `HO`, and floor gaps remain clear on both sides.
-- The room baseboard closes compactly at the portal, oak shadow joints remain uncaulked, and any recorded upper decorative post shell remains removable, noncontact, and independent of Modules D/E.
+- The room baseboard closes compactly at the portal, oak shadow joints remain uncaulked, and `EX = none` leaves the upper closet surfaces open and painted.
 
 ## 12. Drawing status
 

@@ -155,7 +155,7 @@ If B-DR01 is omitted, mark the following not applicable. If selected:
 - ☐ Module A installs, is level/fixed, and establishes the 28 in datum before final B support layout.
 - ☐ B-SB01/B-KB01/B-RC01/B-LN01 install from recorded A/E datums.
 - ☐ Independent D valance backing and separated low-voltage route are installed concurrently.
-- ☐ Every concealed B connection is inspected and photographed before Module F closure/liners.
+- ☐ Every concealed B connection is inspected and photographed before final Module F liner/nosing finish.
 - ☐ Final shelves/ebizuka/fude-gaeshi install after Module F without loading E or F.
 
 ## 8. Pre-fabrication/support release
@@ -179,7 +179,7 @@ Release only when all applicable items above pass.
 | B-KB01 backing/support installed | | | ☐ |
 | B-RC01/B-LN01 installed with movement provisions | | | ☐ |
 | Cable/no-drill separation verified | | | ☐ |
-| Concealed work inspected before F closure | | | ☐ |
+| Concealed work inspected before final F liner/nosing finish | | | ☐ |
 | Shelves/ebizuka/fude-gaeshi installed | | | ☐ |
 | B-DR01 installed or confirmed omitted | | | ☐ |
 

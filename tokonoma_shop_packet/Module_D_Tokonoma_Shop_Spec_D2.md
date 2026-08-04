@@ -12,7 +12,7 @@ The visible tokonoma remains a quiet 24 in alcove with:
 
 - A solid walnut main platform and tokogamachi.
 - Antique Pewter back/south planes.
-- A rift-oak tokobashira at the north/front corner.
+- A western red cedar tokobashira at the north/front corner.
 - One concealed warm valance wash.
 - One potted plant or bonsai in a stable waterproof removable tray; record the combined saturated plant/soil/pot/tray mass and keep it over the released support footprint.
 
@@ -146,7 +146,7 @@ The tokogamachi is the **last-closing member**. Keep the front open while fittin
 
 ### 7.4 Valance and lighting support
 
-- Support D-L01/D-L02 only from verified back-wall/head material or a released D-designated backing assembly that independently anchors to verified building wall/head framing through Module F. The finish face or closure framing alone is not a valance load path. Maintain a finished noncontact reveal to Module E; do not fasten to or bear on the tokobashira, divider, E top rail, or E rear stile.
+- Support D-L01/D-L02 only from verified back-wall/head material or a released D-designated backing assembly independently anchored to verified building wall/head framing. Module F portal finish material is not a valance load path. Maintain a finished noncontact reveal to Module E; do not fasten to or bear on the tokobashira, divider, E top rail, or E rear stile.
 - Set channel setback and aiming by a full-size painted-valance/Antique-Pewter-wall mockup so the 2700 K source is concealed from normal seated and standing views while the diffuser remains removable. Record the approved setback/angle before drilling.
 - Route only protected low-voltage cable through grommeted penetrations with strain relief. Keep the listed driver, disconnect, and any line-voltage splice accessible on the Module A service board.
 

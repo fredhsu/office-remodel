@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closet Field Survey Worksheet</title>
+<style>
+:root { --ink:#28251f; --muted:#655f55; --paper:#fffdf8; --wash:#f3eee4; --line:#d8cdbb; --blue:#1769aa; --green:#466b4d; --amber:#8f712e; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--wash); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.5; }
+main { width:min(1160px,calc(100% - 32px)); margin:32px auto; background:var(--paper); box-shadow:0 12px 42px rgba(54,43,28,.13); border:1px solid var(--line); }
+header { padding:46px 54px 34px; background:linear-gradient(135deg,#f8f4eb,#e9dfcf); border-bottom:1px solid var(--line); }
+h1 { margin:0 0 10px; font-family:Georgia,serif; font-size:clamp(34px,5vw,58px); line-height:1.05; letter-spacing:-.025em; }
+.kicker { color:var(--blue); font-weight:750; text-transform:uppercase; letter-spacing:.12em; font-size:13px; }
+.subtitle { margin:8px 0 0; color:var(--muted); font-size:19px; }
+.content { padding:38px 54px 56px; }
+.callout { border-left:5px solid var(--green); background:#edf5ee; padding:18px 20px; margin:0 0 30px; }
+.callout strong { color:#2f5136; }
+h2 { margin:42px 0 16px; font-family:Georgia,serif; font-size:30px; border-bottom:2px solid var(--line); padding-bottom:8px; }
+h3 { margin:30px 0 12px; font-size:22px; }
+.diagram { margin:20px 0 34px; border:1px solid var(--line); background:white; padding:10px; }
+.diagram img { width:100%; height:auto; display:block; }
+table { width:100%; border-collapse:collapse; margin:14px 0 28px; font-size:15px; }
+th { background:#eee6d9; text-align:left; }
+th,td { border:1px solid #cfc4b3; padding:9px 10px; vertical-align:top; }
+td:nth-child(3) { min-width:120px; }
+code { background:#eee8de; padding:.12em .35em; border-radius:4px; }
+blockquote { margin:18px 0; padding:14px 18px; background:#fff7dc; border-left:5px solid var(--amber); }
+hr { border:0; border-top:1px solid var(--line); margin:34px 0; }
+details { border:1px solid var(--line); background:#faf7f0; margin:16px 0; }
+summary { cursor:pointer; padding:16px 18px; font-weight:750; color:#59481f; }
+details .inside { padding:0 18px 20px; }
+.provenance { margin-top:50px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+.print-note { color:var(--muted); font-size:14px; }
+@media print { body { background:white; } main { width:100%; margin:0; border:0; box-shadow:none; } header,.content { padding-left:28px; padding-right:28px; } details { break-inside:avoid; } details[open] .inside { display:block; } table { break-inside:auto; } tr { break-inside:avoid; } }
+@media (max-width:700px) { header,.content { padding-left:22px; padding-right:22px; } table { font-size:12px; } th,td { padding:6px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Office remodel · post-demolition field record</div>
+<h1>Closet Field Survey Worksheet</h1>
+<p class="subtitle">Opening geometry, returns and depth, framing, services, and no-drill coordinates</p>
+</header>
+<div class="content">
+<div class="callout"><strong>Current approach:</strong> the cleaned, firm, non-squeaking wood-sheet surface is accepted as <code>SF = 0</code>. No floor-elevation grid is required. Use the simplified diagram and worksheet below. The laser sheets are retained only as optional escalation aids if dry-fit reveals unstable bearing, a raised seam, or a meaningful depression.</div>
+<h2>Active simplified measurement diagram</h2>
+<div class="diagram"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjEyMDAiIHZpZXdCb3g9IjAgMCAxODAwIDEyMDAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuYmd7ZmlsbDojZjVmMWU4fS5wYW5lbHtmaWxsOiNmZmZkZjg7c3Ryb2tlOiMzZDM5MzM7c3Ryb2tlLXdpZHRoOjJ9LnRpdGxle2ZvbnQ6NzAwIDM4cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMyNTIzMWZ9LnN1Yntmb250OjIwcHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM1NTUwNDd9Lmh7Zm9udDo3MDAgMjVweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzI1MjMxZn0udHtmb250OjE5cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMzMDJkMjh9LnNtYWxse2ZvbnQ6MTZweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzRkNDk0Mn0udGlueXtmb250OjE0cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM0ZDQ5NDJ9LndhbGx7ZmlsbDojZTdlMmQ4O3N0cm9rZTojNWQ1ODUwO3N0cm9rZS13aWR0aDo0fS52b2lke2ZpbGw6I2ZjZmFmNDtzdHJva2U6IzM0MzEyYztzdHJva2Utd2lkdGg6NH0uZmxvb3J7c3Ryb2tlOiM3NTViM2Y7c3Ryb2tlLXdpZHRoOjZ9LmNlaWxpbmd7c3Ryb2tlOiM3NzcxNmE7c3Ryb2tlLXdpZHRoOjV9LmRpbXtzdHJva2U6IzE3NjlhYTtzdHJva2Utd2lkdGg6MztmaWxsOm5vbmV9LmRpYWd7c3Ryb2tlOiM4YTVhMzI7c3Ryb2tlLXdpZHRoOjM7c3Ryb2tlLWRhc2hhcnJheTo5IDd9LmV4dHtzdHJva2U6Izc3NzE2YTtzdHJva2Utd2lkdGg6Mn0uc2VydmljZXtmaWxsOiNlN2YwZjc7c3Ryb2tlOiMzNzVkN2E7c3Ryb2tlLXdpZHRoOjN9LnN0dWR7c3Ryb2tlOiM3YzY2NGU7c3Ryb2tlLXdpZHRoOjh9Lm5vZHJpbGx7ZmlsbDojZjhlN2UzO3N0cm9rZTojYTE0YTNkO3N0cm9rZS13aWR0aDozO3N0cm9rZS1kYXNoYXJyYXk6MTAgN30ubm90ZXtmaWxsOiNmN2ViYzY7c3Ryb2tlOiM4ZjcxMmU7c3Ryb2tlLXdpZHRoOjJ9Lm9re2ZpbGw6I2U1ZjFlNztzdHJva2U6IzQ2NmI0ZDtzdHJva2Utd2lkdGg6Mn0uZGF0dW17c3Ryb2tlOiM0NjZiNGQ7c3Ryb2tlLXdpZHRoOjQ7c3Ryb2tlLWRhc2hhcnJheToxMCA2fS5sYWJlbHtmb250OjcwMCAxNnB4IEFyaWFsLHNhbnMtc2VyaWY7ZmlsbDojMTc2OWFhfS5icm93bntmb250OjcwMCAxNnB4IEFyaWFsLHNhbnMtc2VyaWY7ZmlsbDojNzA0ODIzfQogICAgPC9zdHlsZT4KICAgIDxtYXJrZXIgaWQ9ImJsdWUiIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iNSIgcmVmWT0iNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzE3NjlhYSIvPjwvbWFya2VyPgogICAgPG1hcmtlciBpZD0iYnJvd24iIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iNSIgcmVmWT0iNSIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzhhNWEzMiIvPjwvbWFya2VyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTgwMCIgaGVpZ2h0PSIxMjAwIiBjbGFzcz0iYmciLz4KICA8dGV4dCB4PSI1NSIgeT0iNTgiIGNsYXNzPSJ0aXRsZSI+Q2xvc2V0IGZpZWxkIHN1cnZleSDigJQgcmVtYWluaW5nIGVzc2VudGlhbCBtZWFzdXJlbWVudHM8L3RleHQ+CiAgPHRleHQgeD0iNTUiIHk9Ijk0IiBjbGFzcz0ic3ViIj5DdXJyZW50IGV4cG9zZWQgc3VyZmFjZSA9IFNGID0gMC4gTm8gZmxvb3IgZ3JpZCByZXF1aXJlZC4gUmVjb3JkIGFjdHVhbCB2YWx1ZXM7IGRvIG5vdCBhdmVyYWdlIGF3YXkgYSBjb25mbGljdC4gRGlhZ3JhbSBpcyBub3QgdG8gc2NhbGUuPC90ZXh0PgoKICA8IS0tIFBBTkVMIDE6IGVsZXZhdGlvbiAtLT4KICA8cmVjdCB4PSI0NSIgeT0iMTIwIiB3aWR0aD0iMTA0MCIgaGVpZ2h0PSI2OTAiIHJ4PSIxMiIgY2xhc3M9InBhbmVsIi8+CiAgPHRleHQgeD0iNzUiIHk9IjE2MCIgY2xhc3M9ImgiPjEuIE9wZW5pbmcgZWxldmF0aW9uIOKAlCBlaWdodCBmaXQgbWVhc3VyZW1lbnRzICsgdXBwZXIgY2xvc3VyZTwvdGV4dD4KICA8bGluZSB4MT0iMTM1IiB5MT0iMjQ1IiB4Mj0iMTAwNSIgeTI9IjI0NSIgY2xhc3M9ImNlaWxpbmciLz4KICA8dGV4dCB4PSIxNDUiIHk9IjIzMiIgY2xhc3M9InNtYWxsIj5jZWlsaW5nPC90ZXh0PgogIDxwYXRoIGQ9Ik0yNTUgNjkwIEwyNTUgMzIwIEw4NjUgMzAwIEw4NjUgNjkwIiBjbGFzcz0idm9pZCIvPgogIDxsaW5lIHgxPSIxNjAiIHkxPSI2OTAiIHgyPSI5NzAiIHkyPSI2OTAiIGNsYXNzPSJmbG9vciIvPgogIDx0ZXh0IHg9IjE2NSIgeT0iNzE4IiBjbGFzcz0ic21hbGwiPlNGID0gMCDigJQgY3VycmVudCBleHBvc2VkIHN1cmZhY2U8L3RleHQ+CiAgPHRleHQgeD0iNjkwIiB5PSI0MTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJzbWFsbCI+ZXhwb3NlZCBvcGVuaW5nIC8gcm91Z2ggamFtYiBmYWNlczwvdGV4dD4KCiAgPCEtLSB3aWR0aHMgLS0+CiAgPGxpbmUgeDE9IjI1NSIgeTE9IjY1MCIgeDI9Ijg2NSIgeTI9IjY1MCIgY2xhc3M9ImRpbSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2JsdWUpIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+CiAgPHRleHQgeD0iNTYwIiB5PSI2NDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJsYWJlbCI+V2Ig4oCUIHdpZHRoIGF0IGJvdHRvbTwvdGV4dD4KICA8bGluZSB4MT0iMjU1IiB5MT0iNDk1IiB4Mj0iODY1IiB5Mj0iNDk1IiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz4KICA8dGV4dCB4PSI0MzAiIHk9IjQ4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIj5XbSDigJQgd2lkdGggYXQgbWlkaGVpZ2h0PC90ZXh0PgogIDxsaW5lIHgxPSIyNzAiIHkxPSIzMzUiIHgyPSI4NTAiIHkyPSIzMTYiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjQzMCIgeT0iMzY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ibGFiZWwiPldoIOKAlCB3aWR0aCBhdCBoZWFkPC90ZXh0PgoKICA8IS0tIGhlaWdodHMgLS0+CiAgPGxpbmUgeDE9IjIyMCIgeTE9IjY5MCIgeDI9IjIyMCIgeTI9IjMyMSIgY2xhc3M9ImRpbSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2JsdWUpIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+CiAgPHRleHQgeD0iMjA1IiB5PSI1MTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJsYWJlbCIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIwNSA1MTApIj5IczwvdGV4dD4KICA8bGluZSB4MT0iNTYwIiB5MT0iNjkwIiB4Mj0iNTYwIiB5Mj0iMzEwIiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz4KICA8dGV4dCB4PSI1NDUiIHk9IjUzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgNTQ1IDUzNSkiPkhjPC90ZXh0PgogIDxsaW5lIHgxPSI5MDAiIHkxPSI2OTAiIHgyPSI5MDAiIHkyPSIzMDAiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjkxOCIgeT0iNTEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ibGFiZWwiIHRyYW5zZm9ybT0icm90YXRlKDkwIDkxOCA1MTApIj5IbjwvdGV4dD4KCiAgPCEtLSBkaWFnb25hbHMgLS0+CiAgPGxpbmUgeDE9IjI3MCIgeTE9IjY3NCIgeDI9Ijg1MCIgeTI9IjMxNiIgY2xhc3M9ImRpYWciIG1hcmtlci1zdGFydD0idXJsKCNicm93bikiIG1hcmtlci1lbmQ9InVybCgjYnJvd24pIi8+CiAgPGxpbmUgeDE9Ijg1MCIgeTE9IjY3NCIgeDI9IjI3MCIgeTI9IjMzNSIgY2xhc3M9ImRpYWciIG1hcmtlci1zdGFydD0idXJsKCNicm93bikiIG1hcmtlci1lbmQ9InVybCgjYnJvd24pIi8+CiAgPHJlY3QgeD0iNDQwIiB5PSI1MzUiIHdpZHRoPSIyNDAiIGhlaWdodD0iNjAiIHJ4PSI4IiBmaWxsPSIjZmZmZGY4IiBzdHJva2U9IiM4YTVhMzIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjU2MCIgeT0iNTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0iYnJvd24iPlExIC8gUTIg4oCUIGJvdGggZGlhZ29uYWxzPC90ZXh0PgogIDx0ZXh0IHg9IjU2MCIgeT0iNTgzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0idGlueSI+ZGlmZmVyZW5jZSByZXZlYWxzIG91dC1vZi1zcXVhcmU8L3RleHQ+CgogIDwhLS0gdXBwZXIgY2xvc3VyZSAtLT4KICA8bGluZSB4MT0iMzAwIiB5MT0iMjQ1IiB4Mj0iMzAwIiB5Mj0iMzE5IiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz4KICA8bGluZSB4MT0iNTYwIiB5MT0iMjQ1IiB4Mj0iNTYwIiB5Mj0iMzEwIiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz4KICA8bGluZSB4MT0iODIwIiB5MT0iMjQ1IiB4Mj0iODIwIiB5Mj0iMzAxIiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz4KICA8dGV4dCB4PSI1NjAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIj5VcyAvIFVjIC8gVW4g4oCUIG9wZW5pbmcgaGVhZCB0byBjZWlsaW5nIGF0IHNvdXRoIC8gY2VudGVyIC8gbm9ydGg8L3RleHQ+CiAgPHRleHQgeD0iNTYwIiB5PSI3MzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJzbWFsbCI+SHMgLyBIYyAvIEhuID0gU0YgPSAwIHRvIGhlYWQgdW5kZXJzaWRlIGF0IHNvdXRoIC8gY2VudGVyIC8gbm9ydGguPC90ZXh0PgogIDx0ZXh0IHg9IjU2MCIgeT0iNzcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ic21hbGwiPk1lYXN1cmUgdG8gdGhlIHNhbWUgaWRlbnRpZmlhYmxlIGphbWIvaGVhZCBmYWNlcyBldmVyeSB0aW1lLiBSZWNvcmQgYW55IGJvd2VkIG9yIGRhbWFnZWQgZmFjZSBzZXBhcmF0ZWx5LjwvdGV4dD4KCiAgPCEtLSBQQU5FTCAyOiBwbGFuIC0tPgogIDxyZWN0IHg9IjExMTAiIHk9IjEyMCIgd2lkdGg9IjY0NSIgaGVpZ2h0PSI2OTAiIHJ4PSIxMiIgY2xhc3M9InBhbmVsIi8+CiAgPHRleHQgeD0iMTE0MCIgeT0iMTYwIiBjbGFzcz0iaCI+Mi4gQ2xvc2V0IHBsYW4g4oCUIGRlcHRoIGFuZCByZXR1cm5zPC90ZXh0PgogIDx0ZXh0IHg9IjEzNDAiIHk9IjIwOCIgY2xhc3M9InNtYWxsIj5CQUNLIFdBTEw8L3RleHQ+CiAgPHBhdGggZD0iTTExOTAgMjQwIEwxNjgwIDI0MCBMMTY4MCA2ODAgTDE1OTAgNjgwIEwxNTkwIDYyMCBMMTI4MCA2MjAgTDEyODAgNjgwIEwxMTkwIDY4MCBaIiBjbGFzcz0id2FsbCIvPgogIDxyZWN0IHg9IjEyODAiIHk9IjYyMCIgd2lkdGg9IjMxMCIgaGVpZ2h0PSI2MCIgZmlsbD0iI2ZjZmFmNCIgc3Ryb2tlPSIjMzQzMTJjIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIxNDM1IiB5PSI3MTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJzbWFsbCI+Uk9PTSAvIE9QRU5JTkc8L3RleHQ+CgogIDwhLS0gYmFjayB3aWR0aCAtLT4KICA8bGluZSB4MT0iMTE5MCIgeTE9IjI3NSIgeDI9IjE2ODAiIHkyPSIyNzUiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjE0MzUiIHk9IjI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIj5CVyDigJQgY2xlYXIgYmFjay13YWxsIHdpZHRoPC90ZXh0PgogIDwhLS0gZGVwdGhzIC0tPgogIDxsaW5lIHgxPSIxMjM1IiB5MT0iNjIwIiB4Mj0iMTIzNSIgeTI9IjI0MCIgY2xhc3M9ImRpbSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2JsdWUpIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+CiAgPHRleHQgeD0iMTIyMCIgeT0iNDM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ibGFiZWwiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxMjIwIDQzNSkiPkRzIOKAlCBzb3V0aCBkZXB0aDwvdGV4dD4KICA8bGluZSB4MT0iMTQzNSIgeTE9IjYyMCIgeDI9IjE0MzUiIHkyPSIyNDAiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjE0MjAiIHk9IjQzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMTQyMCA0MzUpIj5EYyDigJQgY2VudGVyIGRlcHRoPC90ZXh0PgogIDxsaW5lIHgxPSIxNjM1IiB5MT0iNjIwIiB4Mj0iMTYzNSIgeTI9IjI0MCIgY2xhc3M9ImRpbSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2JsdWUpIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+CiAgPHRleHQgeD0iMTY1MiIgeT0iNDM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ibGFiZWwiIHRyYW5zZm9ybT0icm90YXRlKDkwIDE2NTIgNDM1KSI+RG4g4oCUIG5vcnRoIGRlcHRoPC90ZXh0PgogIDwhLS0gcmV0dXJucyAtLT4KICA8bGluZSB4MT0iMTE5MCIgeTE9IjY1MCIgeDI9IjEyODAiIHkyPSI2NTAiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjEyMzUiIHk9IjY0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIj5SczwvdGV4dD4KICA8bGluZSB4MT0iMTU5MCIgeTE9IjY1MCIgeDI9IjE2ODAiIHkyPSI2NTAiIGNsYXNzPSJkaW0iIG1hcmtlci1zdGFydD0idXJsKCNibHVlKSIgbWFya2VyLWVuZD0idXJsKCNibHVlKSIvPgogIDx0ZXh0IHg9IjE2MzUiIHk9IjY0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImxhYmVsIj5SbjwvdGV4dD4KICA8dGV4dCB4PSIxNDM1IiB5PSI3NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJzbWFsbCI+UnMgLyBSbiDigJQgc291dGggYW5kIG5vcnRoIHJldHVybiB3aWR0aHM8L3RleHQ+CiAgPHRleHQgeD0iMTQzNSIgeT0iNzgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0idGlueSI+QWxzbyBub3RlIHRoZSBtYXhpbXVtIHdhbGwgYm93L2dhcCB1bmRlciBhIHN0cmFpZ2h0ZWRnZSBhdCBlYWNoIHJldHVybiBhbmQgYmFjayB3YWxsLjwvdGV4dD4KCiAgPCEtLSBQQU5FTCAzOiBzZXJ2aWNlIGNvb3JkaW5hdGVzIC0tPgogIDxyZWN0IHg9IjQ1IiB5PSI4MzUiIHdpZHRoPSIxNzEwIiBoZWlnaHQ9IjMxMCIgcng9IjEyIiBjbGFzcz0icGFuZWwiLz4KICA8dGV4dCB4PSI3NSIgeT0iODc3IiBjbGFzcz0iaCI+My4gRnJhbWluZyBhbmQgc2VydmljZXMg4oCUIGNvb3JkaW5hdGUgb25seSB3aGF0IGV4aXN0czwvdGV4dD4KICA8cmVjdCB4PSI4NSIgeT0iOTE1IiB3aWR0aD0iOTYwIiBoZWlnaHQ9IjE4NSIgZmlsbD0iI2ZjZmFmNCIgc3Ryb2tlPSIjNWQ1ODUwIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8bGluZSB4MT0iMTIwIiB5MT0iMTA2NSIgeDI9IjEwMTUiIHkyPSIxMDY1IiBjbGFzcz0iZGF0dW0iLz4KICA8dGV4dCB4PSIxNDUiIHk9IjEwNTAiIGNsYXNzPSJzbWFsbCI+WSA9IDAgYXQgU0YgPSAwPC90ZXh0PgogIDxsaW5lIHgxPSIxMjAiIHkxPSIxMDY1IiB4Mj0iMTIwIiB5Mj0iOTMwIiBjbGFzcz0iZGF0dW0iLz4KICA8dGV4dCB4PSIxMzAiIHk9Ijk0NyIgY2xhc3M9InNtYWxsIj5YID0gMCBhdCBzb3V0aCByb3VnaCBvcGVuaW5nIGVkZ2U8L3RleHQ+CiAgPGxpbmUgeDE9IjMwMCIgeTE9IjkyNSIgeDI9IjMwMCIgeTI9IjEwNjUiIGNsYXNzPSJzdHVkIi8+PHRleHQgeD0iMjgyIiB5PSI5MTAiIGNsYXNzPSJ0aW55Ij5zdHVkPC90ZXh0PgogIDxsaW5lIHgxPSI2NTAiIHkxPSI5MjUiIHgyPSI2NTAiIHkyPSIxMDY1IiBjbGFzcz0ic3R1ZCIvPjx0ZXh0IHg9IjYzMiIgeT0iOTEwIiBjbGFzcz0idGlueSI+c3R1ZDwvdGV4dD4KICA8cmVjdCB4PSI0MzAiIHk9Ijk5NSIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjU1IiByeD0iNiIgY2xhc3M9InNlcnZpY2UiLz48dGV4dCB4PSI0NjgiIHk9IjEwMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJ0aW55Ij5vdXRsZXQ8L3RleHQ+CiAgPHJlY3QgeD0iNzYwIiB5PSI5NDUiIHdpZHRoPSIxODAiIGhlaWdodD0iOTAiIHJ4PSI2IiBjbGFzcz0ibm9kcmlsbCIvPjx0ZXh0IHg9Ijg1MCIgeT0iOTkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ic21hbGwiPk5PLURSSUxMIC8gQ0FCTEU8L3RleHQ+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjEwODAiIHgyPSI0NjgiIHkyPSIxMDgwIiBjbGFzcz0iZGltIiBtYXJrZXItc3RhcnQ9InVybCgjYmx1ZSkiIG1hcmtlci1lbmQ9InVybCgjYmx1ZSkiLz48dGV4dCB4PSIyOTQiIHk9IjExMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJsYWJlbCI+WCDigJQgaG9yaXpvbnRhbCBjZW50ZXJsaW5lPC90ZXh0PgogIDxsaW5lIHgxPSI1MjAiIHkxPSIxMDY1IiB4Mj0iNTIwIiB5Mj0iMTAyMiIgY2xhc3M9ImRpbSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2JsdWUpIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+PHRleHQgeD0iNTM1IiB5PSIxMDQ3IiBjbGFzcz0ibGFiZWwiPlk8L3RleHQ+CgogIDxyZWN0IHg9IjEwODAiIHk9IjkwNSIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIyMDUiIHJ4PSI4IiBjbGFzcz0ib2siLz4KICA8dGV4dCB4PSIxMTEwIiB5PSI5NDIiIGNsYXNzPSJoIj5SZWNvcmQgZm9yIGVhY2ggaXRlbTwvdGV4dD4KICA8dGV4dCB4PSIxMTEwIiB5PSI5NzgiIGNsYXNzPSJ0Ij7igKIgc3R1ZHMvaGVhZGVyL2Jsb2NraW5nOiBjZW50ZXJsaW5lIGFuZCBjb25maWRlbmNlPC90ZXh0PgogIDx0ZXh0IHg9IjExMTAiIHk9IjEwMTIiIGNsYXNzPSJ0Ij7igKIgb3V0bGV0L3BsYXRlL2NhYmxlL0hWQUM6IFggYW5kIFkgY2VudGVybGluZXM8L3RleHQ+CiAgPHRleHQgeD0iMTExMCIgeT0iMTA0NiIgY2xhc3M9InQiPuKAoiBuby1kcmlsbCBjb3JyaWRvcjogWCBzdGFydC9lbmQgYW5kIFkgc3RhcnQvZW5kPC90ZXh0PgogIDx0ZXh0IHg9IjExMTAiIHk9IjEwODAiIGNsYXNzPSJ0Ij7igKIgcGhvdG8gSUQ7IG1hcmsgYW55dGhpbmcgdW5jZXJ0YWluIGFzIFVOS05PV048L3RleHQ+CgogIDx0ZXh0IHg9IjU1IiB5PSIxMTgyIiBjbGFzcz0idGlueSI+RVNTRU5USUFMIEZJRUxEIEFJRCDCtyBDVVJSRU5UIFNVUkZBQ0UgPSBTRiA9IDAgwrcgRlVUVVJFIEZMT09SIEYgPSAw4oCTMy80IGluIERPRVMgTk9UIEFMVEVSIFRIRVNFIFJPVUdIIE1FQVNVUkVNRU5UUyDCtyAyMDI2LTA4LTAyPC90ZXh0PgogIDx0ZXh0IHg9IjE3NDAiIHk9IjExODIiIHRleHQtYW5jaG9yPSJlbmQiIGNsYXNzPSJ0aW55Ij5OT1QgVE8gU0NBTEU8L3RleHQ+Cjwvc3ZnPgo=" alt="Simplified remaining closet field measurements diagram"></div>
+<p class="print-note">Measure to consistent, identified faces. Record actual south/center/north values rather than averages. The future floating floor range of 0–3/4 in does not alter these rough measurements.</p>
+<section class="worksheet">
+<h1>Simplified remaining closet field measurements</h1>
+<p><strong>Companion diagram:</strong> <code>Closet_Remaining_Field_Measurements_Simplified.svg</code><br />
+<strong>Datum:</strong> current exposed stable surface = <code>SF = 0</code><br />
+<strong>Date / recorder:</strong> <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>__</p>
+<p>No formal floor-elevation grid is required. Use consistent faces and record actual values without averaging.</p>
+<h2>1. Opening elevation</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Measurement</th>
+<th style="text-align: right;">Field value</th>
+<th>Face / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Wb</code></td>
+<td>Rough opening width at bottom</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Wm</code></td>
+<td>Rough opening width at midheight</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Wh</code></td>
+<td>Rough opening width at head</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Hs</code></td>
+<td><code>SF = 0</code> to head underside at south/left</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Hc</code></td>
+<td><code>SF = 0</code> to head underside at center</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Hn</code></td>
+<td><code>SF = 0</code> to head underside at north/right</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Q1</code></td>
+<td>Diagonal: south-bottom to north-head</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Q2</code></td>
+<td>Diagonal: north-bottom to south-head</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Us</code></td>
+<td>Opening head to ceiling at south/left</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Uc</code></td>
+<td>Opening head to ceiling at center</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Un</code></td>
+<td>Opening head to ceiling at north/right</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Damaged, bowed, or ambiguous jamb/head faces:</strong>  </p>
+<hr />
+<h2>2. Closet plan</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Measurement</th>
+<th style="text-align: right;">Field value</th>
+<th>Face / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BW</code></td>
+<td>Clear back-wall width between inside corners</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Ds</code></td>
+<td>Opening plane to back wall at south</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Dc</code></td>
+<td>Opening plane to back wall at center</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Dn</code></td>
+<td>Opening plane to back wall at north</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Rs</code></td>
+<td>South return width: side wall to south rough opening edge</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><code>Rn</code></td>
+<td>North return width: north rough opening edge to side wall</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>—</td>
+<td>Maximum gap/bow under straightedge at south return</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>—</td>
+<td>Maximum gap/bow under straightedge at back wall</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>—</td>
+<td>Maximum gap/bow under straightedge at north return</td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Framing, backing, services, and no-drill areas</h2>
+<p>Use <code>X = 0</code> at the <strong>south rough opening edge</strong> and <code>Y = 0</code> at <code>SF = 0</code>. These are survey coordinates; translate them to finished-liner coordinates later in F.1.1.</p>
+<table>
+<thead>
+<tr>
+<th>Item / ID</th>
+<th style="text-align: right;">X or X start–end</th>
+<th style="text-align: right;">Y or Y start–end</th>
+<th>Confidence / photo / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>South jamb framing</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>North jamb framing</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Head/header or blocking</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Back-wall stud 1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Back-wall stud 2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Back-wall stud 3</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Existing wall plate/opening 1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Existing wall plate/opening 2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Existing cable/path</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>HVAC / plumbing, if present</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>No-drill zone 1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>No-drill zone 2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Independent Module B backing candidate</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td>Independent Module D valance backing candidate</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Field rules</h2>
+<ul>
+<li>Opening and portal measurements: record to the nearest practical <code>1/16 in</code>.</li>
+<li>Rough wall, backing, and service coordinates: nearest practical <code>1/8 in</code> unless hardware requires tighter control.</li>
+<li>Measure from the same identified face each time.</li>
+<li>Do not infer a stud, header, cable route, or safe drilling zone from photographs alone.</li>
+<li>Mark uncertain concealed conditions as <code>UNKNOWN</code>; verify before drilling or closure.</li>
+<li>Module E remains non-load-bearing. Module B and D require independent backing.</li>
+<li>No fabrication release follows from this worksheet alone; reconcile A.7, B.4, D.2.1, E.1.5, and F.1.1.</li>
+</ul>
+</section>
+<h2>Optional escalation diagrams</h2>
+<p>Do not complete the full laser grid unless a local bearing problem is discovered during straightedge or module dry-fit checks.</p>
+<details>
+<summary>Optional: laser-line measurement method</summary>
+<div class="inside"><div class="diagram"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwMDAiIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuYmd7ZmlsbDojZjVmMWU4fS5wYW5lbHtmaWxsOiNmZmZkZjg7c3Ryb2tlOiMzZDM5MzM7c3Ryb2tlLXdpZHRoOjJ9LnRpdGxle2ZvbnQ6NzAwIDM2cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMyNTIzMWZ9LnN1Yntmb250OjIwcHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM1NTUwNDd9Lmh7Zm9udDo3MDAgMjRweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzI1MjMxZn0udHtmb250OjE5cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMzMDJkMjh9LnNtYWxse2ZvbnQ6MTZweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzRkNDk0Mn0udGlueXtmb250OjE0cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM0ZDQ5NDJ9Lmxhc2Vye3N0cm9rZTojZDcyNjNkO3N0cm9rZS13aWR0aDo1O3N0cm9rZS1kYXNoYXJyYXk6MTQgOH0ubWVhc3VyZXtzdHJva2U6IzE3NjlhYTtzdHJva2Utd2lkdGg6M30uZmxvb3J7ZmlsbDojZDFiNDhjO3N0cm9rZTojNWM0OTM2O3N0cm9rZS13aWR0aDozfS53YWxse2ZpbGw6I2ViZThkZjtzdHJva2U6IzZkNjg2MDtzdHJva2Utd2lkdGg6M30uZGF0dW17c3Ryb2tlOiM2ZjVkM2Y7c3Ryb2tlLXdpZHRoOjM7c3Ryb2tlLWRhc2hhcnJheTo4IDd9LmFycm93e2ZpbGw6IzE3NjlhYX0ubm90ZXtmaWxsOiNmN2ViYzY7c3Ryb2tlOiM4ZjcxMmU7c3Ryb2tlLXdpZHRoOjJ9Lm9re2ZpbGw6I2U1ZjFlNztzdHJva2U6IzQ2NmI0ZDtzdHJva2Utd2lkdGg6Mn0ud2FybntmaWxsOiNmOGU3ZTM7c3Ryb2tlOiNhMTRhM2Q7c3Ryb2tlLXdpZHRoOjJ9LmhpZ2h7ZmlsbDojMzY1ZjRifS5sb3d7ZmlsbDojOGE1YTMyfQogICAgPC9zdHlsZT4KICAgIDxtYXJrZXIgaWQ9ImFyciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI1IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBjbGFzcz0iYXJyb3ciLz48L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iMTAwMCIgY2xhc3M9ImJnIi8+CiAgPHRleHQgeD0iNjAiIHk9IjYyIiBjbGFzcz0idGl0bGUiPlNGID0gMCBsYXNlciBzdXJ2ZXkg4oCUIGhvdyB0byB0YWtlIHRoZSByZWFkaW5nczwvdGV4dD4KICA8dGV4dCB4PSI2MCIgeT0iOTYiIGNsYXNzPSJzdWIiPkZpeGVkIGNsb3NldCB3b3JrIGJlYXJzIG9uIHRoZSByZXRhaW5lZCB3b29kLXNoZWV0IHN1cmZhY2UuIEZ1dHVyZSBmbG9vcmluZyBGID0gMOKAkzMvNCBpbiBpcyBub3QgcGFydCBvZiB0aGlzIHN1cnZleS48L3RleHQ+CgogIDxyZWN0IHg9IjUwIiB5PSIxMjUiIHdpZHRoPSIxMDIwIiBoZWlnaHQ9IjYxMCIgcng9IjEyIiBjbGFzcz0icGFuZWwiLz4KICA8dGV4dCB4PSI4MCIgeT0iMTY4IiBjbGFzcz0iaCI+U2VjdGlvbiB0aHJvdWdoIHRoZSBjbG9zZXQgZmxvb3I8L3RleHQ+CiAgPHJlY3QgeD0iOTUiIHk9IjIwNSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjQzMCIgY2xhc3M9IndhbGwiLz4KICA8cmVjdCB4PSI5NDUiIHk9IjIwNSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjQzMCIgY2xhc3M9IndhbGwiLz4KICA8cGF0aCBkPSJNMTc1IDYzMCBMMzMwIDYyMiBMNDcwIDYyNiBMNjEwIDYwOCBMNzU1IDYxNiBMOTQ1IDYwMyBMOTQ1IDY5MCBMMTc1IDY5MCBaIiBjbGFzcz0iZmxvb3IiLz4KICA8dGV4dCB4PSI0MjUiIHk9IjY4MCIgY2xhc3M9InQiPnJldGFpbmVkIGZpcm0gd29vZC1zaGVldCBzdXJmYWNlIC8gcHJlc3VtZWQgc3ViZmxvb3I8L3RleHQ+CgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExNSAzMzApIj4KICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI5NSIgaGVpZ2h0PSI3OCIgcng9IjgiIGZpbGw9IiMzNTM1MzUiIHN0cm9rZT0iIzExMSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjM5IiByPSIxOCIgZmlsbD0iI2Q3MjYzZCIvPgogICAgPHRleHQgeD0iNDgiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InNtYWxsIj5sYXNlciBvbiBzdGFibGUgdHJpcG9kPC90ZXh0PgogIDwvZz4KICA8bGluZSB4MT0iMjEwIiB5MT0iMzY5IiB4Mj0iMTAwMCIgeTI9IjM2OSIgY2xhc3M9Imxhc2VyIi8+CiAgPHRleHQgeD0iNDU1IiB5PSIzNTAiIGNsYXNzPSJ0IiBmaWxsPSIjYjAxZTM0Ij5MUiDigJQgZml4ZWQgaG9yaXpvbnRhbCByZWZlcmVuY2UgbGluZTsgZG8gbm90IG1vdmUgbGFzZXI8L3RleHQ+CgogIDxnPgogICAgPGxpbmUgeDE9IjMxNSIgeTE9IjM2OSIgeDI9IjMxNSIgeTI9IjYyMiIgY2xhc3M9Im1lYXN1cmUiIG1hcmtlci1zdGFydD0idXJsKCNhcnIpIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjMyNyIgeT0iNTAwIiBjbGFzcz0idCI+ZOKCgTwvdGV4dD4KICAgIDxsaW5lIHgxPSI2MDAiIHkxPSIzNjkiIHgyPSI2MDAiIHkyPSI2MDgiIGNsYXNzPSJtZWFzdXJlIiBtYXJrZXItc3RhcnQ9InVybCgjYXJyKSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSI2MTIiIHk9IjQ5MiIgY2xhc3M9InQiPmTigoI8L3RleHQ+CiAgICA8bGluZSB4MT0iNzYwIiB5MT0iMzY5IiB4Mj0iNzYwIiB5Mj0iNjE2IiBjbGFzcz0ibWVhc3VyZSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2FycikiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iNzcyIiB5PSI0OTciIGNsYXNzPSJ0Ij5k4oKDPC90ZXh0PgogICAgPGxpbmUgeDE9IjkyNSIgeTE9IjM2OSIgeDI9IjkyNSIgeTI9IjYwNCIgY2xhc3M9Im1lYXN1cmUiIG1hcmtlci1zdGFydD0idXJsKCNhcnIpIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjkzNyIgeT0iNDkwIiBjbGFzcz0idCI+ZOKChDwvdGV4dD4KICA8L2c+CgogIDxjaXJjbGUgY3g9IjYwMCIgY3k9IjYwOCIgcj0iMTAiIGNsYXNzPSJoaWdoIi8+CiAgPHRleHQgeD0iNDgwIiB5PSI1ODAiIGNsYXNzPSJzbWFsbCI+c21hbGxlc3QgcmVhZGluZyA9IGhpZ2hlc3QgZmxvb3IgcG9pbnQ8L3RleHQ+CiAgPGxpbmUgeDE9IjU0MCIgeTE9IjU4NSIgeDI9IjU5MiIgeTI9IjYwNCIgY2xhc3M9ImRhdHVtIi8+CiAgPGxpbmUgeDE9IjE3NSIgeTE9IjYwOCIgeDI9Ijk0NSIgeTI9IjYwOCIgY2xhc3M9ImRhdHVtIi8+CiAgPHRleHQgeD0iMTg1IiB5PSI1OTgiIGNsYXNzPSJzbWFsbCI+cHJhY3RpY2FsIFNGID0gMCBwbGFuZSBhZnRlciByZXBhaXJzIGFyZSBhY2NlcHRlZDwvdGV4dD4KICA8dGV4dCB4PSI3MDUiIHk9IjY1MCIgY2xhc3M9InNtYWxsIj5sYXJnZXIgcmVhZGluZyA9IGxvd2VyIGZsb29yPC90ZXh0PgoKICA8cmVjdCB4PSIxMTEwIiB5PSIxMjUiIHdpZHRoPSI0NDAiIGhlaWdodD0iNjEwIiByeD0iMTIiIGNsYXNzPSJwYW5lbCIvPgogIDx0ZXh0IHg9IjExNDAiIHk9IjE3MCIgY2xhc3M9ImgiPkZpZWxkIG1ldGhvZDwvdGV4dD4KICA8dGV4dCB4PSIxMTQwIiB5PSIyMTUiIGNsYXNzPSJ0Ij4xLiBTZXQgdGhlIGxhc2VyIHdoZXJlIGl0IHNlZXMgZXZlcnkgcG9pbnQuPC90ZXh0PgogIDx0ZXh0IHg9IjExNDAiIHk9IjI1MCIgY2xhc3M9InQiPjIuIERvIG5vdCBtb3ZlIG9yIHJlLWxldmVsIGl0IG1pZC1zdXJ2ZXkuPC90ZXh0PgogIDx0ZXh0IHg9IjExNDAiIHk9IjI4NSIgY2xhc3M9InQiPjMuIEhvbGQgb25lIHJpZ2lkIHJ1bGUgdmVydGljYWxseS48L3RleHQ+CiAgPHRleHQgeD0iMTE0MCIgeT0iMzIwIiBjbGFzcz0idCI+NC4gUmVhZCBmcm9tIExSIGRvd24gdG8gdGhlIGZsb29yLjwvdGV4dD4KICA8dGV4dCB4PSIxMTQwIiB5PSIzNTUiIGNsYXNzPSJ0Ij41LiBSZWNvcmQgdG8gbmVhcmVzdCBwcmFjdGljYWwgMS8xNiBpbi48L3RleHQ+CiAgPHRleHQgeD0iMTE0MCIgeT0iMzkwIiBjbGFzcz0idCI+Ni4gUmVwZWF0IHRoZSBmaXJzdCBwb2ludCBhdCB0aGUgZW5kLjwvdGV4dD4KCiAgPHJlY3QgeD0iMTEzNSIgeT0iNDI1IiB3aWR0aD0iMzkwIiBoZWlnaHQ9IjEyMCIgcng9IjgiIGNsYXNzPSJvayIvPgogIDx0ZXh0IHg9IjExNTUiIHk9IjQ1OCIgY2xhc3M9ImgiPkludGVycHJldGF0aW9uPC90ZXh0PgogIDx0ZXh0IHg9IjExNTUiIHk9IjQ5MyIgY2xhc3M9InQiPmRtaW4gPSBoaWdoZXN0IGFjY2VwdGVkIGZsb29yIHBvaW50PC90ZXh0PgogIDx0ZXh0IHg9IjExNTUiIHk9IjUyNSIgY2xhc3M9InQiPmxvY2FsIGxvdyBhbW91bnQgPSBkaSDiiJIgZG1pbjwvdGV4dD4KCiAgPHJlY3QgeD0iMTEzNSIgeT0iNTcwIiB3aWR0aD0iMzkwIiBoZWlnaHQ9IjEzNSIgcng9IjgiIGNsYXNzPSJ3YXJuIi8+CiAgPHRleHQgeD0iMTE1NSIgeT0iNjAzIiBjbGFzcz0iaCI+RG8gbm90PC90ZXh0PgogIDx0ZXh0IHg9IjExNTUiIHk9IjYzNyIgY2xhc3M9InQiPuKAoiBtZWFzdXJlIHRvIGZ1dHVyZSBmbG9vcmluZzwvdGV4dD4KICA8dGV4dCB4PSIxMTU1IiB5PSI2NjgiIGNsYXNzPSJ0Ij7igKIgdXNlIGxvb3NlIGRlYnJpcyBhcyBhIGJlYXJpbmcgcG9pbnQ8L3RleHQ+CiAgPHRleHQgeD0iMTE1NSIgeT0iNjk5IiBjbGFzcz0idCI+4oCiIGxvb2sgaW50byB0aGUgbGFzZXIgYmVhbTwvdGV4dD4KCiAgPHJlY3QgeD0iNTAiIHk9Ijc3MCIgd2lkdGg9IjE1MDAiIGhlaWdodD0iMTcwIiByeD0iMTIiIGNsYXNzPSJub3RlIi8+CiAgPHRleHQgeD0iODAiIHk9IjgxMiIgY2xhc3M9ImgiPldoYXQgU0YgPSAwIG1lYW5zPC90ZXh0PgogIDx0ZXh0IHg9IjgwIiB5PSI4NTAiIGNsYXNzPSJ0Ij5TRiA9IDAgaXMgYSBob3Jpem9udGFsIGNvbnN0cnVjdGlvbiBwbGFuZSB0aHJvdWdoIHRoZSBoaWdoZXN0IGFjY2VwdGVkIHJldGFpbmVkIGJlYXJpbmcgcG9pbnTigJRub3QgYSBjbGFpbSB0aGF0IHRoZSBlbnRpcmUgZmxvb3IgaXMgbGV2ZWwuPC90ZXh0PgogIDx0ZXh0IHg9IjgwIiB5PSI4ODUiIGNsYXNzPSJ0Ij5Mb3dlciBsb2NhdGlvbnMgcmVjZWl2ZSBwZXJtYW5lbnQsIGZpeGVkIHBhY2tlcnMvc2hpbXMgb3Igc2NyaWJlZCBiYXNlcyBhZnRlciB0aGUgc3VydmV5LiBGbG9hdGluZyBmbG9vcmluZyBpcyBuZXZlciBhIHNoaW0gb3Igc3VwcG9ydC48L3RleHQ+CiAgPHRleHQgeD0iODAiIHk9IjkyMCIgY2xhc3M9InNtYWxsIj5JZiByZXBhaXIgY2hhbmdlcyB0aGUgaGlnaGVzdCBwb2ludCwgcmVwZWF0IHRoZSByZWFkaW5ncyBiZWZvcmUgcmVsZWFzaW5nIGZpeGVkLXBhcnQgaGVpZ2h0cy48L3RleHQ+CiAgPHRleHQgeD0iMTQyNSIgeT0iOTY4IiB0ZXh0LWFuY2hvcj0iZW5kIiBjbGFzcz0idGlueSI+RklFTEQgQUlEIMK3IE5PVCBUTyBTQ0FMRSDCtyAyMDI2LTA4LTAyPC90ZXh0Pgo8L3N2Zz4K" alt="Optional SF zero laser measurement method"></div></div>
+</details>
+<details>
+<summary>Optional: full laser measurement-point plan</summary>
+<div class="inside"><div class="diagram"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwMDAiIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuYmd7ZmlsbDojZjVmMWU4fS5wYW5lbHtmaWxsOiNmZmZkZjg7c3Ryb2tlOiMzZDM5MzM7c3Ryb2tlLXdpZHRoOjJ9LnRpdGxle2ZvbnQ6NzAwIDM2cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMyNTIzMWZ9LnN1Yntmb250OjIwcHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM1NTUwNDd9Lmh7Zm9udDo3MDAgMjRweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzI1MjMxZn0udHtmb250OjE5cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMzMDJkMjh9LnNtYWxse2ZvbnQ6MTZweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzRkNDk0Mn0udGlueXtmb250OjE0cHggQXJpYWwsc2Fucy1zZXJpZjtmaWxsOiM0ZDQ5NDJ9LmR6b25le2ZpbGw6I2M1OWI3MjtzdHJva2U6IzVkNDkzNztzdHJva2Utd2lkdGg6M30uZXpvbmV7ZmlsbDojZDljM2EyO3N0cm9rZTojNWQ0OTM3O3N0cm9rZS13aWR0aDozfS5hem9uZXtmaWxsOiNhODc4NTQ7c3Ryb2tlOiM1ZDQ5Mzc7c3Ryb2tlLXdpZHRoOjN9LnBvcnRhbHtzdHJva2U6IzM3NWQ3YTtzdHJva2Utd2lkdGg6MTJ9LnJvd3tzdHJva2U6IzgxN2E3MDtzdHJva2Utd2lkdGg6MjtzdHJva2UtZGFzaGFycmF5OjggN30ucG9pbnR7ZmlsbDojZmZmO3N0cm9rZTojMTc2OWFhO3N0cm9rZS13aWR0aDo0fS5mcG9pbnR7ZmlsbDojZTZmMGY3O3N0cm9rZTojMzc1ZDdhO3N0cm9rZS13aWR0aDo0fS5wdGV4dHtmb250OjcwMCAxNHB4IEFyaWFsLHNhbnMtc2VyaWY7ZmlsbDojMTc2OWFhfS5mcHRleHR7Zm9udDo3MDAgMTNweCBBcmlhbCxzYW5zLXNlcmlmO2ZpbGw6IzI3NDY1ZX0ubm90ZXtmaWxsOiNmN2ViYzY7c3Ryb2tlOiM4ZjcxMmU7c3Ryb2tlLXdpZHRoOjJ9Lndhcm57ZmlsbDojZjhlN2UzO3N0cm9rZTojYTE0YTNkO3N0cm9rZS13aWR0aDoyfS5hcnJvd3tzdHJva2U6IzMwMmQyODtzdHJva2Utd2lkdGg6MztmaWxsOm5vbmV9LnNlYW17c3Ryb2tlOiM4ZjcxMmU7c3Ryb2tlLXdpZHRoOjM7c3Ryb2tlLWRhc2hhcnJheToxMCA2fQogICAgPC9zdHlsZT4KICAgIDxtYXJrZXIgaWQ9ImFyciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI4IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzMwMmQyOCIvPjwvbWFya2VyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIiBjbGFzcz0iYmciLz4KICA8dGV4dCB4PSI2MCIgeT0iNjIiIGNsYXNzPSJ0aXRsZSI+U0YgPSAwIGxhc2VyIHN1cnZleSDigJQgd2hlcmUgdG8gbWVhc3VyZTwvdGV4dD4KICA8dGV4dCB4PSI2MCIgeT0iOTYiIGNsYXNzPSJzdWIiPk5vbWluYWwgY2xvc2V0IHBsYW4gb25seS4gU291dGggaXMgbGVmdDsgbm9ydGggaXMgcmlnaHQ7IGJhY2sgd2FsbCBpcyBhYm92ZTsgcm9vbS9vcGVuaW5nIGlzIGJlbG93LiBEbyBub3Qgc2NhbGUgdGhpcyBzaGVldC48L3RleHQ+CgogIDxyZWN0IHg9IjUwIiB5PSIxMjUiIHdpZHRoPSIxMTIwIiBoZWlnaHQ9Ijc0NSIgcng9IjEyIiBjbGFzcz0icGFuZWwiLz4KICA8dGV4dCB4PSI4NSIgeT0iMTcwIiBjbGFzcz0iaCI+VGhyZWUgZGVwdGggcm93cyBhY3Jvc3MgZXZlcnkgZml4ZWQgYmVhcmluZyB6b25lPC90ZXh0PgoKICA8IS0tIHBsYW4gLS0+CiAgPHRleHQgeD0iNTQ1IiB5PSIyMDUiIGNsYXNzPSJ0Ij5CQUNLIFdBTEw8L3RleHQ+CiAgPHJlY3QgeD0iMTUwIiB5PSIyMjUiIHdpZHRoPSIzOTAiIGhlaWdodD0iNDgwIiBjbGFzcz0iZHpvbmUiLz4KICA8cmVjdCB4PSI1NDAiIHk9IjIyNSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjQ4MCIgY2xhc3M9ImV6b25lIi8+CiAgPHJlY3QgeD0iNjIwIiB5PSIyMjUiIHdpZHRoPSI0OTAiIGhlaWdodD0iNDgwIiBjbGFzcz0iYXpvbmUiLz4KICA8bGluZSB4MT0iMTM1IiB5MT0iMjE1IiB4Mj0iMTM1IiB5Mj0iNzE1IiBjbGFzcz0icG9ydGFsIi8+CiAgPGxpbmUgeDE9IjExMjUiIHkxPSIyMTUiIHgyPSIxMTI1IiB5Mj0iNzE1IiBjbGFzcz0icG9ydGFsIi8+CgogIDx0ZXh0IHg9IjMyMCIgeT0iMjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0iaCI+TU9EVUxFIEQgWk9ORTwvdGV4dD4KICA8dGV4dCB4PSI1ODAiIHk9IjI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImgiPkU8L3RleHQ+CiAgPHRleHQgeD0iODY1IiB5PSIyNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJoIj5NT0RVTEUgQSBaT05FPC90ZXh0PgogIDx0ZXh0IHg9IjEwOCIgeT0iNDcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ic21hbGwiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxMDggNDcwKSI+RiBTT1VUSCBTSURFIExJTkVSIC8gUEFDS0VSPC90ZXh0PgogIDx0ZXh0IHg9IjExNjUiIHk9IjQ3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InNtYWxsIiB0cmFuc2Zvcm09InJvdGF0ZSg5MCAxMTY1IDQ3MCkiPkYgTk9SVEggU0lERSBMSU5FUiAvIFBBQ0tFUjwvdGV4dD4KCiAgPGxpbmUgeDE9IjE1MCIgeTE9IjMxNSIgeDI9IjExMTAiIHkyPSIzMTUiIGNsYXNzPSJyb3ciLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iNDcwIiB4Mj0iMTExMCIgeTI9IjQ3MCIgY2xhc3M9InJvdyIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSI2MjUiIHgyPSIxMTEwIiB5Mj0iNjI1IiBjbGFzcz0icm93Ii8+CiAgPHRleHQgeD0iMTU1IiB5PSIzMDUiIGNsYXNzPSJzbWFsbCI+QkFDSyBST1c8L3RleHQ+CiAgPHRleHQgeD0iMTU1IiB5PSI0NjAiIGNsYXNzPSJzbWFsbCI+TUlEIFJPVzwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjYxNSIgY2xhc3M9InNtYWxsIj5GUk9OVCBST1c8L3RleHQ+CgogIDwhLS0gRCBwb2ludHMgLS0+CiAgPGc+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSIzMTUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSIyODUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDE8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI0NTUiIGN5PSIzMTUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI0NTUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDI8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSI0NzAiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSIyODUiIHk9IjQ3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDc8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI0NTUiIGN5PSI0NzAiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI0NTUiIHk9IjQ3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDg8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSI2MjUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSIyODUiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMTM8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI0NTUiIGN5PSI2MjUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI0NTUiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMTQ8L3RleHQ+CiAgPC9nPgogIDwhLS0gRSBwb2ludHMgLS0+CiAgPGc+CiAgICA8Y2lyY2xlIGN4PSI1ODAiIGN5PSIzMTUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI1ODAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDM8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI1ODAiIGN5PSI0NzAiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI1ODAiIHk9IjQ3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDk8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI1ODAiIGN5PSI2MjUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI1ODAiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMTU8L3RleHQ+CiAgPC9nPgogIDwhLS0gQSBwb2ludHMgLS0+CiAgPGc+CiAgICA8Y2lyY2xlIGN4PSI3MTAiIGN5PSIzMTUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI3MTAiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDQ8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSI4NTUiIGN5PSIzMTUiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSI4NTUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMDU8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxMDMwIiBjeT0iMzE1IiByPSIyMiIgY2xhc3M9InBvaW50Ii8+PHRleHQgeD0iMTAzMCIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0icHRleHQiPlAwNjwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjcxMCIgY3k9IjQ3MCIgcj0iMjIiIGNsYXNzPSJwb2ludCIvPjx0ZXh0IHg9IjcxMCIgeT0iNDc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0icHRleHQiPlAxMDwvdGV4dD4KICAgIDxjaXJjbGUgY3g9Ijg1NSIgY3k9IjQ3MCIgcj0iMjIiIGNsYXNzPSJwb2ludCIvPjx0ZXh0IHg9Ijg1NSIgeT0iNDc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0icHRleHQiPlAxMTwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjEwMzAiIGN5PSI0NzAiIHI9IjIyIiBjbGFzcz0icG9pbnQiLz48dGV4dCB4PSIxMDMwIiB5PSI0NzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJwdGV4dCI+UDEyPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iNzEwIiBjeT0iNjI1IiByPSIyMiIgY2xhc3M9InBvaW50Ii8+PHRleHQgeD0iNzEwIiB5PSI2MzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJwdGV4dCI+UDE2PC90ZXh0PgogICAgPGNpcmNsZSBjeD0iODU1IiBjeT0iNjI1IiByPSIyMiIgY2xhc3M9InBvaW50Ii8+PHRleHQgeD0iODU1IiB5PSI2MzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJwdGV4dCI+UDE3PC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTAzMCIgY3k9IjYyNSIgcj0iMjIiIGNsYXNzPSJwb2ludCIvPjx0ZXh0IHg9IjEwMzAiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InB0ZXh0Ij5QMTg8L3RleHQ+CiAgPC9nPgogIDwhLS0gRiBwb2ludHMgLS0+CiAgPGNpcmNsZSBjeD0iMTM1IiBjeT0iMzE1IiByPSIyMCIgY2xhc3M9ImZwb2ludCIvPjx0ZXh0IHg9IjEzNSIgeT0iMzIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0iZnB0ZXh0Ij5GUy1CPC90ZXh0PgogIDxjaXJjbGUgY3g9IjEzNSIgY3k9IjYyNSIgcj0iMjAiIGNsYXNzPSJmcG9pbnQiLz48dGV4dCB4PSIxMzUiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImZwdGV4dCI+RlMtRjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxMTI1IiBjeT0iMzE1IiByPSIyMCIgY2xhc3M9ImZwb2ludCIvPjx0ZXh0IHg9IjExMjUiIHk9IjMyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImZwdGV4dCI+Rk4tQjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxMTI1IiBjeT0iNjI1IiByPSIyMCIgY2xhc3M9ImZwb2ludCIvPjx0ZXh0IHg9IjExMjUiIHk9IjYzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9ImZwdGV4dCI+Rk4tRjwvdGV4dD4KCiAgPGxpbmUgeDE9IjE1MCIgeTE9IjcyNSIgeDI9IjExMTAiIHkyPSI3MjUiIGNsYXNzPSJhcnJvdyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHRleHQgeD0iNjI1IiB5PSI3NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJ0Ij5ST09NIC8gT1BFTklORyBTSURFIOKAlCBmcm9udCByb3cgYWxpZ25zIHdpdGggZml4ZWQgZnJvbnQgYmVhcmluZyBhbmQgcG9ydGFsIHpvbmVzPC90ZXh0PgogIDxsaW5lIHgxPSI1OCIgeTE9IjcwNSIgeDI9IjU4IiB5Mj0iMjI1IiBjbGFzcz0iYXJyb3ciIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDx0ZXh0IHg9IjMwIiB5PSI0NzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJ0aW55IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMzAgNDcwKSI+REVQVEggVE9XQVJEIEJBQ0sgV0FMTDwvdGV4dD4KCiAgPHBhdGggZD0iTTM5NSAyMjUgTDM5NSA3MDUiIGNsYXNzPSJzZWFtIi8+CiAgPHRleHQgeD0iNDA1IiB5PSI2OTAiIGNsYXNzPSJ0aW55Ij5leGFtcGxlIHNlYW06IGFkZCBhbiBYLXBvaW50IG9uIGVhY2ggc2lkZSBpZiBhY3R1YWwgc2VhbSBkaWZmZXJzPC90ZXh0PgoKICA8cmVjdCB4PSIxMjAwIiB5PSIxMjUiIHdpZHRoPSIzNTAiIGhlaWdodD0iNzQ1IiByeD0iMTIiIGNsYXNzPSJwYW5lbCIvPgogIDx0ZXh0IHg9IjEyMzAiIHk9IjE3MCIgY2xhc3M9ImgiPlJlY29yZCBhdCBlYWNoIHBvaW50PC90ZXh0PgogIDx0ZXh0IHg9IjEyMzAiIHk9IjIxNSIgY2xhc3M9InQiPuKAoiBwb2ludCBJRDwvdGV4dD4KICA8dGV4dCB4PSIxMjMwIiB5PSIyNTAiIGNsYXNzPSJ0Ij7igKIgTFItdG8tZmxvb3IgcmVhZGluZyBkaTwvdGV4dD4KICA8dGV4dCB4PSIxMjMwIiB5PSIyODUiIGNsYXNzPSJ0Ij7igKIgc3VyZmFjZS9zZWFtIG5vdGU8L3RleHQ+CiAgPHRleHQgeD0iMTIzMCIgeT0iMzIwIiBjbGFzcz0idCI+4oCiIHBob3RvIGlmIGlycmVndWxhcjwvdGV4dD4KCiAgPHJlY3QgeD0iMTIyNSIgeT0iMzU1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE1MCIgcng9IjgiIGNsYXNzPSJub3RlIi8+CiAgPHRleHQgeD0iMTI0NSIgeT0iMzg4IiBjbGFzcz0iaCI+QWRkIGV4dHJhIFgtcG9pbnRzPC90ZXh0PgogIDx0ZXh0IHg9IjEyNDUiIHk9IjQyMyIgY2xhc3M9InNtYWxsIj5NZWFzdXJlIGJvdGggc2lkZXMgb2YgZXZlcnk6PC90ZXh0PgogIDx0ZXh0IHg9IjEyNDUiIHk9IjQ1MiIgY2xhc3M9InNtYWxsIj7igKIgcmFpc2VkIG9yIG1vdmluZyBzZWFtPC90ZXh0PgogIDx0ZXh0IHg9IjEyNDUiIHk9IjQ4MCIgY2xhc3M9InNtYWxsIj7igKIgcGF0Y2gsIGhvbGUsIG9yIGxvdyBzcG90PC90ZXh0PgoKICA8cmVjdCB4PSIxMjI1IiB5PSI1MzUiIHdpZHRoPSIzMDAiIGhlaWdodD0iMTkwIiByeD0iOCIgY2xhc3M9Indhcm4iLz4KICA8dGV4dCB4PSIxMjQ1IiB5PSI1NzAiIGNsYXNzPSJoIj5JbXBvcnRhbnQ8L3RleHQ+CiAgPHRleHQgeD0iMTI0NSIgeT0iNjA1IiBjbGFzcz0ic21hbGwiPlRoZSBkaWFncmFtIGxvY2F0ZXMgcmVhZGluZ3M7PC90ZXh0PgogIDx0ZXh0IHg9IjEyNDUiIHk9IjYzMiIgY2xhc3M9InNtYWxsIj5pdCBkb2VzIG5vdCByZWxlYXNlIG1vZHVsZSBjdXRzLjwvdGV4dD4KICA8dGV4dCB4PSIxMjQ1IiB5PSI2NjciIGNsYXNzPSJzbWFsbCI+RG8gbm90IGF2ZXJhZ2UgYXdheSBhIGhpZ2ggcG9pbnQuPC90ZXh0PgogIDx0ZXh0IHg9IjEyNDUiIHk9IjY5NyIgY2xhc3M9InNtYWxsIj5EbyBub3QgbWVhc3VyZSB0byBjYXJwZXQgb3I8L3RleHQ+CiAgPHRleHQgeD0iMTI0NSIgeT0iNzIyIiBjbGFzcz0ic21hbGwiPmZ1dHVyZSBmbG9hdGluZyBmbG9vcmluZy48L3RleHQ+CgogIDx0ZXh0IHg9IjEyMzAiIHk9Ijc3NSIgY2xhc3M9InNtYWxsIj5SZXBlYXQgdGhlIGZpcnN0IHBvaW50IGFmdGVyIFAxODwvdGV4dD4KICA8dGV4dCB4PSIxMjMwIiB5PSI4MDIiIGNsYXNzPSJzbWFsbCI+dG8gY29uZmlybSB0aGUgbGFzZXIgZGlkIG5vdCBtb3ZlLjwvdGV4dD4KICA8dGV4dCB4PSIxMjMwIiB5PSI4MzkiIGNsYXNzPSJ0aW55Ij5EL0UvQSB3aWR0aHMgc2hvd24gb25seSBhczwvdGV4dD4KICA8dGV4dCB4PSIxMjMwIiB5PSI4NjEiIGNsYXNzPSJ0aW55Ij5ub21pbmFsIGNvbXBvc2l0aW9uIHpvbmVzLjwvdGV4dD4KCiAgPHJlY3QgeD0iNTAiIHk9IjkwMCIgd2lkdGg9IjE1MDAiIGhlaWdodD0iNjIiIHJ4PSIxMCIgY2xhc3M9Im5vdGUiLz4KICA8dGV4dCB4PSI3NSIgeT0iOTM4IiBjbGFzcz0idCI+VXNlIHRoZSBjb21wYW5pb24gd29ya3NoZWV0LiBMb3dlc3QgcmVhZGluZyA9IGhpZ2hlc3QgcG9pbnQuIExvY2FsIGxvdyBhbW91bnQgYXQgYW55IHBvaW50ID0gdGhhdCByZWFkaW5nIOKIkiBsb3dlc3QgcmVhZGluZy48L3RleHQ+CiAgPHRleHQgeD0iMTUxNSIgeT0iOTgyIiB0ZXh0LWFuY2hvcj0iZW5kIiBjbGFzcz0idGlueSI+RklFTEQgQUlEIMK3IE5PVCBUTyBTQ0FMRSDCtyAyMDI2LTA4LTAyPC90ZXh0Pgo8L3N2Zz4K" alt="Optional SF zero laser measurement point plan"></div></div>
+</details>
+<footer class="provenance" data-inro-provenance data-source-agent="Hermes Agent" data-generated-at="2026-08-02T20:02:52-07:00" data-document-key="office-closet-field-survey">
+Generated by Hermes Agent for Inro on 2026-08-02T20:02:52-07:00. Worktree: /home/fred/.openclaw/workspace/office-remodel. Inputs: simplified field worksheet and three validated SVG field diagrams. Document Key: office-closet-field-survey. Revision Summary: Initial field-survey package.
+</footer>
+</div>
+</main>
+</body>
+</html>

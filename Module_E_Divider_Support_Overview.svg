@@ -45,7 +45,7 @@
   <!-- labels -->
   <text x="102" y="118" class="s">front / room</text>
   <text x="665" y="118" class="s">back wall</text>
-  <text x="96" y="350" class="s" transform="rotate(-90 96 350)">3 1/2 in rift-oak tokobashira</text>
+  <text x="514" y="350" class="s" transform="rotate(-90 514 350)">3 1/2 in western red cedar tokobashira</text>
   <text x="716" y="360" class="s" transform="rotate(-90 716 360)">1 1/2 × 2 in solid rear stile</text>
   <text x="390" y="151" class="s">1 1/2 in-square top rail</text>
   <text x="375" y="551" class="s">1 1/2 in-square bottom shoe</text>

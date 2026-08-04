@@ -30,7 +30,7 @@
 | Wall plane, north-wall scribe, and floor level |  |  |
 
 - [ ] Full-size cabinet-envelope insertion/removal test passes through the dry-fit Module E/F geometry without binding at E, the future north liner/nosing, or the north wall.
-- [ ] Installation sequence records A before final Module F closure/liner work.
+- [ ] Installation sequence records A before final Module F liner/nosing work.
 - [ ] Removable/scribed north closure strategy is recorded and remains installable after the body is positioned.
 
 ## 2. Module E interface and floor

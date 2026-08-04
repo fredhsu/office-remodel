@@ -4,7 +4,11 @@ This is the master document, release, and supersession index. It prevents supers
 
 **Owner datum decision:** fixed closet elevations and bearing use the current exposed subfloor. Future floating flooring is deferred, may be `0–3/4 in` thick, terminates independently around fixed work, and reduces eventual above-finished-floor clear/visible heights; it is not added to fixed part heights.
 
-**Field status:** owner confirms carpet, pad, tack strips, shelf, rods, trim, closet doors, and door tracks removed. Demolition removal is complete; exposed-condition photography, substrate identification/assessment, dimensional survey, and backing/service mapping remain pending.
+**Field status:** owner confirms carpet, pad, tack strips, shelf, rods, trim, closet doors, and door tracks removed; the exposed floor has been cleaned and vacuumed. No cross-section is visible without destructive investigation. The second-floor wood-sheet surface is firm, does not squeak, and is reported mostly flat and even. Accept the current exposed surface as `SF = 0` for dimensional coordination, with exact layer count, thickness, and structural classification unverified. A formal floor-elevation grid is waived; check each fixed base/packer assembly for stable bearing during dry-fit and use permanent fixed shims, packers, or scribed bases for ordinary local variation. Demolition removal, initial photography, cleaning, preliminary substrate assessment, datum establishment, and the opening/room dimensional survey are complete. Opening jambs and head have continuous visible framing; no significant wall bow/gap, HVAC, or plumbing was observed. Service/backing mapping remains **partial/HOLD**: a power outlet and Ethernet jack are located, but their concealed cable routes/no-drill envelopes and back-wall framing for Modules B/D remain unverified/deferred.
+
+**Optional floor-survey escalation aids:** `field-survey/Closet_SF0_Laser_Measurement_Method.svg`, `field-survey/Closet_SF0_Laser_Measurement_Point_Plan.svg`, and `field-survey/Closet_SF0_Laser_Survey_Worksheet.md`. The owner reports the retained surface is mostly flat and even, so no separate laser survey is required. Use a simplified straightedge/level and rocking check during module dry-fit; use the full laser grid only if a raised seam, meaningful depression, or unstable bearing is discovered. These are non-scalable measurement aids, not fabrication-release drawings.
+
+**Active simplified field sheet:** `field-survey/Closet_Remaining_Field_Measurements_Simplified.svg` and `field-survey/Closet_Remaining_Field_Measurements_Worksheet.md` govern the remaining opening, return/depth, wall-plane, framing, service, and no-drill survey. They use the current surface as `SF = 0` and do not require a floor-elevation grid.
 
 ## Project release matrix
 
@@ -14,10 +18,10 @@ This is the master document, release, and supersession index. It prevents supers
 | Whole closet | `Closet_Build_Spec_v1_22.md` / v1.34; `Closet_Cut_List_v1_26.md` / v1.38 | Composition and sequence coordinated | Every applicable module release below |
 | A | `Module_A_Jibukuro_Revised_Plan_Cut_List_A6.md` / A.7 | HOLD final field-fit fabrication | `Module_A_Field_Verification_and_Installation_Record_A7.md` |
 | B | `Module_B_Chigaidana_Build_Doc_B3.md` / B.4 | HOLD support ordering/fabrication and mortises | `Module_B_Support_Release_and_Mockup_Record_B4.md` |
-| C | Parent build spec / omitted | No cabinet; mandatory F closure only | F.1.1 closure release; no C fabrication |
+| C | Parent build spec / omitted | No cabinet; upper closet area remains open and painted | No C fabrication |
 | D | `tokonoma_shop_packet/Module_D_Tokonoma_Shop_Spec_D2.md` / D.2.1 | HOLD final platform/base/retainer/valance cuts | `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` |
 | E | `Module_E_Divider_Tokobashira_Shop_Spec_E1.md` / E.1.5 | Conventional non-load-bearing divider; ordinary field release | `Module_E_Field_Verification_and_Installation_Record_E1_5.md` |
-| F | `Module_F_Painted_Opening_Portal_Spec_F1.md` / F.1.1 | HOLD final liner/nosing/closure/extension cuts | `Module_F_Field_Verification_and_Installation_Record_F1_1.md`; owner `EX` selection |
+| F | `Module_F_Painted_Opening_Portal_Spec_F1.md` / F.1.2 | HOLD final liner/nosing cuts; upper area is open/painted and `EX = none` | `Module_F_Field_Verification_and_Installation_Record_F1_1.md` |
 
 ## Precedence by information type
 
@@ -101,12 +105,12 @@ Superseded/non-governing Module E drawings:
 
 ## Module F
 
-- `Module_F_Painted_Opening_Portal_Spec_F1.md` — governing stable filename; internal revision F.1.1 for the paint-grade liner, solid-poplar nosing, closure, color transitions, floor/baseboard termination, and optional upper-post treatment.
-- `Module_F_Field_Verification_and_Installation_Record_F1_1.md` — required opening/liner derivation, substrate/backing, closure/service, finish, optional-extension, pre-cut release, installation, and acceptance record.
-- `Module_F_Design_Review_F1_1.md` — current issue disposition, governing hierarchy, corrected defects, and remaining field holds.
-- `Module_F_Portal_Overview.svg` — governing F.1.1 room-side elevation and portal-depth concept; establishes the casing-free painted frame and optional decorative oak continuation.
-- `Module_F_Portal_Edge_Details.svg` — governing F.1.1 finish details for the outer edge, head-liner datum, optional hollow extension, and fixed-subfloor/floating-floor/baseboard termination. Final dimensions remain FV.
-- `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` — governing F.1.1 coordinate framework for closure framing/backing, independent D valance and optional extension backing, E/B keep-outs, protected low-voltage routing, no-drill zones, and pre-closure photographs.
+- `Module_F_Painted_Opening_Portal_Spec_F1.md` — governing stable filename; internal revision F.1.2 for the paint-grade liner, solid-poplar nosing, open painted upper closet decision, and floor/baseboard termination.
+- `Module_F_Field_Verification_and_Installation_Record_F1_1.md` — required portal field/pre-cut/install/acceptance record; records the owner-selected open upper area and `EX = none`.
+- `Module_F_Design_Review_F1_1.md` — historical F.1.1 review; F.1.2 owner decision supersedes its closure/extension conclusions.
+- `Module_F_Portal_Overview.svg` — governing F.1.2 room-side elevation and portal-depth concept; establishes the casing-free painted frame and open painted upper closet area.
+- `Module_F_Portal_Edge_Details.svg` — governing F.1.2 finish details for the outer edge, head-liner datum, and fixed-subfloor/floating-floor/baseboard termination. Final dimensions remain FV.
+- `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` — **SUPERSEDED / DO NOT BUILD**; replaced by the open-upper-area decision. Independent D/B backing and services remain separately verified.
 
 ## Room-level coordination references
 

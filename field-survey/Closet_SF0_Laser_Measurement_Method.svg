@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.panel{fill:#fffdf8;stroke:#3d3933;stroke-width:2}.title{font:700 36px Arial,sans-serif;fill:#25231f}.sub{font:20px Arial,sans-serif;fill:#555047}.h{font:700 24px Arial,sans-serif;fill:#25231f}.t{font:19px Arial,sans-serif;fill:#302d28}.small{font:16px Arial,sans-serif;fill:#4d4942}.tiny{font:14px Arial,sans-serif;fill:#4d4942}.laser{stroke:#d7263d;stroke-width:5;stroke-dasharray:14 8}.measure{stroke:#1769aa;stroke-width:3}.floor{fill:#d1b48c;stroke:#5c4936;stroke-width:3}.wall{fill:#ebe8df;stroke:#6d6860;stroke-width:3}.datum{stroke:#6f5d3f;stroke-width:3;stroke-dasharray:8 7}.arrow{fill:#1769aa}.note{fill:#f7ebc6;stroke:#8f712e;stroke-width:2}.ok{fill:#e5f1e7;stroke:#466b4d;stroke-width:2}.warn{fill:#f8e7e3;stroke:#a14a3d;stroke-width:2}.high{fill:#365f4b}.low{fill:#8a5a32}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+  </defs>
+  <rect width="1600" height="1000" class="bg"/>
+  <text x="60" y="62" class="title">SF = 0 laser survey — how to take the readings</text>
+  <text x="60" y="96" class="sub">Fixed closet work bears on the retained wood-sheet surface. Future flooring F = 0–3/4 in is not part of this survey.</text>
+
+  <rect x="50" y="125" width="1020" height="610" rx="12" class="panel"/>
+  <text x="80" y="168" class="h">Section through the closet floor</text>
+  <rect x="95" y="205" width="80" height="430" class="wall"/>
+  <rect x="945" y="205" width="80" height="430" class="wall"/>
+  <path d="M175 630 L330 622 L470 626 L610 608 L755 616 L945 603 L945 690 L175 690 Z" class="floor"/>
+  <text x="425" y="680" class="t">retained firm wood-sheet surface / presumed subfloor</text>
+
+  <g transform="translate(115 330)">
+    <rect x="0" y="0" width="95" height="78" rx="8" fill="#353535" stroke="#111" stroke-width="2"/>
+    <circle cx="48" cy="39" r="18" fill="#d7263d"/>
+    <text x="48" y="103" text-anchor="middle" class="small">laser on stable tripod</text>
+  </g>
+  <line x1="210" y1="369" x2="1000" y2="369" class="laser"/>
+  <text x="455" y="350" class="t" fill="#b01e34">LR — fixed horizontal reference line; do not move laser</text>
+
+  <g>
+    <line x1="315" y1="369" x2="315" y2="622" class="measure" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="327" y="500" class="t">d₁</text>
+    <line x1="600" y1="369" x2="600" y2="608" class="measure" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="612" y="492" class="t">d₂</text>
+    <line x1="760" y1="369" x2="760" y2="616" class="measure" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="772" y="497" class="t">d₃</text>
+    <line x1="925" y1="369" x2="925" y2="604" class="measure" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <text x="937" y="490" class="t">d₄</text>
+  </g>
+
+  <circle cx="600" cy="608" r="10" class="high"/>
+  <text x="480" y="580" class="small">smallest reading = highest floor point</text>
+  <line x1="540" y1="585" x2="592" y2="604" class="datum"/>
+  <line x1="175" y1="608" x2="945" y2="608" class="datum"/>
+  <text x="185" y="598" class="small">practical SF = 0 plane after repairs are accepted</text>
+  <text x="705" y="650" class="small">larger reading = lower floor</text>
+
+  <rect x="1110" y="125" width="440" height="610" rx="12" class="panel"/>
+  <text x="1140" y="170" class="h">Field method</text>
+  <text x="1140" y="215" class="t">1. Set the laser where it sees every point.</text>
+  <text x="1140" y="250" class="t">2. Do not move or re-level it mid-survey.</text>
+  <text x="1140" y="285" class="t">3. Hold one rigid rule vertically.</text>
+  <text x="1140" y="320" class="t">4. Read from LR down to the floor.</text>
+  <text x="1140" y="355" class="t">5. Record to nearest practical 1/16 in.</text>
+  <text x="1140" y="390" class="t">6. Repeat the first point at the end.</text>
+
+  <rect x="1135" y="425" width="390" height="120" rx="8" class="ok"/>
+  <text x="1155" y="458" class="h">Interpretation</text>
+  <text x="1155" y="493" class="t">dmin = highest accepted floor point</text>
+  <text x="1155" y="525" class="t">local low amount = di − dmin</text>
+
+  <rect x="1135" y="570" width="390" height="135" rx="8" class="warn"/>
+  <text x="1155" y="603" class="h">Do not</text>
+  <text x="1155" y="637" class="t">• measure to future flooring</text>
+  <text x="1155" y="668" class="t">• use loose debris as a bearing point</text>
+  <text x="1155" y="699" class="t">• look into the laser beam</text>
+
+  <rect x="50" y="770" width="1500" height="170" rx="12" class="note"/>
+  <text x="80" y="812" class="h">What SF = 0 means</text>
+  <text x="80" y="850" class="t">SF = 0 is a horizontal construction plane through the highest accepted retained bearing point—not a claim that the entire floor is level.</text>
+  <text x="80" y="885" class="t">Lower locations receive permanent, fixed packers/shims or scribed bases after the survey. Floating flooring is never a shim or support.</text>
+  <text x="80" y="920" class="small">If repair changes the highest point, repeat the readings before releasing fixed-part heights.</text>
+  <text x="1425" y="968" text-anchor="end" class="tiny">FIELD AID · NOT TO SCALE · 2026-08-02</text>
+</svg>

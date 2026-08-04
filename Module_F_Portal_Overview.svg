@@ -9,8 +9,8 @@
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4f5e67"/></marker>
   </defs>
   <rect width="1200" height="820" fill="#fff"/>
-  <text x="45" y="42" class="title">Module F F.1.1 - painted opening portal and upper closure</text>
-  <text x="45" y="68" class="s">Governing finish concept. Final geometry requires the F.1.1 field record; optional extension shown as EX = hollow.</text>
+  <text x="45" y="42" class="title">Module F F.1.2 - painted opening portal</text>
+  <text x="45" y="68" class="s">Governing finish concept. Upper closet area remains open and painted; EX = none. Final portal geometry requires the F.1.1 field record.</text>
   <text x="45" y="108" class="h">A. Room-side elevation</text>
   <rect x="60" y="130" width="720" height="570" class="wall"/>
   <rect x="140" y="250" width="560" height="400" class="void"/>
@@ -24,14 +24,14 @@
   <rect x="355" y="252" width="343" height="398" class="portal"/>
   <rect x="142" y="626" width="185" height="24" class="walnut"/>
   <rect x="355" y="520" width="343" height="130" class="walnut"/>
-  <rect x="327" y="130" width="28" height="116" class="oaklight" stroke-dasharray="6 4"/>
+  <!-- EX = none: no upper oak-post extension -->
   <rect x="327" y="246" width="28" height="6" class="reveal"/>
   <rect x="327" y="126" width="28" height="4" class="reveal"/>
   <text x="234" y="430" text-anchor="middle" class="h light">TOKONOMA</text>
   <text x="526" y="400" text-anchor="middle" class="h">TOKO-WAKI</text>
   <text x="526" y="587" text-anchor="middle" class="h light">JIBUKURO</text>
-  <text x="420" y="178" class="t">Ballet White upper closure</text><line x1="418" y1="184" x2="357" y2="184" class="thin"/>
-  <text x="246" y="158" text-anchor="end" class="s">optional EX = hollow</text><line x1="252" y1="154" x2="325" y2="154" class="thin"/>
+  <text x="420" y="178" class="t">open upper closet wall / ceiling — paint existing surfaces</text><line x1="418" y1="184" x2="357" y2="184" class="thin"/>
+  <text x="246" y="158" text-anchor="end" class="s">EX = none; no post extension</text><line x1="252" y1="154" x2="325" y2="154" class="thin"/>
   <text x="236" y="235" text-anchor="end" class="s">1/16-1/8 in transition reveal</text><line x1="242" y1="232" x2="325" y2="249" class="thin"/>
   <text x="390" y="232" class="s">split head/nosing stops clear of E</text>
   <text x="105" y="416" text-anchor="middle" class="s" transform="rotate(-90 105 416)">Ballet White poplar nosing</text>

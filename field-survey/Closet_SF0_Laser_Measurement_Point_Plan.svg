@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.panel{fill:#fffdf8;stroke:#3d3933;stroke-width:2}.title{font:700 36px Arial,sans-serif;fill:#25231f}.sub{font:20px Arial,sans-serif;fill:#555047}.h{font:700 24px Arial,sans-serif;fill:#25231f}.t{font:19px Arial,sans-serif;fill:#302d28}.small{font:16px Arial,sans-serif;fill:#4d4942}.tiny{font:14px Arial,sans-serif;fill:#4d4942}.dzone{fill:#c59b72;stroke:#5d4937;stroke-width:3}.ezone{fill:#d9c3a2;stroke:#5d4937;stroke-width:3}.azone{fill:#a87854;stroke:#5d4937;stroke-width:3}.portal{stroke:#375d7a;stroke-width:12}.row{stroke:#817a70;stroke-width:2;stroke-dasharray:8 7}.point{fill:#fff;stroke:#1769aa;stroke-width:4}.fpoint{fill:#e6f0f7;stroke:#375d7a;stroke-width:4}.ptext{font:700 14px Arial,sans-serif;fill:#1769aa}.fptext{font:700 13px Arial,sans-serif;fill:#27465e}.note{fill:#f7ebc6;stroke:#8f712e;stroke-width:2}.warn{fill:#f8e7e3;stroke:#a14a3d;stroke-width:2}.arrow{stroke:#302d28;stroke-width:3;fill:none}.seam{stroke:#8f712e;stroke-width:3;stroke-dasharray:10 6}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#302d28"/></marker>
+  </defs>
+  <rect width="1600" height="1000" class="bg"/>
+  <text x="60" y="62" class="title">SF = 0 laser survey — where to measure</text>
+  <text x="60" y="96" class="sub">Nominal closet plan only. South is left; north is right; back wall is above; room/opening is below. Do not scale this sheet.</text>
+
+  <rect x="50" y="125" width="1120" height="745" rx="12" class="panel"/>
+  <text x="85" y="170" class="h">Three depth rows across every fixed bearing zone</text>
+
+  <!-- plan -->
+  <text x="545" y="205" class="t">BACK WALL</text>
+  <rect x="150" y="225" width="390" height="480" class="dzone"/>
+  <rect x="540" y="225" width="80" height="480" class="ezone"/>
+  <rect x="620" y="225" width="490" height="480" class="azone"/>
+  <line x1="135" y1="215" x2="135" y2="715" class="portal"/>
+  <line x1="1125" y1="215" x2="1125" y2="715" class="portal"/>
+
+  <text x="320" y="260" text-anchor="middle" class="h">MODULE D ZONE</text>
+  <text x="580" y="260" text-anchor="middle" class="h">E</text>
+  <text x="865" y="260" text-anchor="middle" class="h">MODULE A ZONE</text>
+  <text x="108" y="470" text-anchor="middle" class="small" transform="rotate(-90 108 470)">F SOUTH SIDE LINER / PACKER</text>
+  <text x="1165" y="470" text-anchor="middle" class="small" transform="rotate(90 1165 470)">F NORTH SIDE LINER / PACKER</text>
+
+  <line x1="150" y1="315" x2="1110" y2="315" class="row"/>
+  <line x1="150" y1="470" x2="1110" y2="470" class="row"/>
+  <line x1="150" y1="625" x2="1110" y2="625" class="row"/>
+  <text x="155" y="305" class="small">BACK ROW</text>
+  <text x="155" y="460" class="small">MID ROW</text>
+  <text x="155" y="615" class="small">FRONT ROW</text>
+
+  <!-- D points -->
+  <g>
+    <circle cx="285" cy="315" r="22" class="point"/><text x="285" y="320" text-anchor="middle" class="ptext">P01</text>
+    <circle cx="455" cy="315" r="22" class="point"/><text x="455" y="320" text-anchor="middle" class="ptext">P02</text>
+    <circle cx="285" cy="470" r="22" class="point"/><text x="285" y="475" text-anchor="middle" class="ptext">P07</text>
+    <circle cx="455" cy="470" r="22" class="point"/><text x="455" y="475" text-anchor="middle" class="ptext">P08</text>
+    <circle cx="285" cy="625" r="22" class="point"/><text x="285" y="630" text-anchor="middle" class="ptext">P13</text>
+    <circle cx="455" cy="625" r="22" class="point"/><text x="455" y="630" text-anchor="middle" class="ptext">P14</text>
+  </g>
+  <!-- E points -->
+  <g>
+    <circle cx="580" cy="315" r="22" class="point"/><text x="580" y="320" text-anchor="middle" class="ptext">P03</text>
+    <circle cx="580" cy="470" r="22" class="point"/><text x="580" y="475" text-anchor="middle" class="ptext">P09</text>
+    <circle cx="580" cy="625" r="22" class="point"/><text x="580" y="630" text-anchor="middle" class="ptext">P15</text>
+  </g>
+  <!-- A points -->
+  <g>
+    <circle cx="710" cy="315" r="22" class="point"/><text x="710" y="320" text-anchor="middle" class="ptext">P04</text>
+    <circle cx="855" cy="315" r="22" class="point"/><text x="855" y="320" text-anchor="middle" class="ptext">P05</text>
+    <circle cx="1030" cy="315" r="22" class="point"/><text x="1030" y="320" text-anchor="middle" class="ptext">P06</text>
+    <circle cx="710" cy="470" r="22" class="point"/><text x="710" y="475" text-anchor="middle" class="ptext">P10</text>
+    <circle cx="855" cy="470" r="22" class="point"/><text x="855" y="475" text-anchor="middle" class="ptext">P11</text>
+    <circle cx="1030" cy="470" r="22" class="point"/><text x="1030" y="475" text-anchor="middle" class="ptext">P12</text>
+    <circle cx="710" cy="625" r="22" class="point"/><text x="710" y="630" text-anchor="middle" class="ptext">P16</text>
+    <circle cx="855" cy="625" r="22" class="point"/><text x="855" y="630" text-anchor="middle" class="ptext">P17</text>
+    <circle cx="1030" cy="625" r="22" class="point"/><text x="1030" y="630" text-anchor="middle" class="ptext">P18</text>
+  </g>
+  <!-- F points -->
+  <circle cx="135" cy="315" r="20" class="fpoint"/><text x="135" y="320" text-anchor="middle" class="fptext">FS-B</text>
+  <circle cx="135" cy="625" r="20" class="fpoint"/><text x="135" y="630" text-anchor="middle" class="fptext">FS-F</text>
+  <circle cx="1125" cy="315" r="20" class="fpoint"/><text x="1125" y="320" text-anchor="middle" class="fptext">FN-B</text>
+  <circle cx="1125" cy="625" r="20" class="fpoint"/><text x="1125" y="630" text-anchor="middle" class="fptext">FN-F</text>
+
+  <line x1="150" y1="725" x2="1110" y2="725" class="arrow" marker-end="url(#arr)"/>
+  <text x="625" y="755" text-anchor="middle" class="t">ROOM / OPENING SIDE — front row aligns with fixed front bearing and portal zones</text>
+  <line x1="58" y1="705" x2="58" y2="225" class="arrow" marker-end="url(#arr)"/>
+  <text x="30" y="470" text-anchor="middle" class="tiny" transform="rotate(-90 30 470)">DEPTH TOWARD BACK WALL</text>
+
+  <path d="M395 225 L395 705" class="seam"/>
+  <text x="405" y="690" class="tiny">example seam: add an X-point on each side if actual seam differs</text>
+
+  <rect x="1200" y="125" width="350" height="745" rx="12" class="panel"/>
+  <text x="1230" y="170" class="h">Record at each point</text>
+  <text x="1230" y="215" class="t">• point ID</text>
+  <text x="1230" y="250" class="t">• LR-to-floor reading di</text>
+  <text x="1230" y="285" class="t">• surface/seam note</text>
+  <text x="1230" y="320" class="t">• photo if irregular</text>
+
+  <rect x="1225" y="355" width="300" height="150" rx="8" class="note"/>
+  <text x="1245" y="388" class="h">Add extra X-points</text>
+  <text x="1245" y="423" class="small">Measure both sides of every:</text>
+  <text x="1245" y="452" class="small">• raised or moving seam</text>
+  <text x="1245" y="480" class="small">• patch, hole, or low spot</text>
+
+  <rect x="1225" y="535" width="300" height="190" rx="8" class="warn"/>
+  <text x="1245" y="570" class="h">Important</text>
+  <text x="1245" y="605" class="small">The diagram locates readings;</text>
+  <text x="1245" y="632" class="small">it does not release module cuts.</text>
+  <text x="1245" y="667" class="small">Do not average away a high point.</text>
+  <text x="1245" y="697" class="small">Do not measure to carpet or</text>
+  <text x="1245" y="722" class="small">future floating flooring.</text>
+
+  <text x="1230" y="775" class="small">Repeat the first point after P18</text>
+  <text x="1230" y="802" class="small">to confirm the laser did not move.</text>
+  <text x="1230" y="839" class="tiny">D/E/A widths shown only as</text>
+  <text x="1230" y="861" class="tiny">nominal composition zones.</text>
+
+  <rect x="50" y="900" width="1500" height="62" rx="10" class="note"/>
+  <text x="75" y="938" class="t">Use the companion worksheet. Lowest reading = highest point. Local low amount at any point = that reading − lowest reading.</text>
+  <text x="1515" y="982" text-anchor="end" class="tiny">FIELD AID · NOT TO SCALE · 2026-08-02</text>
+</svg>

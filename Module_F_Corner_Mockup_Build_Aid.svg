@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Module F portal corner mockup build aid</title>
+  <desc id="desc">Non-permanent full-scale mockup instructions for the south opening jamb: cut coupons, temporary setup at the 80 inch head datum, section showing plywood liner, packer and poplar nosing, and recording checklist.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f0e7}.panel{fill:#fffdf8;stroke:#403a33;stroke-width:2}.title{font:700 38px Arial,sans-serif;fill:#29251f}.sub{font:20px Arial,sans-serif;fill:#5d564d}.h{font:700 25px Arial,sans-serif;fill:#2c2822}.t{font:18px Arial,sans-serif;fill:#373129}.s{font:16px Arial,sans-serif;fill:#575047}.tiny{font:14px Arial,sans-serif;fill:#575047}.wall{fill:#e8e2d8;stroke:#5d574e;stroke-width:3}.frame{fill:#cdbfae;stroke:#584e43;stroke-width:3}.ply{fill:#f7e7bd;stroke:#735a2b;stroke-width:3}.pop{fill:#d3b17b;stroke:#644926;stroke-width:3}.pack{fill:#d8e4eb;stroke:#436477;stroke-width:3}.void{fill:#fffdf8;stroke:#403a33;stroke-width:3}.floor{fill:#b9aea0;stroke:#574c42;stroke-width:3}.dim{fill:none;stroke:#386d9a;stroke-width:3}.datum{fill:none;stroke:#a43e31;stroke-width:3;stroke-dasharray:10 7}.safe{fill:#e7f1e5;stroke:#50734d;stroke-width:2}.hold{fill:#fae5df;stroke:#a64736;stroke-width:3}.cut{fill:#edf3f5;stroke:#45697a;stroke-width:2}.tape{fill:#f6dd55;stroke:#a38716;stroke-width:2}.leader{fill:none;stroke:#61594e;stroke-width:2}.label{font:700 16px Arial,sans-serif;fill:#386d9a}.red{font:700 17px Arial,sans-serif;fill:#9b382a}.green{font:700 17px Arial,sans-serif;fill:#41693f}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#386d9a"/></marker>
+  </defs>
+  <rect width="1800" height="1200" class="bg"/>
+  <text x="55" y="58" class="title">Module F — south portal corner mockup</text>
+  <text x="55" y="92" class="sub">Full-scale, removable test only · use offcuts · no final cuts, wall fasteners, or closure work</text>
+
+  <!-- 1 Cut pieces -->
+  <rect x="45" y="125" width="560" height="505" rx="12" class="panel"/>
+  <text x="75" y="167" class="h">1. Cut the test pieces</text>
+  <text x="75" y="198" class="s">Use the full measured return depth: 25 in.</text>
+  <rect x="85" y="235" width="240" height="150" class="cut"/>
+  <text x="205" y="288" text-anchor="middle" class="h">Side liner coupon</text>
+  <text x="205" y="316" text-anchor="middle" class="t">25 in deep × 18 in tall</text>
+  <text x="205" y="345" text-anchor="middle" class="s">Make one in 1/2 in plywood</text>
+  <text x="205" y="368" text-anchor="middle" class="s">and one in 3/4 in plywood</text>
+  <rect x="355" y="235" width="170" height="150" class="cut"/>
+  <text x="440" y="288" text-anchor="middle" class="h">Head coupon</text>
+  <text x="440" y="316" text-anchor="middle" class="t">25 in deep × 12 in long</text>
+  <text x="440" y="345" text-anchor="middle" class="s">same thickness as</text>
+  <text x="440" y="368" text-anchor="middle" class="s">preferred side coupon</text>
+  <rect x="85" y="430" width="350" height="70" class="pop"/>
+  <text x="260" y="458" text-anchor="middle" class="h">Poplar nosing</text>
+  <text x="260" y="483" text-anchor="middle" class="t">3/4 × 1 1/2 × about 18 in</text>
+  <rect x="85" y="525" width="125" height="48" class="pack"/><rect x="225" y="525" width="125" height="48" class="pack"/><rect x="365" y="525" width="125" height="48" class="pack"/>
+  <text x="147" y="556" text-anchor="middle" class="s">1/8 in packer</text><text x="287" y="556" text-anchor="middle" class="s">1/4 in packer</text><text x="427" y="556" text-anchor="middle" class="s">1/2 in packer</text>
+  <text x="85" y="610" class="tiny">Flat plywood packers only. Do not use a stack of loose tapered shims.</text>
+
+  <!-- 2 elevation -->
+  <rect x="630" y="125" width="740" height="505" rx="12" class="panel"/>
+  <text x="660" y="167" class="h">2. Test at the south opening jamb</text>
+  <text x="660" y="198" class="s">Make the head sample prove the proposed finished datum—not the rough opening.</text>
+  <rect x="735" y="250" width="110" height="270" class="frame"/>
+  <rect x="845" y="250" width="310" height="270" class="void"/>
+  <rect x="1155" y="250" width="110" height="270" class="frame"/>
+  <rect x="700" y="520" width="610" height="42" class="floor"/>
+  <text x="710" y="590" class="s">current exposed floor = SF = 0</text>
+  <rect x="845" y="250" width="310" height="28" class="ply"/>
+  <rect x="845" y="278" width="310" height="20" class="pop"/>
+  <text x="1000" y="270" text-anchor="middle" class="tiny">rough south head ≈ 81 in</text>
+  <line x1="675" y1="307" x2="1295" y2="307" class="datum"/>
+  <rect x="670" y="292" width="110" height="28" class="tape"/>
+  <text x="725" y="312" text-anchor="middle" class="tiny">tape line</text>
+  <text x="1285" y="301" text-anchor="end" class="red">H0 mockup line = 80 in</text>
+  <line x1="650" y1="520" x2="650" y2="307" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="635" y="420" class="label" transform="rotate(-90 635 420)">80 in from SF = 0</text>
+  <rect x="760" y="320" width="26" height="175" class="ply"/>
+  <rect x="734" y="320" width="26" height="175" class="pop"/>
+  <text x="710" y="350" class="tiny" transform="rotate(-90 710 350)">poplar front edge</text>
+  <text x="895" y="348" class="t">Butt head coupon into the full-height side coupon.</text>
+  <text x="895" y="376" class="t">The poplar caps the plywood edge; it must not hang below it.</text>
+  <text x="895" y="412" class="s">Use clamps or a removable brace to hold samples.</text>
+  <text x="895" y="436" class="s">No nails, screws, or brads into the opening/wall for this test.</text>
+  <line x1="760" y1="307" x2="845" y2="307" class="leader"/>
+  <text x="790" y="296" class="tiny">temporary 1 in build-down at south</text>
+
+  <!-- 3 section -->
+  <rect x="1395" y="125" width="360" height="505" rx="12" class="panel"/>
+  <text x="1425" y="167" class="h">3. Side section</text>
+  <text x="1425" y="195" class="s">Check the thin painted shadow.</text>
+  <rect x="1430" y="260" width="125" height="54" class="wall"/>
+  <rect x="1555" y="235" width="30" height="25" class="pop"/>
+  <rect x="1570" y="260" width="22" height="220" class="ply"/>
+  <rect x="1592" y="260" width="48" height="220" class="pack"/>
+  <rect x="1640" y="260" width="72" height="220" class="frame"/>
+  <line x1="1530" y1="235" x2="1530" y2="260" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="1435" y="228" class="label">P ≈ 1/8 in proud</text>
+  <text x="1428" y="350" class="s">existing drywall</text><line x1="1515" y1="346" x2="1547" y2="295" class="leader"/>
+  <text x="1428" y="396" class="s">3/4 × 1 1/2 poplar</text><line x1="1515" y1="392" x2="1568" y2="270" class="leader"/>
+  <text x="1428" y="444" class="s">1/2 or 3/4 plywood liner</text><line x1="1515" y1="440" x2="1580" y2="390" class="leader"/>
+  <text x="1428" y="492" class="s">flat continuous packer</text><line x1="1515" y1="488" x2="1615" y2="410" class="leader"/>
+  <line x1="1570" y1="515" x2="1712" y2="515" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="1641" y="544" text-anchor="middle" class="label">25 in return depth</text>
+  <text x="1428" y="584" class="tiny">Ease poplar only 1/32–1/16 in. No molding profile.</text>
+
+  <!-- 4 checks -->
+  <rect x="45" y="660" width="1710" height="485" rx="12" class="panel"/>
+  <text x="75" y="705" class="h">4. Observe, photograph, and decide — still no final-cut release</text>
+  <rect x="75" y="735" width="790" height="350" rx="10" class="safe"/>
+  <text x="105" y="775" class="green">Pass/fail checks</text>
+  <text x="105" y="815" class="t">□ Which liner thickness looks solid without consuming too much opening?</text>
+  <text x="105" y="852" class="t">□ Is the liner plumb/straight with packers at top, middle, and bottom?</text>
+  <text x="105" y="889" class="t">□ Does the 1 1/2 in poplar face read as a precise shadow, not casing?</text>
+  <text x="105" y="926" class="t">□ Is the nosing projection uniform at about 1/8 in?</text>
+  <text x="105" y="963" class="t">□ Does the head/side butt joint close cleanly at the 80 in datum?</text>
+  <text x="105" y="1000" class="t">□ Does EX = none look resolved under daylight and room lighting?</text>
+  <text x="105" y="1047" class="s">Photograph: room view · side projection · head/side corner · down the 25 in return.</text>
+
+  <rect x="900" y="735" width="825" height="350" rx="10" class="hold"/>
+  <text x="930" y="775" class="red">Do not do these things during the mockup</text>
+  <text x="930" y="815" class="t">✕ Do not use wall screws, nails, brads, or adhesive.</text>
+  <text x="930" y="852" class="t">✕ Do not install any upper closure, backing, face panel, or oak extension.</text>
+  <text x="930" y="889" class="t">✕ Do not fasten to Module E or treat the portal as structural.</text>
+  <text x="930" y="926" class="t">✕ Do not work around the outlet/Ethernet locations or assume cable routes.</text>
+  <text x="930" y="963" class="t">✕ Do not translate mockup sizes into final part lengths.</text>
+  <text x="930" y="1010" class="s">After the test, record TL, packer thicknesses, actual projection P,</text>
+  <text x="930" y="1035" class="s">Record TL, packer totals, P, the 80 in head observation, photos, and the open-upper confirmation in F.1.1.</text>
+
+  <text x="55" y="1180" class="tiny">MODULE F F.1.1 · BUILD AID ONLY · SOUTH JAMB MOCKUP · NOT TO SCALE · FINAL CUTS/FASTENERS/BACKING REMAIN HOLD</text>
+</svg>

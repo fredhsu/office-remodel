@@ -44,7 +44,7 @@
 <path d="M520 900H552V942H590V990H566V960H520Z" class="steel"/><path d="M845 900H877V942H915V990H891V960H845Z" class="steel"/><path d="M1130 900H1162V942H1200V990H1176V960H1130Z" class="steel"/>
 <path d="M552 935V1008 M877 935V1008 M1162 935V1008" class="thin"/>
 <!-- labels -->
-<text x="286" y="690" class="tag" transform="rotate(-90 286 690)">E-P01 · 3 1/2 in SQ RIFT-OAK TOKOBASHIRA</text>
+<text x="286" y="690" class="tag" transform="rotate(-90 286 690)">E-P01 · 3 1/2 in SQ WESTERN RED CEDAR TOKOBASHIRA</text>
 <text x="1290" y="710" class="tag" transform="rotate(-90 1290 710)">E-F01 · 1 1/2 × 2 PLANNING-MIN. REAR STILE</text>
 <text x="650" y="379" class="tag">E-F02 · 1 1/2 in SQ TOP RAIL</text>
 <text x="650" y="947" class="tag">E-F03 · 1 1/2 in SQ BOTTOM SHOE</text>

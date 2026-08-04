@@ -166,9 +166,9 @@ Default shelf depth is 14 in for a lighter visual proportion, positioned toward 
 
 Deleted: visible-bay rear cleats, full-length 57 1/2 in shelving, 25 in shelf depth, continuous book-load stiffener, return-line vertical post, and default Module B valance.
 
-## 4. Module C — omitted
+## 4. Module C — omitted / upper area left open
 
-No carcass, tracks, doors, back, or hardware are purchased or cut. Frame the upper recess and finish it flush with the room wall in BW in accordance with Module F. Do not add an incidental dust panel or storage shelf. A removable panel is permitted only where a verified service item requires deliberate concealed access; it must be backed, finish-matched, and identified in the field record.
+No carcass, tracks, doors, back, hardware, framing, backing, or face panel is purchased or cut for the higher open closet area. Existing exposed walls/ceiling are prepared and painted Ballet White. This is not a new storage cavity or a Module F closure.
 
 ## 5. Module D — split tokonoma platform
 
@@ -215,8 +215,8 @@ Complete `Module_E_Field_Verification_and_Installation_Record_E1_5.md` before fi
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
-| E-PB01 | Tokobashira lamination blanks | OS 8/4 | Oversize for post section × Hp FV | 2 | Match grain; glue-plane end sketch required |
-| E-P01 | Completed tokobashira | Laminated OS | About 3 1/2 square × Hp FV | 1 | Non-load-bearing architectural post; concealed positional connections |
+|| E-PB01 | Tokobashira lamination blanks | WRC 8/4 | Oversize for post section × Hp FV | 2 | Match grain; glue-plane end sketch required |
+|| E-P01 | Completed tokobashira | Laminated WRC | About 3 1/2 square × Hp FV | 1 | Non-load-bearing architectural post; concealed positional connections |
 | E-D01 | Divider panel | Void-free paint-grade plywood | TP × depth/height FV | 1 | Nonstructural; AP/BW; size from finished coupon and dry frame |
 | E-F01 | Concealed rear stile | Solid FS | Planning min. 1 1/2 × 2 × Hp FV | 1 | Panel seating/anti-bow only; no shelf reaction or continuous retainer |
 | E-F02 | Top rail | FS | 1 1/2 square × LTR FV | 1 | Installable end joints; offset rabbet + BW retainer |
@@ -232,9 +232,9 @@ Complete `Module_E_Field_Verification_and_Installation_Record_E1_5.md` before fi
 | E-C01 | Four frame-corner joints | Concealed screws/connectors or simple joinery | FV | 4 | Select one installable detail |
 | E-PG01 | Optional visible pegs | Oak/bamboo | FV | as needed | Decorative or simple joinery pins only |
 
-## 7. Module F — painted portal and upper closure (F.1.1)
+## 7. Module F — painted portal only (F.1.2)
 
-Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through pre-cut release before final dimensions. `F-P01`, `F-P02`, `F-P03S`, `F-P03N`, `F-P04`, and `F-P05` form finish-only side/head liner and nosing segments; they carry no reaction from Modules A, B, D, or E.
+Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through portal pre-cut release before final dimensions. `F-P01`, `F-P02`, `F-P03S`, `F-P03N`, `F-P04`, and `F-P05` form finish-only side/head liner and nosing segments; they carry no reaction from Modules A, B, D, or E. The upper closet area is open and painted; no F closure or extension parts apply.
 
 | ID | Part | Material | Finished size | Qty | Notes |
 |---|---|---|---:|---:|---|
@@ -245,15 +245,9 @@ Complete `Module_F_Field_Verification_and_Installation_Record_F1_1.md` through p
 | F-P04 | Side poplar nosing | Clear poplar | `NT × NW × HS` FV | 2 | Shop-glue/pin where practical; BW; 1/32–1/16 eased edges |
 | F-P05 | Split head poplar nosing | Clear poplar | `NT × NW × LHS/LHN` FV | 2 | South/north segments cap liner edges; stop clear of E; not below liner |
 | F-S01 | Solid liner packers | PP/hardwood | FV | set | Continuous/closely spaced; no loose stacked shims |
-| F-C01 | Upper-closure framing/blocking | Dry straight 1x3 or wider | FV | set | Head, ceiling, sides, liner zones, and independent D-valance/extension backing zones |
-| F-C02 | Upper-closure anchor backing | PP | 3/4 × FV | set | Release coordinates on F backing/service map; extension and D valance remain independent |
-| F-C03 | Upper-closure face | PP | 1/2 × full width × head-to-ceiling FV | 1 or field-fitted panels | Flush BW face; sealed back/edges; no storage or buried service |
-| F-X01 | Optional hollow post-extension shell | Rift-oak veneer plywood | 1/4 or 3/8 × FP/height FV | 0–1 | Only if `EX = hollow`; three-sided, mitered, removable, noncontact at E/ceiling |
-| F-X02 | Optional extension cleat | PP/hardwood | FV | 0–1 set | Only if extension selected; fastens to recorded F-C02 backing, not E/D |
-| F-X03 | Optional flat extension face | Rift-oak veneer plywood | 1/4 × about 3 1/2 W × height FV | 0–1 | Use instead of F-X01; only if `EX = flat` |
 | F-B01 | Room baseboard closed returns | Match room baseboard | Field fit | 2 ends as applicable | Compact mitered return to wall plane; never a long point or closet wrap |
 
-Deleted/not released: profiled casing, exposed outside corner bead, wall-board closure substitution, incidental dust panel/storage shelf, long triangular baseboard return, and any liner-only adjacent-module anchor.
+Deleted/not released: profiled casing, exposed outside corner bead, upper-closure framing/backing/face, post extension/cleat, wall-board closure substitution, incidental dust panel/storage shelf, long triangular baseboard return, and any liner-only adjacent-module anchor.
 
 ## 8. Stock estimate
 
@@ -264,16 +258,14 @@ Do not purchase final quantities until shelf depth and platform templates are ap
 | WP 3/4, 24 × 96 in maximum | 3 sheets | Module A decks (one each) + tokonoma south wing; confirm sheet availability |
 | BP 1/2, 4 × 8 | 1 sheet | Module A furniture racking back and protected cable-opening parts |
 | BP 3/4, 4 × 8 | 1 sheet | Printer cradle, service tray, concealed backers |
-| PP 1/2, 4 × 8 | 3 sheets planning if 1/2 in F liners are selected; otherwise 1 sheet plus yield review | Module F side/head liners and upper-closure face; 25 in-class returns may prevent two strips across one sheet |
-| PP 3/4, 4 × 8 | 2 sheets base project quantity, plus up to 3 sheets if 3/4 in F liners are selected | Divider, plinth, platform bases, valance, F backing, and optional 3/4 in F liners; confirm nesting after field survey |
+| PP 1/2, 4 × 8 | 1 sheet plus yield review if 1/2 in F liners are selected | Module F side/head liners only; 25 in-class returns may prevent two strips across one sheet |
+| PP 3/4, 4 × 8 | 2 sheets base project quantity, plus up to 3 sheets if 3/4 in F liners are selected | Divider, plinth, platform bases, valance, and optional 3/4 in F liners; confirm nesting after field survey |
 | Clear poplar nosing stock | about 24 linear ft planning including waste | Module F two sides + split head segments; final from HS/LHS/LHN and defect/corner allowance |
-| Dry straight 1x3+ closure stock | about 20 linear ft planning | Module F perimeter/intermediate blocking; final from head-to-ceiling field geometry |
-| Rift-oak veneer plywood 1/4 or 3/8 | small-sheet/quarter-sheet yield if EX selected | Optional F-X01/F-X03 only; match Module E veneer/grain |
 | Walnut 4/4 | about 30–35 bf | Doors/panels, platform top, lipping; confirm main-top yield |
 | Walnut 6/4 | about 5–6 bf | Kamoi and thick track stock |
 | Walnut 8/4 | about 7–9 bf | Jambs, frame stock, tokogamachi |
-| Rift white oak 5/4 | about 14–18 bf | Two shallow shelves and visible shelf joinery |
-| Rift white oak 8/4 | about 12–14 bf | Laminated tokobashira |
+|| Rift white oak 5/4 | about 14–18 bf | Two shallow shelves and visible shelf joinery |
+|| Western red cedar 8/4 | about 12–14 bf | Laminated tokobashira |
 | Kiri | about 4 bf | Printer tray |
 | Concealed frame stock (FS) | about 10–12 bf equivalent | Clear KD Douglas fir/poplar preferred; selected construction lumber accepted; rear stile must be solid; top rail/bottom shoe may be laminated cabinet-ply strips |
 
@@ -312,7 +304,7 @@ Hold final dimensions until field verification/mockups:
 - Frame rabbets, retaining strips, and rail/shoe end joints until the AP datum and complete dry frame have been verified.
 - Final Module E frame milling/grooves until FS has acclimated indoors, is approximately 8–12% MC, has been milled straight/square, rested, and rechecked for movement.
 - All Module D final platform/base/batten/seam/tokogamachi cuts until `tokonoma_shop_packet/Module_D_Field_Verification_and_Installation_Record_D2_1.md` passes its pre-cut release, including insertion, volumetric batten/base, movement, height-stack, and front-access tests.
-- All Module F liner, nosing, closure-face, and optional extension final cuts until `Module_F_Field_Verification_and_Installation_Record_F1_1.md` passes its pre-cut release, including `RW/BS/BN/WO`, `ZD/ZE/ZA` reveal convention, `HS/LHS/LHN/JHS/JHN/LRD`, split-head equation, corner mockup, backing/service map, floor gaps, and `EX` selection.
+- All Module F liner and nosing final cuts until `Module_F_Field_Verification_and_Installation_Record_F1_1.md` passes its portal pre-cut release, including `RW/BS/BN/WO`, `ZD/ZE/ZA` reveal convention, `HS/LHS/LHN/JHS/JHN/LRD`, split-head equation, corner mockup, independently verified B/D service/backing work, and floor gaps. The upper area remains open/painted; no closure, backing, or extension release applies.
 
 ## 11. Required mockups and tests
 
@@ -325,7 +317,7 @@ Hold final dimensions until field verification/mockups:
 7. Printer slide, cable, access, and ventilation mockup.
 8. Freestanding Module A racking test before wall anchors.
 9. Module E finished-coupon fit test, full-size insertion/access test, and ordinary bump/rattle check; confirm Module B bracket support is independent.
-10. Module F full-size liner/nosing/drywall corner; rough-to-finished width/zone stack; split-head/post transition and HO datum; baseboard/floating-floor termination; backing/service map; and optional extension corner/transition/roomward-removal mockup if `EX` is not none.
+10. Module F full-size liner/nosing/drywall corner; rough-to-finished width/zone stack; split-head/post transition and HO datum; baseboard/floating-floor termination; and confirmation that the upper closet area remains open/painted with `EX = none`.
 
 ---
 

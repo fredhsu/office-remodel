@@ -1,19 +1,19 @@
-# Module F - Painted Opening Portal and Upper Tokobashira Extension
+# Module F - Painted Opening Portal
 
-## Revision F.1.1 - field-release geometry, closure, and service coordination
+## Revision F.1.2 - field-release portal geometry and open upper closet area
 
-**Status:** Coordinated finish design; **HOLD final liner, nosing, closure-face, and optional extension cuts until `Module_F_Field_Verification_and_Installation_Record_F1_1.md` passes its pre-cut release.**
+**Status:** Coordinated finish design; **HOLD final liner and nosing cuts until `Module_F_Field_Verification_and_Installation_Record_F1_1.md` passes its portal pre-cut release. No upper closure or post extension is part of Module F.**
 **Governing documents:** `Closet_Build_Spec_v1_22.md` v1.34 and `Closet_Cut_List_v1_26.md` v1.38.
-**Diagrams:** `Module_F_Portal_Overview.svg`, `Module_F_Portal_Edge_Details.svg`, and `Module_F_Closure_Backing_and_Service_Map_F1_1.svg`.
+**Diagrams:** `Module_F_Portal_Overview.svg` and `Module_F_Portal_Edge_Details.svg`. `Module_F_Closure_Backing_and_Service_Map_F1_1.svg` is superseded / do not build.
 **Field record:** `Module_F_Field_Verification_and_Installation_Record_F1_1.md`.
 
 ## 1. Purpose and design intent
 
-Module F finishes the room-side closet opening without conventional profiled casing or exposed drywall corner bead. It uses stable paint-grade plywood jamb liners with solid-poplar front nosing. The assembly is painted Ballet White so it recedes behind the walnut cabinet portal and rift-oak tokobashira.
+Module F finishes the room-side closet opening without conventional profiled casing or exposed drywall corner bead. It uses stable paint-grade plywood jamb liners with solid-poplar front nosing. The assembly is painted Ballet White so it recedes behind the walnut cabinet portal and western red cedar tokobashira.
 
 The portal is conventional non-load-bearing finish carpentry. It does not carry the divider, shelves, cabinet, tokonoma platform, valance, or tokobashira. Every adjacent module connection/reaction bypasses Module F and reaches its own released backing, framing, or subfloor support.
 
-The upper-post treatment is an owner selection recorded as `EX`: **none**, a lightweight three-sided rift-oak-veneered plywood extension, or a flat applied oak face. **Default to `EX = none`** to preserve the common 80 in head datum. Select the hollow extension only if a full-size room/corner mockup proves the unextended termination visually unresolved; it remains decorative, shadow-separated, and attached only to released backing in the upper closure. The flat face is least preferred.
+**Owner decision — 2026-08-03:** The taller closet area above the opening remains open to the existing closet interior. Existing upper wall and ceiling surfaces are simply painted; Module F provides no upper framing, backing, closure face, access panel, storage cavity, or tokobashira extension. `EX = none` is selected.
 
 ## 2. Governing geometry
 
@@ -75,34 +75,14 @@ Glue and pin nosing to the liner in the shop where practical. For field installa
 
 Stop room baseboard immediately before the portal nosing with a short closed mitered end return back to the wall plane; do not form a long triangular point or wrap it into the closet. Side liners/nosing bear through fixed support to current subfloor. Future floating flooring stops on both room and closet sides with the manufacturer-required expansion gap and never runs beneath or supports Module F.
 
-## 5. Upper closure and decorative post extension
+## 5. Open upper closet area
 
-Module C is omitted and the former recess becomes a **required full-width flush closure**, not a storage cavity or an optional patch. Frame the closure from the finished 80 in head liner to the ceiling, across the complete finished opening width. Provide a vertical stud or plywood backing directly behind the oak extension. This backing, not ceiling drywall, restrains the lightweight extension.
+Module C remains omitted, but the area above the finished head is **not** replaced by a Module F closure. Leave the existing upper closet interior open. Repair/prepare and paint the exposed wall and ceiling surfaces Ballet White as ordinary room/closet paint work.
 
-### 5.1 Closure assembly and service rule
-
-1. Use dry, straight 1x3 or wider framing/blocking at the head, ceiling, both sides, and every liner/extension fastening zone. Add 3/4 in plywood backing where the post-extension cleat, portal liner, or any documented service item fastens. Lay out and release these zones on `Module_F_Closure_Backing_and_Service_Map_F1_1.svg`; record actual edges, fasteners, no-drill zones, and cable crossings in the field record.
-2. Install a 1/2 in paint-grade plywood face panel flush with the room wall plane. Screw to the blocking; fill, prime, and paint Ballet White. A wall-board substitution is not released unless a documented field condition requires a coordinated revision. Do not use loose shims or ceiling drywall as attachment backing.
-3. Seal the concealed/back face and all panel edges before closure. Finish every room-visible surface Ballet White; the closet-side face is also Ballet White where exposed.
-4. Do not place a shelf, cabinet, driver, receptacle, splice, or loose wiring in the closed cavity. The tokonoma driver remains accessible in the Module A service bay.
-5. No removable dust panel is permitted. A removable, finish-matched service panel is allowed only when a verified existing service cannot be relocated; it must be framed on all sides, fastened to solid backing, labeled in the field record, and provide access only to that listed service—not storage.
-
-The installed closure must be continuous at the room face except for the deliberate oak-extension shadow joints when `EX` selects an extension. With `EX = none`, finish the closure continuously in Ballet White. Its fasteners and seams are finish work; all shelf, divider, cabinet, platform, valance, and post reactions remain independent.
-
-### 5.2 Preferred hollow extension
-
-- Match the visible outside width and depth to the field-measured solid post, nominally 3 1/2 x 3 1/2 in.
-- Make a three-sided U shell from 1/4 or 3/8 in oak-veneered plywood with mitered visible corners.
-- Use vertical veneer/grain matched to Module E. Sequence the visible faces; form tape-folded or spline/reinforced miters proven by a finished corner mockup. Seal cut edges and finish with the same approved matte hardwax oil as Module E while masking glue lands.
-- Fasten a straight concealed cleat only to recorded 3/4 in upper-closure backing. Use concealed screws accessible from a room-side return; after screw removal the shell withdraws directly roomward without removing the closure, head nosing, or Module E. Use thin nonadhesive anti-rattle pads at the cleat only if the dry fit requires them.
-- Align the extension front and both visible side planes with Module E.
-- Use a deliberate 1/16-1/8 in horizontal noncontact shadow joint at the 80 in transition; the shell must not bear on or brace Module E.
-- Scribe the top and retain a 1/16-1/8 in ceiling shadow line. Do not wedge the shell against the ceiling.
-- The shell is not a handhold and carries no structural load. Its cleat also remains independent of Module D’s valance backing.
-
-### 5.3 Flat-face alternate
-
-A 1/4 in-thick, 3 1/2 in-wide oak-veneer plywood strip may be applied where a shallow pilaster is acceptable. Center it over the post and preserve the transition reveal. Do not use a wide solid-oak strip, which may cup.
+- Do not frame, add plywood backing, install a face panel, create an access panel, or create a storage/dust cavity above the opening.
+- Do not install an oak post extension: `EX = none`.
+- Module D valance support, any low-voltage routing, and Module B support remain independently attached to verified building back-wall/head framing or their own released backing—not to Module F and not to an imagined closure.
+- Existing outlet/data-jack locations and unknown cable corridors remain no-drill HOLDs until separately verified.
 
 ## 6. Interfaces
 
